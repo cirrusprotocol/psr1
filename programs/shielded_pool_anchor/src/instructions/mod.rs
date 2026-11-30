@@ -1,0 +1,20 @@
+pub mod initialize_pool;
+pub mod initialize_config;
+pub mod update_verifier_config;
+pub mod withdraw;
+pub mod attestation;
+pub mod add_allowed_root;
+pub mod remove_allowed_root;
+pub mod set_root_submitter_authority;
+pub mod migrate_pool;
+pub mod migrate_config;
+// S12: canonical note-tree epoch reset and resize (24 -> 1721), paused-only.
+pub mod migrate_note_tree;
+pub mod deposit;
+pub mod deposit_note;
+pub mod init_note_tree;
+pub mod withdraw_zk;
+pub mod private_claim;
+pub mod psr1_init_shard;
+pub mod psr1_domain_registry;
+pub mod psr1_transition;

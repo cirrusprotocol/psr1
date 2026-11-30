@@ -1,0 +1,188 @@
+{
+  "artifactClass": "PSR1_LITE_V1_HFOLD_PROFILE",
+  "batch": "B01",
+  "role": "COMPARISON_ARTIFACT_NOT_A_SOURCE",
+  "nemStack": {
+    "normativeEncodingManifestSha256": "6b5abe566dee59cddf4c8cd9a33164962cd088e2f59ae6d96121c954d9633ddf",
+    "correctedNemApplicationSha256": "9d142e519b655db0a85b4ed61531d89373f761ca1faaa988dcef248b19c07e4a",
+    "p4DomExactPredicateRepairSha256": "36f93d6d4666f773bfe5e80f8527922955fa5bca5dafd58ecbe12b5bf8ba9a8c"
+  },
+  "derivedAuthority": {
+    "hFoldProfileRemediationSha256": "f603c08d458134da8c8dfecc5d56f6fe70c0369c627e54dedcde4d8b77df24cd",
+    "hFoldProfileRemediationReviewSha256": "01ba240baec4c49307cea1de2edcdad79ccdac89d57dd405b95123aed0c18fec",
+    "remainingPrimitiveAndConstantClosureSha256": "6db2d5b19744bbe2a8722f053f51465d1bc403b0b301e1c4b5e28383e120a965"
+  },
+  "profile": {
+    "field": "BN254_Fr",
+    "fieldModulusDecimal": "21888242871839275222246405745257275088548364400416034343698204186575808495617",
+    "fieldModulusHex": "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000001",
+    "alpha": 5,
+    "rf": 8,
+    "rfSplit": "4 before the partial rounds, 4 after",
+    "requiredWidths": [
+      4,
+      5,
+      6,
+      7,
+      9,
+      10
+    ],
+    "stateConvention": "[0, tag, child_1, ..., child_n]",
+    "capacityCount": 1,
+    "capacityValue": 0,
+    "roleTagExternalInputPosition": 0,
+    "roleTagStateIndex": 1,
+    "outputStateIndex": 0,
+    "mode": "FIXED_ARITY_TAGGED_COMPRESSION"
+  },
+  "pinnedGenerator": {
+    "repository": "https://extgit.isec.tugraz.at/krypto/hadeshash.git",
+    "commit": "b5434fd2b2785926dd1dd386efbef167da57c064",
+    "commitParent": "95b8cc5412ffe6331b96f85409b361e8b73063dd",
+    "path": "code/generate_parameters_grain.sage",
+    "sourceSha256": "8d692787eee9dbd3ff8aab083a0ffc35c118d9ac70466d3feb179d2b0eaa1630",
+    "sourceGitBlobSha1": "27d72f6b6ced925d1a2a418fdcac63a8f5ab3395",
+    "sourceSizeBytes": 14681,
+    "invocation": "sage generate_parameters_grain.sage 1 0 254 <t> 8 <R_P(t)> 0x30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000001"
+  },
+  "fullParameterReproductionGate": {
+    "status": "PRESERVED_NONBLOCKING_FOR_BATCH1",
+    "currentEnvSageAvailable": false,
+    "pinnedGeneratorSourceAuthenticated": true,
+    "fullParameterReproductionFromPinnedSageSource": "NOT_EXECUTED_ENVIRONMENT_MISSING_SAGE",
+    "note": "hfold_params.ts is a PSR-1 V1 profile-scoped deterministic parameter reproduction covering the six frozen widths. It does NOT reimplement the pinned generator's algorithm_1/algorithm_2/algorithm_3 MDS security filters and is NOT a general replacement for generate_parameters_grain.sage. Final profile conformance still requires reproduction from the pinned generator source itself."
+  },
+  "widths": [
+    {
+      "t": 4,
+      "externalInputCount": 3,
+      "semanticChildCount": 2,
+      "rf": 8,
+      "rp": 56,
+      "alpha": 5,
+      "roundConstantCount": 256,
+      "mdsDimension": "4 x 4",
+      "arkSha256": "10b16cea6728dd5bed7fea53c5390178044a60df96379ae5cbc6f1b3ffe90afa",
+      "mdsSha256": "f39d5d1c2b60a9d064df21c13b3c9a52d81296338001993c5b2741633eb96acd",
+      "parameterSetIdentity": "7579c167192cfff8275f9d6185653e142a0439e22b838a3a8e9cc9b2ebcc29d9"
+    },
+    {
+      "t": 5,
+      "externalInputCount": 4,
+      "semanticChildCount": 3,
+      "rf": 8,
+      "rp": 60,
+      "alpha": 5,
+      "roundConstantCount": 340,
+      "mdsDimension": "5 x 5",
+      "arkSha256": "1be7eb1e17600123b8c4687fda9826732dd4979c9a0cea2e240e8eec4696e246",
+      "mdsSha256": "bcad081eb5e8f7a1e8495fcb214f5ae706c7171f3011c50977e8d216dc7ee698",
+      "parameterSetIdentity": "635f9621caeb29a43d190ff4ce522dd189c24e6559ad975dca9610c78f4bd137"
+    },
+    {
+      "t": 6,
+      "externalInputCount": 5,
+      "semanticChildCount": 4,
+      "rf": 8,
+      "rp": 60,
+      "alpha": 5,
+      "roundConstantCount": 408,
+      "mdsDimension": "6 x 6",
+      "arkSha256": "78eece7c3a4997618e75fe57cc401fd6f560bed9392c4a5c2f97f1d7c1017446",
+      "mdsSha256": "10b1c585716f7f4f53bfa63364451d2d6ceccb6caa8a9c78c8f8b4fc953ba6cb",
+      "parameterSetIdentity": "8d53d62f4c3cd7dc8752bcdeea4fb1ebe244d3e43395378ebc8e16309020c4da"
+    },
+    {
+      "t": 7,
+      "externalInputCount": 6,
+      "semanticChildCount": 5,
+      "rf": 8,
+      "rp": 63,
+      "alpha": 5,
+      "roundConstantCount": 497,
+      "mdsDimension": "7 x 7",
+      "arkSha256": "76382042d3a9d59ca60fb998c1b32b328e33414038fde34b0a7551db60e41a3c",
+      "mdsSha256": "0a3fe752138d3fe1686d2e4b758440745ee8cd1b7e6aadb9fcd4027e8105d46f",
+      "parameterSetIdentity": "f6fefb2bfeaea00af382580764c6c7c631f3a87d630d9dbca408c7447e8ae9df"
+    },
+    {
+      "t": 9,
+      "externalInputCount": 8,
+      "semanticChildCount": 7,
+      "rf": 8,
+      "rp": 63,
+      "alpha": 5,
+      "roundConstantCount": 639,
+      "mdsDimension": "9 x 9",
+      "arkSha256": "3b7a4762874f1904bd843d84b42f4a94eca8d6a1c25fbff15c0f17b019fbb9da",
+      "mdsSha256": "ec5d96e371ab3457ee06f36870e2b7955301986134f6bf3ed1e2fce0025c0707",
+      "parameterSetIdentity": "0216db19f49c4b1404558da2a1a0de55ee79bf0fda04827c6f736a1caa69abd9"
+    },
+    {
+      "t": 10,
+      "externalInputCount": 9,
+      "semanticChildCount": 8,
+      "rf": 8,
+      "rp": 60,
+      "alpha": 5,
+      "roundConstantCount": 680,
+      "mdsDimension": "10 x 10",
+      "arkSha256": "a5b7467cb79796a5d7fde8be51951a5ad3e79a97cf171ba873a27852b3c177f0",
+      "mdsSha256": "ef524d9d52f48cbf7977cd80a521e442e423c123f55f194f2fa3dc7911eee30e",
+      "parameterSetIdentity": "e939b40ae0e98e35aeab2ff7982db7510c7c507d29c4ad6e43c3a665dddececd"
+    }
+  ],
+  "callSiteWidthManifest": [
+    {
+      "t": 4,
+      "callSites": [
+        "CS-03 — NF_i = H_FOLD(CS-03, nk_i, C_i); 2 children",
+        "TREE-NODE — H_NODE(l, r) = H_FOLD(TAG_NODE, l, r); 2 children (conditional, remediation §14.3)"
+      ]
+    },
+    {
+      "t": 5,
+      "callSites": [
+        "RS-03 B18 acc_0 — H_FOLD(RS-03, SEL_ACCOUNT_SET, len_fr, 0); 3 children",
+        "RS-03 B18 acc_j — H_FOLD(RS-03, SEL_ACCOUNT_SET, acc_{j-1}, x_j); 3 children"
+      ]
+    },
+    {
+      "t": 6,
+      "callSites": [
+        "RS-02 N1 IDENTITY — 4 children (B01, B02, B03, B04)",
+        "RS-02 N4 CONTEXT — 4 children (B11, w_lo, w_hi, B21)"
+      ]
+    },
+    {
+      "t": 7,
+      "callSites": [
+        "CS-01 N_GSCRIPT — 5 children (A0..A4)",
+        "CS-02 N_LEAF / empty leaf — 5 children (N_GSCRIPT, A5..A8)",
+        "RS-02 N3 OUTPUTS — 5 children",
+        "RS-02 N6 ROOT — 5 children (N1..N5)",
+        "RS-03 B17 — 5 children (SEL_EFFECT_COMMIT, B16, B18, delta_admit, delta_settle)"
+      ]
+    },
+    {
+      "t": 9,
+      "callSites": [
+        "RS-02 N2 INPUTS — 7 children",
+        "RS-02 N5 EFFECTS — 7 children",
+        "RS-04 B12 — 7 children (o, c_0..c_4, c_6)"
+      ]
+    },
+    {
+      "t": 10,
+      "callSites": [
+        "CS-08 D_o(k) — 8 children (k, x(S_o), E, o, B01..B04)"
+      ]
+    }
+  ],
+  "rs03WidthCorrection": {
+    "source": "execution-plan review C-01",
+    "b17StateWidth": 7,
+    "b18StateWidth": 5,
+    "note": "B17 is a six-external-input call at t=7; each B18 chain node is a four-external-input call at t=5. They do not share one width."
+  }
+}

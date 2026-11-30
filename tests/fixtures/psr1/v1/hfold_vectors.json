@@ -1,0 +1,1265 @@
+{
+  "artifactClass": "PSR1_LITE_V1_HFOLD_PROFILE_VECTORS",
+  "batch": "B01",
+  "scope": "PROFILE_ONLY",
+  "role": "COMPARISON_ARTIFACT_NOT_A_SOURCE",
+  "nemStack": {
+    "normativeEncodingManifestSha256": "6b5abe566dee59cddf4c8cd9a33164962cd088e2f59ae6d96121c954d9633ddf",
+    "correctedNemApplicationSha256": "9d142e519b655db0a85b4ed61531d89373f761ca1faaa988dcef248b19c07e4a",
+    "p4DomExactPredicateRepairSha256": "36f93d6d4666f773bfe5e80f8527922955fa5bca5dafd58ecbe12b5bf8ba9a8c"
+  },
+  "derivedAuthority": {
+    "hFoldProfileRemediationSha256": "f603c08d458134da8c8dfecc5d56f6fe70c0369c627e54dedcde4d8b77df24cd",
+    "hFoldProfileRemediationReviewSha256": "01ba240baec4c49307cea1de2edcdad79ccdac89d57dd405b95123aed0c18fec",
+    "remainingPrimitiveAndConstantClosureSha256": "6db2d5b19744bbe2a8722f053f51465d1bc403b0b301e1c4b5e28383e120a965"
+  },
+  "note": "Each consumer recomputes every value and compares. Nothing imports this corpus as input. Batch 1 is profile-only: no PSR semantic object is implemented, and a frozen role tag appears here strictly as an H_FOLD vector tag.",
+  "positive": [
+    {
+      "id": "P-01/t4",
+      "case": "P-01",
+      "description": "width coverage at t=4, ascending small children",
+      "t": 4,
+      "rp": 56,
+      "roleTag": "11",
+      "roleTagName": "CS-03",
+      "callSiteClass": "CS-03",
+      "externalInputs": [
+        "000000000000000000000000000000000000000000000000000000000000000b",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002"
+      ],
+      "expected": "010cabaddd468b3be902f65368f85a3c6c1f1c76f003cdc8861b7bf17390a0c4",
+      "parameterSetIdentity": "7579c167192cfff8275f9d6185653e142a0439e22b838a3a8e9cc9b2ebcc29d9",
+      "authority": "EC-23 normative width table"
+    },
+    {
+      "id": "P-01/t5",
+      "case": "P-01",
+      "description": "width coverage at t=5, ascending small children",
+      "t": 5,
+      "rp": 60,
+      "roleTag": "23",
+      "roleTagName": "RS-03",
+      "callSiteClass": "RS-03 B18",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000017",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003"
+      ],
+      "expected": "238d11db93d24f351d4b49529d32502dfe365910f9301fa26cfa893991e14e4d",
+      "parameterSetIdentity": "635f9621caeb29a43d190ff4ce522dd189c24e6559ad975dca9610c78f4bd137",
+      "authority": "EC-23 normative width table"
+    },
+    {
+      "id": "P-01/t6",
+      "case": "P-01",
+      "description": "width coverage at t=6, ascending small children",
+      "t": 6,
+      "rp": 60,
+      "roleTag": "17",
+      "roleTagName": "RS-02-N1",
+      "callSiteClass": "RS-02 N1",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000011",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004"
+      ],
+      "expected": "08d5ce80919d18b37723677db600636737a4253808ac027098e19c104abfbdd6",
+      "parameterSetIdentity": "8d53d62f4c3cd7dc8752bcdeea4fb1ebe244d3e43395378ebc8e16309020c4da",
+      "authority": "EC-23 normative width table"
+    },
+    {
+      "id": "P-01/t7",
+      "case": "P-01",
+      "description": "width coverage at t=7, ascending small children",
+      "t": 7,
+      "rp": 63,
+      "roleTag": "9",
+      "roleTagName": "CS-01",
+      "callSiteClass": "CS-01",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000009",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004",
+        "0000000000000000000000000000000000000000000000000000000000000005"
+      ],
+      "expected": "21dcbf34f4fd193abd1cebe27bb857558742ca01491f7a905c3df35d896f83de",
+      "parameterSetIdentity": "f6fefb2bfeaea00af382580764c6c7c631f3a87d630d9dbca408c7447e8ae9df",
+      "authority": "EC-23 normative width table"
+    },
+    {
+      "id": "P-01/t9",
+      "case": "P-01",
+      "description": "width coverage at t=9, ascending small children",
+      "t": 9,
+      "rp": 63,
+      "roleTag": "18",
+      "roleTagName": "RS-02-N2",
+      "callSiteClass": "RS-02 N2",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000012",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004",
+        "0000000000000000000000000000000000000000000000000000000000000005",
+        "0000000000000000000000000000000000000000000000000000000000000006",
+        "0000000000000000000000000000000000000000000000000000000000000007"
+      ],
+      "expected": "0c811ae06e81818696af107efd479cad10f006753197525019219e5587855c33",
+      "parameterSetIdentity": "0216db19f49c4b1404558da2a1a0de55ee79bf0fda04827c6f736a1caa69abd9",
+      "authority": "EC-23 normative width table"
+    },
+    {
+      "id": "P-01/t10",
+      "case": "P-01",
+      "description": "width coverage at t=10, ascending small children",
+      "t": 10,
+      "rp": 60,
+      "roleTag": "16",
+      "roleTagName": "CS-08",
+      "callSiteClass": "CS-08",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000010",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004",
+        "0000000000000000000000000000000000000000000000000000000000000005",
+        "0000000000000000000000000000000000000000000000000000000000000006",
+        "0000000000000000000000000000000000000000000000000000000000000007",
+        "0000000000000000000000000000000000000000000000000000000000000008"
+      ],
+      "expected": "206b1a4990ec396164a047c8350d12abed3e6643fb25f2b4a7dd57487fb58bae",
+      "parameterSetIdentity": "e939b40ae0e98e35aeab2ff7982db7510c7c507d29c4ad6e43c3a665dddececd",
+      "authority": "EC-23 normative width table"
+    },
+    {
+      "id": "P-02/t4",
+      "case": "P-02",
+      "description": "all-zero children at t=4",
+      "t": 4,
+      "rp": 56,
+      "roleTag": "11",
+      "roleTagName": "CS-03",
+      "callSiteClass": "CS-03",
+      "externalInputs": [
+        "000000000000000000000000000000000000000000000000000000000000000b",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "expected": "0a7447063f15f94f47884659ddece3ac07bbcb68663948d639daa53401da391e",
+      "parameterSetIdentity": "7579c167192cfff8275f9d6185653e142a0439e22b838a3a8e9cc9b2ebcc29d9",
+      "authority": "H-12 §9.4 required coverage: the all-zero children case"
+    },
+    {
+      "id": "P-02/t5",
+      "case": "P-02",
+      "description": "all-zero children at t=5",
+      "t": 5,
+      "rp": 60,
+      "roleTag": "23",
+      "roleTagName": "RS-03",
+      "callSiteClass": "RS-03 B18",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000017",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "expected": "0affc1aa8717d737deffb5d26f040b6142a4f7fb1da92b7c241f8d0d8c58532a",
+      "parameterSetIdentity": "635f9621caeb29a43d190ff4ce522dd189c24e6559ad975dca9610c78f4bd137",
+      "authority": "H-12 §9.4 required coverage: the all-zero children case"
+    },
+    {
+      "id": "P-02/t6",
+      "case": "P-02",
+      "description": "all-zero children at t=6",
+      "t": 6,
+      "rp": 60,
+      "roleTag": "17",
+      "roleTagName": "RS-02-N1",
+      "callSiteClass": "RS-02 N1",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000011",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "expected": "290e99752bfcc46f55219fa3c279b19da6795ff8ce872bcd9631f299b84bb14f",
+      "parameterSetIdentity": "8d53d62f4c3cd7dc8752bcdeea4fb1ebe244d3e43395378ebc8e16309020c4da",
+      "authority": "H-12 §9.4 required coverage: the all-zero children case"
+    },
+    {
+      "id": "P-02/t7",
+      "case": "P-02",
+      "description": "all-zero children at t=7",
+      "t": 7,
+      "rp": 63,
+      "roleTag": "9",
+      "roleTagName": "CS-01",
+      "callSiteClass": "CS-01",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000009",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "expected": "22b9711caa1971f35bbf93e74329bebd625b59e0f11677fb3bf911b2a3779b09",
+      "parameterSetIdentity": "f6fefb2bfeaea00af382580764c6c7c631f3a87d630d9dbca408c7447e8ae9df",
+      "authority": "H-12 §9.4 required coverage: the all-zero children case"
+    },
+    {
+      "id": "P-02/t9",
+      "case": "P-02",
+      "description": "all-zero children at t=9",
+      "t": 9,
+      "rp": 63,
+      "roleTag": "18",
+      "roleTagName": "RS-02-N2",
+      "callSiteClass": "RS-02 N2",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000012",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "expected": "26f63821d5c21da652227c199d56a48a7b39b58b923885a5fd20f248e57d7cbe",
+      "parameterSetIdentity": "0216db19f49c4b1404558da2a1a0de55ee79bf0fda04827c6f736a1caa69abd9",
+      "authority": "H-12 §9.4 required coverage: the all-zero children case"
+    },
+    {
+      "id": "P-02/t10",
+      "case": "P-02",
+      "description": "all-zero children at t=10",
+      "t": 10,
+      "rp": 60,
+      "roleTag": "16",
+      "roleTagName": "CS-08",
+      "callSiteClass": "CS-08",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000010",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "expected": "1ec87c25bbbb19fc8957351ff070dfa30526dea96bb83680462ab5d4e84bad60",
+      "parameterSetIdentity": "e939b40ae0e98e35aeab2ff7982db7510c7c507d29c4ad6e43c3a665dddececd",
+      "authority": "H-12 §9.4 required coverage: the all-zero children case"
+    },
+    {
+      "id": "P-03/TAG_NODE",
+      "case": "P-03",
+      "description": "role-tag coverage for TAG_NODE at its frozen width t=4",
+      "t": 4,
+      "rp": 56,
+      "roleTag": "3",
+      "roleTagName": "TAG_NODE",
+      "callSiteClass": "TREE-NODE",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002"
+      ],
+      "expected": "2f43bad34a43c6e80d9c73e32da56a367d90c6a13b7dc04130f967b33a857e35",
+      "parameterSetIdentity": "7579c167192cfff8275f9d6185653e142a0439e22b838a3a8e9cc9b2ebcc29d9",
+      "authority": "Implementation plan §7.3 P-03; execution-plan review §7 for probe labelling"
+    },
+    {
+      "id": "P-03/CS-01",
+      "case": "P-03",
+      "description": "role-tag coverage for CS-01 at its frozen width t=7",
+      "t": 7,
+      "rp": 63,
+      "roleTag": "9",
+      "roleTagName": "CS-01",
+      "callSiteClass": "CS-01",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000009",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004",
+        "0000000000000000000000000000000000000000000000000000000000000005"
+      ],
+      "expected": "21dcbf34f4fd193abd1cebe27bb857558742ca01491f7a905c3df35d896f83de",
+      "parameterSetIdentity": "f6fefb2bfeaea00af382580764c6c7c631f3a87d630d9dbca408c7447e8ae9df",
+      "authority": "Implementation plan §7.3 P-03; execution-plan review §7 for probe labelling"
+    },
+    {
+      "id": "P-03/CS-02",
+      "case": "P-03",
+      "description": "role-tag coverage for CS-02 at its frozen width t=7",
+      "t": 7,
+      "rp": 63,
+      "roleTag": "10",
+      "roleTagName": "CS-02",
+      "callSiteClass": "CS-02",
+      "externalInputs": [
+        "000000000000000000000000000000000000000000000000000000000000000a",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004",
+        "0000000000000000000000000000000000000000000000000000000000000005"
+      ],
+      "expected": "15222104339c0ec5d69843fc42a343dac95353755afd594e4122d369b44d8312",
+      "parameterSetIdentity": "f6fefb2bfeaea00af382580764c6c7c631f3a87d630d9dbca408c7447e8ae9df",
+      "authority": "Implementation plan §7.3 P-03; execution-plan review §7 for probe labelling"
+    },
+    {
+      "id": "P-03/CS-03",
+      "case": "P-03",
+      "description": "role-tag coverage for CS-03 at its frozen width t=4",
+      "t": 4,
+      "rp": 56,
+      "roleTag": "11",
+      "roleTagName": "CS-03",
+      "callSiteClass": "CS-03",
+      "externalInputs": [
+        "000000000000000000000000000000000000000000000000000000000000000b",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002"
+      ],
+      "expected": "010cabaddd468b3be902f65368f85a3c6c1f1c76f003cdc8861b7bf17390a0c4",
+      "parameterSetIdentity": "7579c167192cfff8275f9d6185653e142a0439e22b838a3a8e9cc9b2ebcc29d9",
+      "authority": "Implementation plan §7.3 P-03; execution-plan review §7 for probe labelling"
+    },
+    {
+      "id": "P-03/CS-04",
+      "case": "P-03",
+      "description": "role-tag coverage for CS-04 — NON-SEMANTIC PROFILE PROBE. CS-04 is a registry-namespace role and is NOT an invocation site in V1 (remediation §4.1). No authority defines any V1 H_FOLD call carrying it at position 0. The width used here is a probe width chosen only to exercise the tag; it selects no call shape and no arity.",
+      "t": 4,
+      "rp": 56,
+      "roleTag": "12",
+      "roleTagName": "CS-04",
+      "callSiteClass": "CS-04",
+      "externalInputs": [
+        "000000000000000000000000000000000000000000000000000000000000000c",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002"
+      ],
+      "expected": "1af80c76f2343b29a84853f1320cbf44fe42bd31330e8d1ca7460b1e45ce6a3b",
+      "parameterSetIdentity": "7579c167192cfff8275f9d6185653e142a0439e22b838a3a8e9cc9b2ebcc29d9",
+      "authority": "Implementation plan §7.3 P-03; execution-plan review §7 for probe labelling",
+      "nonSemanticProfileProbe": true
+    },
+    {
+      "id": "P-03/CS-07",
+      "case": "P-03",
+      "description": "role-tag coverage for CS-07 — NON-SEMANTIC PROFILE PROBE. CS-07/TID is program-side and its digest primitive is OP-10, which is OPEN and is NOT closed here. Remediation §4.1 records — as an observation, not a decision — that were OP-10 later to adopt H_FOLD the call would have three external inputs and therefore t = 4. This probe uses that recorded width and selects nothing.",
+      "t": 4,
+      "rp": 56,
+      "roleTag": "15",
+      "roleTagName": "CS-07",
+      "callSiteClass": "CS-07",
+      "externalInputs": [
+        "000000000000000000000000000000000000000000000000000000000000000f",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002"
+      ],
+      "expected": "1ff6a856c32850dea7845ac1ba843826eea5f2212ecc06b250c301779b55cbce",
+      "parameterSetIdentity": "7579c167192cfff8275f9d6185653e142a0439e22b838a3a8e9cc9b2ebcc29d9",
+      "authority": "Implementation plan §7.3 P-03; execution-plan review §7 for probe labelling",
+      "nonSemanticProfileProbe": true
+    },
+    {
+      "id": "P-03/CS-08",
+      "case": "P-03",
+      "description": "role-tag coverage for CS-08 at its frozen width t=10",
+      "t": 10,
+      "rp": 60,
+      "roleTag": "16",
+      "roleTagName": "CS-08",
+      "callSiteClass": "CS-08",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000010",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004",
+        "0000000000000000000000000000000000000000000000000000000000000005",
+        "0000000000000000000000000000000000000000000000000000000000000006",
+        "0000000000000000000000000000000000000000000000000000000000000007",
+        "0000000000000000000000000000000000000000000000000000000000000008"
+      ],
+      "expected": "206b1a4990ec396164a047c8350d12abed3e6643fb25f2b4a7dd57487fb58bae",
+      "parameterSetIdentity": "e939b40ae0e98e35aeab2ff7982db7510c7c507d29c4ad6e43c3a665dddececd",
+      "authority": "Implementation plan §7.3 P-03; execution-plan review §7 for probe labelling"
+    },
+    {
+      "id": "P-03/RS-02-N1",
+      "case": "P-03",
+      "description": "role-tag coverage for RS-02-N1 at its frozen width t=6",
+      "t": 6,
+      "rp": 60,
+      "roleTag": "17",
+      "roleTagName": "RS-02-N1",
+      "callSiteClass": "RS-02 N1",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000011",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004"
+      ],
+      "expected": "08d5ce80919d18b37723677db600636737a4253808ac027098e19c104abfbdd6",
+      "parameterSetIdentity": "8d53d62f4c3cd7dc8752bcdeea4fb1ebe244d3e43395378ebc8e16309020c4da",
+      "authority": "Implementation plan §7.3 P-03; execution-plan review §7 for probe labelling"
+    },
+    {
+      "id": "P-03/RS-02-N2",
+      "case": "P-03",
+      "description": "role-tag coverage for RS-02-N2 at its frozen width t=9",
+      "t": 9,
+      "rp": 63,
+      "roleTag": "18",
+      "roleTagName": "RS-02-N2",
+      "callSiteClass": "RS-02 N2",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000012",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004",
+        "0000000000000000000000000000000000000000000000000000000000000005",
+        "0000000000000000000000000000000000000000000000000000000000000006",
+        "0000000000000000000000000000000000000000000000000000000000000007"
+      ],
+      "expected": "0c811ae06e81818696af107efd479cad10f006753197525019219e5587855c33",
+      "parameterSetIdentity": "0216db19f49c4b1404558da2a1a0de55ee79bf0fda04827c6f736a1caa69abd9",
+      "authority": "Implementation plan §7.3 P-03; execution-plan review §7 for probe labelling"
+    },
+    {
+      "id": "P-03/RS-02-N3",
+      "case": "P-03",
+      "description": "role-tag coverage for RS-02-N3 at its frozen width t=7",
+      "t": 7,
+      "rp": 63,
+      "roleTag": "19",
+      "roleTagName": "RS-02-N3",
+      "callSiteClass": "RS-02 N3",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000013",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004",
+        "0000000000000000000000000000000000000000000000000000000000000005"
+      ],
+      "expected": "272083ffa3419d3e425a546b9a16437dc46cf2916a81b72fc4d287dc9da3ace8",
+      "parameterSetIdentity": "f6fefb2bfeaea00af382580764c6c7c631f3a87d630d9dbca408c7447e8ae9df",
+      "authority": "Implementation plan §7.3 P-03; execution-plan review §7 for probe labelling"
+    },
+    {
+      "id": "P-03/RS-02-N4",
+      "case": "P-03",
+      "description": "role-tag coverage for RS-02-N4 at its frozen width t=6",
+      "t": 6,
+      "rp": 60,
+      "roleTag": "20",
+      "roleTagName": "RS-02-N4",
+      "callSiteClass": "RS-02 N4",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000014",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004"
+      ],
+      "expected": "2b0d71d28d5f668c164d7adf1570171defd2790598c249d63489599a7c4e31ac",
+      "parameterSetIdentity": "8d53d62f4c3cd7dc8752bcdeea4fb1ebe244d3e43395378ebc8e16309020c4da",
+      "authority": "Implementation plan §7.3 P-03; execution-plan review §7 for probe labelling"
+    },
+    {
+      "id": "P-03/RS-02-N5",
+      "case": "P-03",
+      "description": "role-tag coverage for RS-02-N5 at its frozen width t=9",
+      "t": 9,
+      "rp": 63,
+      "roleTag": "21",
+      "roleTagName": "RS-02-N5",
+      "callSiteClass": "RS-02 N5",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000015",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004",
+        "0000000000000000000000000000000000000000000000000000000000000005",
+        "0000000000000000000000000000000000000000000000000000000000000006",
+        "0000000000000000000000000000000000000000000000000000000000000007"
+      ],
+      "expected": "2b83d37d974dca12968f65b9a2c62c09acc215467a12a4dce4496091fd8ca7fc",
+      "parameterSetIdentity": "0216db19f49c4b1404558da2a1a0de55ee79bf0fda04827c6f736a1caa69abd9",
+      "authority": "Implementation plan §7.3 P-03; execution-plan review §7 for probe labelling"
+    },
+    {
+      "id": "P-03/RS-02-N6",
+      "case": "P-03",
+      "description": "role-tag coverage for RS-02-N6 at its frozen width t=7",
+      "t": 7,
+      "rp": 63,
+      "roleTag": "22",
+      "roleTagName": "RS-02-N6",
+      "callSiteClass": "RS-02 N6",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000016",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004",
+        "0000000000000000000000000000000000000000000000000000000000000005"
+      ],
+      "expected": "1a49ddbd0ca2e99df579c60882a3c38f9e62d1a555f127ab12989d2f402e79f2",
+      "parameterSetIdentity": "f6fefb2bfeaea00af382580764c6c7c631f3a87d630d9dbca408c7447e8ae9df",
+      "authority": "Implementation plan §7.3 P-03; execution-plan review §7 for probe labelling"
+    },
+    {
+      "id": "P-03/RS-03",
+      "case": "P-03",
+      "description": "role-tag coverage for RS-03 at its frozen width t=5",
+      "t": 5,
+      "rp": 60,
+      "roleTag": "23",
+      "roleTagName": "RS-03",
+      "callSiteClass": "RS-03 B18",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000017",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003"
+      ],
+      "expected": "238d11db93d24f351d4b49529d32502dfe365910f9301fa26cfa893991e14e4d",
+      "parameterSetIdentity": "635f9621caeb29a43d190ff4ce522dd189c24e6559ad975dca9610c78f4bd137",
+      "authority": "Implementation plan §7.3 P-03; execution-plan review §7 for probe labelling"
+    },
+    {
+      "id": "P-03/RS-04",
+      "case": "P-03",
+      "description": "role-tag coverage for RS-04 at its frozen width t=9",
+      "t": 9,
+      "rp": 63,
+      "roleTag": "24",
+      "roleTagName": "RS-04",
+      "callSiteClass": "RS-04 B12",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000018",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004",
+        "0000000000000000000000000000000000000000000000000000000000000005",
+        "0000000000000000000000000000000000000000000000000000000000000006",
+        "0000000000000000000000000000000000000000000000000000000000000007"
+      ],
+      "expected": "2f0e79558f636f5e5ff83377c56ce1824787732a415d2ebaf99e5a14e3145b3f",
+      "parameterSetIdentity": "0216db19f49c4b1404558da2a1a0de55ee79bf0fda04827c6f736a1caa69abd9",
+      "authority": "Implementation plan §7.3 P-03; execution-plan review §7 for probe labelling"
+    },
+    {
+      "id": "P-04/t4",
+      "case": "P-04",
+      "description": "near-modulus valid input at t=4: every child = r - 1",
+      "t": 4,
+      "rp": 56,
+      "roleTag": "11",
+      "roleTagName": "CS-03",
+      "callSiteClass": "CS-03",
+      "externalInputs": [
+        "000000000000000000000000000000000000000000000000000000000000000b",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000"
+      ],
+      "expected": "08325895ec279dd96f50d4681f85d61fd7c8c3df28e11fd7b47d9d4c9190cdd2",
+      "parameterSetIdentity": "7579c167192cfff8275f9d6185653e142a0439e22b838a3a8e9cc9b2ebcc29d9",
+      "authority": "Remediation §17 canonical range 0 <= x < r; r-1 is VALID and MUST HASH"
+    },
+    {
+      "id": "P-04/t5",
+      "case": "P-04",
+      "description": "near-modulus valid input at t=5: every child = r - 1",
+      "t": 5,
+      "rp": 60,
+      "roleTag": "23",
+      "roleTagName": "RS-03",
+      "callSiteClass": "RS-03 B18",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000017",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000"
+      ],
+      "expected": "29e635a104c9ea39c0b37b2afd53fe4a41c780638ac070688a152a9f9c73d17f",
+      "parameterSetIdentity": "635f9621caeb29a43d190ff4ce522dd189c24e6559ad975dca9610c78f4bd137",
+      "authority": "Remediation §17 canonical range 0 <= x < r; r-1 is VALID and MUST HASH"
+    },
+    {
+      "id": "P-04/t6",
+      "case": "P-04",
+      "description": "near-modulus valid input at t=6: every child = r - 1",
+      "t": 6,
+      "rp": 60,
+      "roleTag": "17",
+      "roleTagName": "RS-02-N1",
+      "callSiteClass": "RS-02 N1",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000011",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000"
+      ],
+      "expected": "155dcb3876f01ec80de8c930c21044d281ef80d5abb9fbce5295bff35c9c8566",
+      "parameterSetIdentity": "8d53d62f4c3cd7dc8752bcdeea4fb1ebe244d3e43395378ebc8e16309020c4da",
+      "authority": "Remediation §17 canonical range 0 <= x < r; r-1 is VALID and MUST HASH"
+    },
+    {
+      "id": "P-04/t7",
+      "case": "P-04",
+      "description": "near-modulus valid input at t=7: every child = r - 1",
+      "t": 7,
+      "rp": 63,
+      "roleTag": "9",
+      "roleTagName": "CS-01",
+      "callSiteClass": "CS-01",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000009",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000"
+      ],
+      "expected": "1b35f6dcd588028bc03d2ccee6823616a559728187416364827176c8a0d9712f",
+      "parameterSetIdentity": "f6fefb2bfeaea00af382580764c6c7c631f3a87d630d9dbca408c7447e8ae9df",
+      "authority": "Remediation §17 canonical range 0 <= x < r; r-1 is VALID and MUST HASH"
+    },
+    {
+      "id": "P-04/t9",
+      "case": "P-04",
+      "description": "near-modulus valid input at t=9: every child = r - 1",
+      "t": 9,
+      "rp": 63,
+      "roleTag": "18",
+      "roleTagName": "RS-02-N2",
+      "callSiteClass": "RS-02 N2",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000012",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000"
+      ],
+      "expected": "04c80fac6fc921d94bcf6a0d7d018010df1748c985530df37a5b8a240dbc1fc4",
+      "parameterSetIdentity": "0216db19f49c4b1404558da2a1a0de55ee79bf0fda04827c6f736a1caa69abd9",
+      "authority": "Remediation §17 canonical range 0 <= x < r; r-1 is VALID and MUST HASH"
+    },
+    {
+      "id": "P-04/t10",
+      "case": "P-04",
+      "description": "near-modulus valid input at t=10: every child = r - 1",
+      "t": 10,
+      "rp": 60,
+      "roleTag": "16",
+      "roleTagName": "CS-08",
+      "callSiteClass": "CS-08",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000010",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000",
+        "30644e72e131a029b85045b68181585d2833e84879b9709143e1f593f0000000"
+      ],
+      "expected": "2ff7b5dd1495e38f8b0f817bfa4b5aeb3c444169bee20f79fa1b6cab0cc40694",
+      "parameterSetIdentity": "e939b40ae0e98e35aeab2ff7982db7510c7c507d29c4ad6e43c3a665dddececd",
+      "authority": "Remediation §17 canonical range 0 <= x < r; r-1 is VALID and MUST HASH"
+    },
+    {
+      "id": "P-06/k0",
+      "case": "P-06",
+      "description": "CS-08 selector sweep at k=0, t=10; selector at external input 1",
+      "t": 10,
+      "rp": 60,
+      "roleTag": "16",
+      "roleTagName": "CS-08",
+      "callSiteClass": "CS-08 D_o(k)",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000010",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000065",
+        "00000000000000000000000000000000000000000000000000000000000000ca",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "000000000000000000000000000000000000000000000000000000000000012f",
+        "0000000000000000000000000000000000000000000000000000000000000194"
+      ],
+      "expected": "1016e06e2a06bc544d9a8eb7fe3ff147f3e0415ffe574d1ea06fa3ffbf059079",
+      "parameterSetIdentity": "e939b40ae0e98e35aeab2ff7982db7510c7c507d29c4ad6e43c3a665dddececd",
+      "authority": "Remediation §4 CS-08 call shape; profile inputs only, no delivery derivation"
+    },
+    {
+      "id": "P-06/k1",
+      "case": "P-06",
+      "description": "CS-08 selector sweep at k=1, t=10; selector at external input 1",
+      "t": 10,
+      "rp": 60,
+      "roleTag": "16",
+      "roleTagName": "CS-08",
+      "callSiteClass": "CS-08 D_o(k)",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000010",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000065",
+        "00000000000000000000000000000000000000000000000000000000000000ca",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "000000000000000000000000000000000000000000000000000000000000012f",
+        "0000000000000000000000000000000000000000000000000000000000000194"
+      ],
+      "expected": "01e43bd178018b9a9f0f63b137fc66c56aa55cbfff5c0dedc64aea921881c6f8",
+      "parameterSetIdentity": "e939b40ae0e98e35aeab2ff7982db7510c7c507d29c4ad6e43c3a665dddececd",
+      "authority": "Remediation §4 CS-08 call shape; profile inputs only, no delivery derivation"
+    },
+    {
+      "id": "P-06/k2",
+      "case": "P-06",
+      "description": "CS-08 selector sweep at k=2, t=10; selector at external input 1",
+      "t": 10,
+      "rp": 60,
+      "roleTag": "16",
+      "roleTagName": "CS-08",
+      "callSiteClass": "CS-08 D_o(k)",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000010",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000065",
+        "00000000000000000000000000000000000000000000000000000000000000ca",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "000000000000000000000000000000000000000000000000000000000000012f",
+        "0000000000000000000000000000000000000000000000000000000000000194"
+      ],
+      "expected": "2bac6f9e8395f487fa8d693f0d803910a2f3411d01db1a28798d529f06da05be",
+      "parameterSetIdentity": "e939b40ae0e98e35aeab2ff7982db7510c7c507d29c4ad6e43c3a665dddececd",
+      "authority": "Remediation §4 CS-08 call shape; profile inputs only, no delivery derivation"
+    },
+    {
+      "id": "P-06/k3",
+      "case": "P-06",
+      "description": "CS-08 selector sweep at k=3, t=10; selector at external input 1",
+      "t": 10,
+      "rp": 60,
+      "roleTag": "16",
+      "roleTagName": "CS-08",
+      "callSiteClass": "CS-08 D_o(k)",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000010",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000065",
+        "00000000000000000000000000000000000000000000000000000000000000ca",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "000000000000000000000000000000000000000000000000000000000000012f",
+        "0000000000000000000000000000000000000000000000000000000000000194"
+      ],
+      "expected": "16cd0f03055af9bae7cf7c3b1806dcb2885f836aa0510014765c28a02863ec79",
+      "parameterSetIdentity": "e939b40ae0e98e35aeab2ff7982db7510c7c507d29c4ad6e43c3a665dddececd",
+      "authority": "Remediation §4 CS-08 call shape; profile inputs only, no delivery derivation"
+    },
+    {
+      "id": "P-06/k4",
+      "case": "P-06",
+      "description": "CS-08 selector sweep at k=4, t=10; selector at external input 1",
+      "t": 10,
+      "rp": 60,
+      "roleTag": "16",
+      "roleTagName": "CS-08",
+      "callSiteClass": "CS-08 D_o(k)",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000010",
+        "0000000000000000000000000000000000000000000000000000000000000004",
+        "0000000000000000000000000000000000000000000000000000000000000065",
+        "00000000000000000000000000000000000000000000000000000000000000ca",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "000000000000000000000000000000000000000000000000000000000000012f",
+        "0000000000000000000000000000000000000000000000000000000000000194"
+      ],
+      "expected": "18bcdf2ded1ed6d4f3926298f2d389f79561dcb2789b62f824f49856577082fb",
+      "parameterSetIdentity": "e939b40ae0e98e35aeab2ff7982db7510c7c507d29c4ad6e43c3a665dddececd",
+      "authority": "Remediation §4 CS-08 call shape; profile inputs only, no delivery derivation"
+    },
+    {
+      "id": "P-06/k6",
+      "case": "P-06",
+      "description": "CS-08 selector sweep at k=6, t=10; selector at external input 1",
+      "t": 10,
+      "rp": 60,
+      "roleTag": "16",
+      "roleTagName": "CS-08",
+      "callSiteClass": "CS-08 D_o(k)",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000010",
+        "0000000000000000000000000000000000000000000000000000000000000006",
+        "0000000000000000000000000000000000000000000000000000000000000065",
+        "00000000000000000000000000000000000000000000000000000000000000ca",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "000000000000000000000000000000000000000000000000000000000000012f",
+        "0000000000000000000000000000000000000000000000000000000000000194"
+      ],
+      "expected": "1ec2534a424acb30cd230de1368f1bab8638a3fa9fd7901733eb4ce7694a280e",
+      "parameterSetIdentity": "e939b40ae0e98e35aeab2ff7982db7510c7c507d29c4ad6e43c3a665dddececd",
+      "authority": "Remediation §4 CS-08 call shape; profile inputs only, no delivery derivation"
+    },
+    {
+      "id": "P-06/k7",
+      "case": "P-06",
+      "description": "CS-08 selector sweep at k=7, t=10; selector at external input 1",
+      "t": 10,
+      "rp": 60,
+      "roleTag": "16",
+      "roleTagName": "CS-08",
+      "callSiteClass": "CS-08 D_o(k)",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000010",
+        "0000000000000000000000000000000000000000000000000000000000000007",
+        "0000000000000000000000000000000000000000000000000000000000000065",
+        "00000000000000000000000000000000000000000000000000000000000000ca",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "000000000000000000000000000000000000000000000000000000000000012f",
+        "0000000000000000000000000000000000000000000000000000000000000194"
+      ],
+      "expected": "1b1cb1e82dc38b6683743305812f8ccbb950d0008620c049bb7abb75a41dc006",
+      "parameterSetIdentity": "e939b40ae0e98e35aeab2ff7982db7510c7c507d29c4ad6e43c3a665dddececd",
+      "authority": "Remediation §4 CS-08 call shape; profile inputs only, no delivery derivation"
+    },
+    {
+      "id": "P-06/k8",
+      "case": "P-06",
+      "description": "CS-08 selector sweep at k=8, t=10; selector at external input 1",
+      "t": 10,
+      "rp": 60,
+      "roleTag": "16",
+      "roleTagName": "CS-08",
+      "callSiteClass": "CS-08 D_o(k)",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000010",
+        "0000000000000000000000000000000000000000000000000000000000000008",
+        "0000000000000000000000000000000000000000000000000000000000000065",
+        "00000000000000000000000000000000000000000000000000000000000000ca",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "000000000000000000000000000000000000000000000000000000000000012f",
+        "0000000000000000000000000000000000000000000000000000000000000194"
+      ],
+      "expected": "0bd38703cbbe2ac33ce05daa1e1efb0a14efe59fef6b5c8ba624d8916dcd5722",
+      "parameterSetIdentity": "e939b40ae0e98e35aeab2ff7982db7510c7c507d29c4ad6e43c3a665dddececd",
+      "authority": "Remediation §4 CS-08 call shape; profile inputs only, no delivery derivation"
+    },
+    {
+      "id": "P-07/B17",
+      "case": "P-07",
+      "description": "RS-03 B17 probe: SEL_EFFECT_COMMIT at external input 1, t=7",
+      "t": 7,
+      "rp": 63,
+      "roleTag": "23",
+      "roleTagName": "RS-03",
+      "callSiteClass": "RS-03 B17",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000017",
+        "0000000000000000000000000000000000000000000000000000000000000011",
+        "00000000000000000000000000000000000000000000000000000000000001f5",
+        "00000000000000000000000000000000000000000000000000000000000001f6",
+        "00000000000000000000000000000000000000000000000000000000000001f7",
+        "00000000000000000000000000000000000000000000000000000000000001f8"
+      ],
+      "expected": "124558718ffd760971b4b98c26e7fb94ce45aeeef1d383ff39f935569e4ae35a",
+      "parameterSetIdentity": "f6fefb2bfeaea00af382580764c6c7c631f3a87d630d9dbca408c7447e8ae9df",
+      "authority": "Execution-plan review C-01: B17 is a six-external-input call at t=7"
+    },
+    {
+      "id": "P-07/B18-acc0",
+      "case": "P-07",
+      "description": "RS-03 B18 chain initialisation acc_0, t=5",
+      "t": 5,
+      "rp": 60,
+      "roleTag": "23",
+      "roleTagName": "RS-03",
+      "callSiteClass": "RS-03 B18 acc_0",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000017",
+        "0000000000000000000000000000000000000000000000000000000000000012",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "expected": "00f21103b0c80808512208342906626ddbcfa374c52119b829f59baf79285187",
+      "parameterSetIdentity": "635f9621caeb29a43d190ff4ce522dd189c24e6559ad975dca9610c78f4bd137",
+      "authority": "Execution-plan review C-01: each B18 chain node is a four-external-input call at t=5"
+    },
+    {
+      "id": "P-07/B18-acc1",
+      "case": "P-07",
+      "description": "RS-03 B18 chain step acc_1, t=5",
+      "t": 5,
+      "rp": 60,
+      "roleTag": "23",
+      "roleTagName": "RS-03",
+      "callSiteClass": "RS-03 B18 acc_j",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000017",
+        "0000000000000000000000000000000000000000000000000000000000000012",
+        "00f21103b0c80808512208342906626ddbcfa374c52119b829f59baf79285187",
+        "0000000000000000000000000000000000000000000000000000000000001111"
+      ],
+      "expected": "1347a4d22b997e91e1d2bb6221ddcc4a2384e921941a1c06ebac1a0d141d595e",
+      "parameterSetIdentity": "635f9621caeb29a43d190ff4ce522dd189c24e6559ad975dca9610c78f4bd137",
+      "authority": "Execution-plan review C-01: each B18 chain node is a four-external-input call at t=5"
+    },
+    {
+      "id": "P-07/B18-acc2",
+      "case": "P-07",
+      "description": "RS-03 B18 chain step acc_2, t=5",
+      "t": 5,
+      "rp": 60,
+      "roleTag": "23",
+      "roleTagName": "RS-03",
+      "callSiteClass": "RS-03 B18 acc_j",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000017",
+        "0000000000000000000000000000000000000000000000000000000000000012",
+        "1347a4d22b997e91e1d2bb6221ddcc4a2384e921941a1c06ebac1a0d141d595e",
+        "0000000000000000000000000000000000000000000000000000000000002222"
+      ],
+      "expected": "08dbee0cad7f7357f5f45edadda83fe9c04bb0f0094b09d82bf0be4e52d8ce28",
+      "parameterSetIdentity": "635f9621caeb29a43d190ff4ce522dd189c24e6559ad975dca9610c78f4bd137",
+      "authority": "Execution-plan review C-01: each B18 chain node is a four-external-input call at t=5"
+    },
+    {
+      "id": "P-07/B18-len0",
+      "case": "P-07",
+      "description": "RS-03 B18 chain initialisation at the len = 0 edge, t=5",
+      "t": 5,
+      "rp": 60,
+      "roleTag": "23",
+      "roleTagName": "RS-03",
+      "callSiteClass": "RS-03 B18 acc_0",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000017",
+        "0000000000000000000000000000000000000000000000000000000000000012",
+        "0000000000000000000000000000000000000000000000000000000000000000",
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "expected": "04adecfc728a06ff255576db9cb66228efbd8d896c48a97411c05d237ccb01a3",
+      "parameterSetIdentity": "635f9621caeb29a43d190ff4ce522dd189c24e6559ad975dca9610c78f4bd137",
+      "authority": "Execution-plan review C-01; H-12 §9.4 edge coverage"
+    },
+    {
+      "id": "N-05/RS-02-N1",
+      "case": "N-05",
+      "description": "sibling-role substitution probe: RS-02-N1 over a fixed child list at t=6",
+      "t": 6,
+      "rp": 60,
+      "roleTag": "17",
+      "roleTagName": "RS-02-N1",
+      "callSiteClass": "RS-02 sibling substitution",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000011",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004"
+      ],
+      "expected": "08d5ce80919d18b37723677db600636737a4253808ac027098e19c104abfbdd6",
+      "parameterSetIdentity": "8d53d62f4c3cd7dc8752bcdeea4fb1ebe244d3e43395378ebc8e16309020c4da",
+      "authority": "NEM §13 / N-05: each node role must separate from its siblings"
+    },
+    {
+      "id": "N-05/RS-02-N4",
+      "case": "N-05",
+      "description": "sibling-role substitution probe: RS-02-N4 over a fixed child list at t=6",
+      "t": 6,
+      "rp": 60,
+      "roleTag": "20",
+      "roleTagName": "RS-02-N4",
+      "callSiteClass": "RS-02 sibling substitution",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000014",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004"
+      ],
+      "expected": "2b0d71d28d5f668c164d7adf1570171defd2790598c249d63489599a7c4e31ac",
+      "parameterSetIdentity": "8d53d62f4c3cd7dc8752bcdeea4fb1ebe244d3e43395378ebc8e16309020c4da",
+      "authority": "NEM §13 / N-05: each node role must separate from its siblings"
+    },
+    {
+      "id": "N-05/RS-02-N3",
+      "case": "N-05",
+      "description": "sibling-role substitution probe: RS-02-N3 over a fixed child list at t=7",
+      "t": 7,
+      "rp": 63,
+      "roleTag": "19",
+      "roleTagName": "RS-02-N3",
+      "callSiteClass": "RS-02 sibling substitution",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000013",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004",
+        "0000000000000000000000000000000000000000000000000000000000000005"
+      ],
+      "expected": "272083ffa3419d3e425a546b9a16437dc46cf2916a81b72fc4d287dc9da3ace8",
+      "parameterSetIdentity": "f6fefb2bfeaea00af382580764c6c7c631f3a87d630d9dbca408c7447e8ae9df",
+      "authority": "NEM §13 / N-05: each node role must separate from its siblings"
+    },
+    {
+      "id": "N-05/RS-02-N6",
+      "case": "N-05",
+      "description": "sibling-role substitution probe: RS-02-N6 over a fixed child list at t=7",
+      "t": 7,
+      "rp": 63,
+      "roleTag": "22",
+      "roleTagName": "RS-02-N6",
+      "callSiteClass": "RS-02 sibling substitution",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000016",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004",
+        "0000000000000000000000000000000000000000000000000000000000000005"
+      ],
+      "expected": "1a49ddbd0ca2e99df579c60882a3c38f9e62d1a555f127ab12989d2f402e79f2",
+      "parameterSetIdentity": "f6fefb2bfeaea00af382580764c6c7c631f3a87d630d9dbca408c7447e8ae9df",
+      "authority": "NEM §13 / N-05: each node role must separate from its siblings"
+    },
+    {
+      "id": "N-05/RS-02-N2",
+      "case": "N-05",
+      "description": "sibling-role substitution probe: RS-02-N2 over a fixed child list at t=9",
+      "t": 9,
+      "rp": 63,
+      "roleTag": "18",
+      "roleTagName": "RS-02-N2",
+      "callSiteClass": "RS-02 sibling substitution",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000012",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004",
+        "0000000000000000000000000000000000000000000000000000000000000005",
+        "0000000000000000000000000000000000000000000000000000000000000006",
+        "0000000000000000000000000000000000000000000000000000000000000007"
+      ],
+      "expected": "0c811ae06e81818696af107efd479cad10f006753197525019219e5587855c33",
+      "parameterSetIdentity": "0216db19f49c4b1404558da2a1a0de55ee79bf0fda04827c6f736a1caa69abd9",
+      "authority": "NEM §13 / N-05: each node role must separate from its siblings"
+    },
+    {
+      "id": "N-05/RS-02-N5",
+      "case": "N-05",
+      "description": "sibling-role substitution probe: RS-02-N5 over a fixed child list at t=9",
+      "t": 9,
+      "rp": 63,
+      "roleTag": "21",
+      "roleTagName": "RS-02-N5",
+      "callSiteClass": "RS-02 sibling substitution",
+      "externalInputs": [
+        "0000000000000000000000000000000000000000000000000000000000000015",
+        "0000000000000000000000000000000000000000000000000000000000000001",
+        "0000000000000000000000000000000000000000000000000000000000000002",
+        "0000000000000000000000000000000000000000000000000000000000000003",
+        "0000000000000000000000000000000000000000000000000000000000000004",
+        "0000000000000000000000000000000000000000000000000000000000000005",
+        "0000000000000000000000000000000000000000000000000000000000000006",
+        "0000000000000000000000000000000000000000000000000000000000000007"
+      ],
+      "expected": "2b83d37d974dca12968f65b9a2c62c09acc215467a12a4dce4496091fd8ca7fc",
+      "parameterSetIdentity": "0216db19f49c4b1404558da2a1a0de55ee79bf0fda04827c6f736a1caa69abd9",
+      "authority": "NEM §13 / N-05: each node role must separate from its siblings"
+    }
+  ],
+  "negative": [
+    {
+      "id": "P-05/child-eq-r",
+      "case": "P-05",
+      "description": "a child equal to r must be REJECTED, never reduced to 0",
+      "kind": "REFUSAL",
+      "mustReject": true,
+      "authority": "Remediation §17; NEM §11.2"
+    },
+    {
+      "id": "P-05/child-eq-r-plus-1",
+      "case": "P-05",
+      "description": "a child equal to r + 1 must be REJECTED, never reduced to 1",
+      "kind": "REFUSAL",
+      "mustReject": true,
+      "authority": "Remediation §17; NEM §11.2"
+    },
+    {
+      "id": "P-05/bytes32-ge-r",
+      "case": "P-05",
+      "description": "a 32-byte big-endian encoding whose integer value is >= r must be REJECTED",
+      "kind": "REFUSAL",
+      "mustReject": true,
+      "authority": "Remediation §17.1 boundary rule"
+    },
+    {
+      "id": "P-05/bytes31",
+      "case": "P-05",
+      "description": "a 31-byte encoding must be REJECTED, not left-padded",
+      "kind": "REFUSAL",
+      "mustReject": true,
+      "authority": "Remediation §17.1; H-12 §9.4 V-05"
+    },
+    {
+      "id": "P-05/bytes33",
+      "case": "P-05",
+      "description": "a 33-byte encoding must be REJECTED, not truncated",
+      "kind": "REFUSAL",
+      "mustReject": true,
+      "authority": "Remediation §17.1; H-12 §9.4 V-05"
+    },
+    {
+      "id": "R-01/non-whitelisted-width",
+      "case": "R-01",
+      "description": "a call whose natural state width is t=8 must be REJECTED: 8 is not in the V1 whitelist",
+      "kind": "REFUSAL",
+      "mustReject": true,
+      "authority": "EC-23 normative width table; remediation §8.4"
+    },
+    {
+      "id": "R-02/wider-width-padding",
+      "case": "R-02",
+      "description": "evaluating a t=6 call under the t=7 parameter set must be REJECTED: padding to a wider width is FORBIDDEN",
+      "kind": "REFUSAL",
+      "mustReject": true,
+      "authority": "Remediation §14.2"
+    },
+    {
+      "id": "R-03/tag-misplacement",
+      "case": "R-03",
+      "description": "placing the role tag anywhere but external input 0 must be REJECTED",
+      "kind": "REFUSAL",
+      "mustReject": true,
+      "authority": "NEM §7.3; remediation §11 and §18"
+    },
+    {
+      "id": "R-04/non-zero-capacity",
+      "case": "R-04",
+      "description": "a non-zero capacity / domain-tag initialisation must be REJECTED",
+      "kind": "REFUSAL",
+      "mustReject": true,
+      "authority": "Remediation §10.3"
+    },
+    {
+      "id": "R-05/multi-output-squeeze",
+      "case": "R-05",
+      "description": "a multi-element squeeze must be REJECTED; H_FOLD returns state[0]",
+      "kind": "REFUSAL",
+      "mustReject": true,
+      "authority": "Remediation §12"
+    },
+    {
+      "id": "R-06/iterative-fold",
+      "case": "R-06",
+      "description": "an invented iterative fold for width reuse must be REJECTED",
+      "kind": "REFUSAL",
+      "mustReject": true,
+      "authority": "Remediation §14.2"
+    },
+    {
+      "id": "T-01/tag-tamper",
+      "case": "T-01",
+      "description": "substituting CS-02's tag for CS-01's over identical children must change the digest",
+      "kind": "TAMPER",
+      "conformingOutput": "21dcbf34f4fd193abd1cebe27bb857558742ca01491f7a905c3df35d896f83de",
+      "nonConformingOutput": "15222104339c0ec5d69843fc42a343dac95353755afd594e4122d369b44d8312",
+      "authority": "NEM §7.3 tag separation"
+    },
+    {
+      "id": "T-02/input-order",
+      "case": "T-02",
+      "description": "permuting the child order over identical values must change the digest",
+      "kind": "TAMPER",
+      "conformingOutput": "21dcbf34f4fd193abd1cebe27bb857558742ca01491f7a905c3df35d896f83de",
+      "nonConformingOutput": "0233c9e477c1082dc84cc3419d2c38935308adfb68e5183d204cbd1a1b44cd27",
+      "authority": "Remediation §11 child order contract"
+    },
+    {
+      "id": "T-03/single-field",
+      "case": "T-03",
+      "description": "changing exactly one child field must change the digest",
+      "kind": "TAMPER",
+      "conformingOutput": "21dcbf34f4fd193abd1cebe27bb857558742ca01491f7a905c3df35d896f83de",
+      "nonConformingOutput": "20b2b40ee856d5a3b55f1df1b9d6cba0b46309e2fbc84e3221d85e8cdaaeb092",
+      "authority": "Profile sensitivity"
+    },
+    {
+      "id": "T-04/transposed-mds",
+      "case": "T-04",
+      "description": "the same call under a TRANSPOSED MDS — a documented historical divergence that no security review catches",
+      "kind": "TAMPER",
+      "conformingOutput": "21dcbf34f4fd193abd1cebe27bb857558742ca01491f7a905c3df35d896f83de",
+      "nonConformingOutput": "0834f200cc8b7d75f55b0d3413c61dc9a3db9b821cd8b591588b665c920bf06a",
+      "authority": "Remediation §9.5; H-12 §9.4 V-16"
+    },
+    {
+      "id": "T-05/non-zero-capacity-value",
+      "case": "T-05",
+      "description": "the same semantic call evaluated with a NON-ZERO capacity: the role tag value is placed at state[0] in ADDITION to its correct position at external input 0, leaving the external inputs untouched",
+      "kind": "TAMPER",
+      "conformingOutput": "21dcbf34f4fd193abd1cebe27bb857558742ca01491f7a905c3df35d896f83de",
+      "nonConformingOutput": "1ba1a31765358c13ef4c44fa331f6a3bbeedb9fb6f9ae81848c8e59fb77a8b60",
+      "authority": "Remediation §10.3; H-12 §9.4 V-15"
+    },
+    {
+      "id": "T-06/wider-width-value",
+      "case": "T-06",
+      "description": "the same semantic children zero-padded up to the next whitelisted width produce a different digest",
+      "kind": "TAMPER",
+      "conformingOutput": "21dcbf34f4fd193abd1cebe27bb857558742ca01491f7a905c3df35d896f83de",
+      "nonConformingOutput": "0ca6d54f8d4bb2204f07c40d007fc382590bc9c78cca394d4d3f8dcfa890e607",
+      "authority": "Remediation §14.2"
+    }
+  ]
+}

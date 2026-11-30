@@ -1,0 +1,3082 @@
+{
+  "address": "E593efjkVU3Z6pJQtSLf7jECFeGBVy2UQZwET4nqLhyq",
+  "metadata": {
+    "name": "shielded_pool_anchor",
+    "version": "0.1.0",
+    "spec": "0.1.0",
+    "description": "Created with Anchor"
+  },
+  "instructions": [
+    {
+      "name": "add_allowed_root",
+      "discriminator": [
+        197,
+        10,
+        39,
+        77,
+        117,
+        87,
+        228,
+        233
+      ],
+      "accounts": [
+        {
+          "name": "root_submitter",
+          "signer": true
+        },
+        {
+          "name": "config",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  101,
+                  114,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114,
+                  95,
+                  99,
+                  111,
+                  110,
+                  102,
+                  105,
+                  103
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "args": [
+        {
+          "name": "root",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "deposit",
+      "discriminator": [
+        242,
+        35,
+        198,
+        137,
+        82,
+        225,
+        242,
+        182
+      ],
+      "accounts": [
+        {
+          "name": "depositor",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "pool_state",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  111,
+                  111,
+                  108,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "amount",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "deposit_note",
+      "discriminator": [
+        75,
+        212,
+        96,
+        185,
+        178,
+        167,
+        29,
+        57
+      ],
+      "accounts": [
+        {
+          "name": "depositor",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "pool_state",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  111,
+                  111,
+                  108,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "config",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  101,
+                  114,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114,
+                  95,
+                  99,
+                  111,
+                  110,
+                  102,
+                  105,
+                  103
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "note_tree_state",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  110,
+                  111,
+                  116,
+                  101,
+                  95,
+                  116,
+                  114,
+                  101,
+                  101
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "proof_a",
+          "type": {
+            "array": [
+              "u8",
+              64
+            ]
+          }
+        },
+        {
+          "name": "proof_b",
+          "type": {
+            "array": [
+              "u8",
+              128
+            ]
+          }
+        },
+        {
+          "name": "proof_c",
+          "type": {
+            "array": [
+              "u8",
+              64
+            ]
+          }
+        },
+        {
+          "name": "commitment",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        },
+        {
+          "name": "denomination",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "init_note_tree",
+      "discriminator": [
+        150,
+        232,
+        225,
+        10,
+        242,
+        219,
+        75,
+        17
+      ],
+      "accounts": [
+        {
+          "name": "admin",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "config",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  101,
+                  114,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114,
+                  95,
+                  99,
+                  111,
+                  110,
+                  102,
+                  105,
+                  103
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "note_tree_state",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  110,
+                  111,
+                  116,
+                  101,
+                  95,
+                  116,
+                  114,
+                  101,
+                  101
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "initialize_config",
+      "discriminator": [
+        208,
+        127,
+        21,
+        1,
+        194,
+        190,
+        196,
+        70
+      ],
+      "accounts": [
+        {
+          "name": "admin",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "config",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  101,
+                  114,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114,
+                  95,
+                  99,
+                  111,
+                  110,
+                  102,
+                  105,
+                  103
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "attester_pubkey",
+          "type": "pubkey"
+        },
+        {
+          "name": "verifier_pubkeys",
+          "type": {
+            "vec": "pubkey"
+          }
+        },
+        {
+          "name": "threshold",
+          "type": "u8"
+        },
+        {
+          "name": "chain_id",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "initialize_pool",
+      "discriminator": [
+        95,
+        180,
+        10,
+        172,
+        84,
+        174,
+        232,
+        40
+      ],
+      "accounts": [
+        {
+          "name": "authority",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "pool_state",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  111,
+                  111,
+                  108,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "migrate_config",
+      "discriminator": [
+        92,
+        131,
+        58,
+        105,
+        210,
+        154,
+        224,
+        193
+      ],
+      "accounts": [
+        {
+          "name": "admin",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "config",
+          "docs": [
+            "Data may be in legacy 311-byte layout; deserialization is performed manually."
+          ],
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  101,
+                  114,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114,
+                  95,
+                  99,
+                  111,
+                  110,
+                  102,
+                  105,
+                  103
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "attester_pubkey",
+          "type": "pubkey"
+        }
+      ]
+    },
+    {
+      "name": "migrate_note_tree",
+      "discriminator": [
+        42,
+        238,
+        247,
+        209,
+        120,
+        4,
+        66,
+        0
+      ],
+      "accounts": [
+        {
+          "name": "admin",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "note_tree_state",
+          "docs": [
+            "pre-S12 24-byte layout, so deserialization is performed manually."
+          ],
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  110,
+                  111,
+                  116,
+                  101,
+                  95,
+                  116,
+                  114,
+                  101,
+                  101
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "config",
+          "docs": [
+            "is read from bytes [8..40], valid for both the legacy and current layouts."
+          ],
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  101,
+                  114,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114,
+                  95,
+                  99,
+                  111,
+                  110,
+                  102,
+                  105,
+                  103
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "migrate_pool",
+      "discriminator": [
+        55,
+        170,
+        171,
+        123,
+        210,
+        69,
+        39,
+        172
+      ],
+      "accounts": [
+        {
+          "name": "admin",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "pool_state",
+          "docs": [
+            "Data may be in legacy 17-byte layout; deserialization is performed manually."
+          ],
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  111,
+                  111,
+                  108,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "config",
+          "docs": [
+            "Admin authority is read from bytes [8..40], valid for both legacy and current layouts."
+          ],
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  101,
+                  114,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114,
+                  95,
+                  99,
+                  111,
+                  110,
+                  102,
+                  105,
+                  103
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "authority",
+          "type": "pubkey"
+        }
+      ]
+    },
+    {
+      "name": "private_claim",
+      "discriminator": [
+        117,
+        213,
+        23,
+        34,
+        170,
+        240,
+        18,
+        80
+      ],
+      "accounts": [
+        {
+          "name": "submitter",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "config",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  101,
+                  114,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114,
+                  95,
+                  99,
+                  111,
+                  110,
+                  102,
+                  105,
+                  103
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "nullifier_marker",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  110,
+                  117,
+                  108,
+                  108,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "claim_nullifier"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "proof_a",
+          "type": {
+            "array": [
+              "u8",
+              64
+            ]
+          }
+        },
+        {
+          "name": "proof_b",
+          "type": {
+            "array": [
+              "u8",
+              128
+            ]
+          }
+        },
+        {
+          "name": "proof_c",
+          "type": {
+            "array": [
+              "u8",
+              64
+            ]
+          }
+        },
+        {
+          "name": "claim_root",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        },
+        {
+          "name": "claim_nullifier",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        },
+        {
+          "name": "claim_intent_hash",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        },
+        {
+          "name": "claim_context_commitment",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        },
+        {
+          "name": "expiry_slot",
+          "type": "u64"
+        },
+        {
+          "name": "circuit_version",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "psr1_init_domain",
+      "discriminator": [
+        29,
+        31,
+        183,
+        197,
+        249,
+        228,
+        90,
+        151
+      ],
+      "accounts": [
+        {
+          "name": "admin",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "config",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  101,
+                  114,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114,
+                  95,
+                  99,
+                  111,
+                  110,
+                  102,
+                  105,
+                  103
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "domain_registration",
+          "writable": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "psr1_init_shard",
+      "discriminator": [
+        5,
+        115,
+        148,
+        45,
+        220,
+        12,
+        51,
+        23
+      ],
+      "accounts": [
+        {
+          "name": "admin",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "config",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  101,
+                  114,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114,
+                  95,
+                  99,
+                  111,
+                  110,
+                  102,
+                  105,
+                  103
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "frontier",
+          "writable": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "shard_id",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "psr1_set_domain_active",
+      "discriminator": [
+        3,
+        182,
+        170,
+        102,
+        213,
+        165,
+        226,
+        139
+      ],
+      "accounts": [
+        {
+          "name": "admin",
+          "signer": true
+        },
+        {
+          "name": "config",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  101,
+                  114,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114,
+                  95,
+                  99,
+                  111,
+                  110,
+                  102,
+                  105,
+                  103
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "domain_registration",
+          "writable": true
+        }
+      ],
+      "args": [
+        {
+          "name": "active",
+          "type": "bool"
+        }
+      ]
+    },
+    {
+      "name": "psr1_transition",
+      "discriminator": [
+        169,
+        132,
+        76,
+        178,
+        237,
+        18,
+        139,
+        10
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "docs": [
+            "Funds the transaction fee and the rent of the record and markers created in P7."
+          ],
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "config",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  101,
+                  114,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114,
+                  95,
+                  99,
+                  111,
+                  110,
+                  102,
+                  105,
+                  103
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "destination_frontier",
+          "docs": [
+            "The destination shard: B21 is its stored id. Authenticated by the canonical PDA of",
+            "that id in P3.1; the only frontier the writer mutates."
+          ],
+          "writable": true
+        },
+        {
+          "name": "source_frontier_1",
+          "docs": [
+            "destination itself, or a program-owned shard frontier at the canonical PDA of its",
+            "stored id; B05a is that id and B05b the ring entry at the input's root index."
+          ],
+          "optional": true
+        },
+        {
+          "name": "source_frontier_2",
+          "optional": true
+        },
+        {
+          "name": "nullifier_marker_1",
+          "docs": [
+            "of nullifier 1 (P3.5); created only in P7.2, after verification."
+          ],
+          "writable": true,
+          "optional": true
+        },
+        {
+          "name": "nullifier_marker_2",
+          "writable": true,
+          "optional": true
+        },
+        {
+          "name": "publication_record",
+          "docs": [
+            "only in P7.1, after verification."
+          ],
+          "writable": true
+        },
+        {
+          "name": "domain_registration",
+          "docs": [
+            "The domain-1 registration, which is the domain's exclusive reserve. Present iff an",
+            "effect leg exists (A > 0 or S > 0); canonical address, conformance and status are",
+            "checked in P3.6."
+          ],
+          "writable": true,
+          "optional": true
+        },
+        {
+          "name": "depositor",
+          "docs": [
+            "Present iff A > 0: the System-owned funding signer whose lamports are admitted."
+          ],
+          "writable": true,
+          "signer": true,
+          "optional": true
+        },
+        {
+          "name": "recipient",
+          "docs": [
+            "alias rules in P3.8."
+          ],
+          "writable": true,
+          "optional": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "proof_a",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        },
+        {
+          "name": "proof_b",
+          "type": {
+            "array": [
+              "u8",
+              64
+            ]
+          }
+        },
+        {
+          "name": "proof_c",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        },
+        {
+          "name": "ephemeral_public",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        },
+        {
+          "name": "w_lo",
+          "type": "u64"
+        },
+        {
+          "name": "w_hi",
+          "type": "u64"
+        },
+        {
+          "name": "admit_lamports",
+          "type": "u64"
+        },
+        {
+          "name": "settle_lamports",
+          "type": "u64"
+        },
+        {
+          "name": "inputs",
+          "type": {
+            "vec": {
+              "defined": {
+                "name": "Psr1InputArgs"
+              }
+            }
+          }
+        },
+        {
+          "name": "outputs",
+          "type": {
+            "vec": {
+              "defined": {
+                "name": "Psr1OutputArgs"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "remove_allowed_root",
+      "discriminator": [
+        150,
+        242,
+        48,
+        48,
+        41,
+        73,
+        156,
+        49
+      ],
+      "accounts": [
+        {
+          "name": "root_submitter",
+          "signer": true
+        },
+        {
+          "name": "config",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  101,
+                  114,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114,
+                  95,
+                  99,
+                  111,
+                  110,
+                  102,
+                  105,
+                  103
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "args": [
+        {
+          "name": "root",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "set_root_submitter_authority",
+      "discriminator": [
+        206,
+        251,
+        124,
+        18,
+        58,
+        145,
+        139,
+        35
+      ],
+      "accounts": [
+        {
+          "name": "admin",
+          "signer": true
+        },
+        {
+          "name": "config",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  101,
+                  114,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114,
+                  95,
+                  99,
+                  111,
+                  110,
+                  102,
+                  105,
+                  103
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "args": [
+        {
+          "name": "new_root_submitter",
+          "type": "pubkey"
+        }
+      ]
+    },
+    {
+      "name": "update_verifier_config",
+      "discriminator": [
+        116,
+        242,
+        90,
+        219,
+        186,
+        162,
+        177,
+        12
+      ],
+      "accounts": [
+        {
+          "name": "admin",
+          "signer": true
+        },
+        {
+          "name": "config",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  101,
+                  114,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114,
+                  95,
+                  99,
+                  111,
+                  110,
+                  102,
+                  105,
+                  103
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "args": [
+        {
+          "name": "new_threshold",
+          "type": "u8"
+        },
+        {
+          "name": "new_verifiers",
+          "type": {
+            "vec": "pubkey"
+          }
+        },
+        {
+          "name": "paused",
+          "type": "bool"
+        }
+      ]
+    },
+    {
+      "name": "withdraw",
+      "discriminator": [
+        183,
+        18,
+        70,
+        156,
+        148,
+        109,
+        161,
+        34
+      ],
+      "accounts": [
+        {
+          "name": "relayer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "pool_state",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  111,
+                  111,
+                  108,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "config",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  101,
+                  114,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114,
+                  95,
+                  99,
+                  111,
+                  110,
+                  102,
+                  105,
+                  103
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "nullifier_marker",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  110,
+                  117,
+                  108,
+                  108,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "intent.nullifier"
+              }
+            ]
+          }
+        },
+        {
+          "name": "recipient",
+          "writable": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        },
+        {
+          "name": "instructions_sysvar"
+        }
+      ],
+      "args": [
+        {
+          "name": "intent",
+          "type": {
+            "defined": {
+              "name": "WithdrawIntent"
+            }
+          }
+        },
+        {
+          "name": "expiry_slot",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "withdraw_zk",
+      "discriminator": [
+        200,
+        157,
+        37,
+        54,
+        60,
+        106,
+        129,
+        204
+      ],
+      "accounts": [
+        {
+          "name": "relayer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "pool_state",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  111,
+                  111,
+                  108,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "config",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  101,
+                  114,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114,
+                  95,
+                  99,
+                  111,
+                  110,
+                  102,
+                  105,
+                  103
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "nullifier_marker",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  110,
+                  117,
+                  108,
+                  108,
+                  105,
+                  102,
+                  105,
+                  101,
+                  114
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "nullifier_hash"
+              }
+            ]
+          }
+        },
+        {
+          "name": "recipient",
+          "docs": [
+            "is bound through on-chain tx_hash recomputation and Groth16 public input",
+            "verification. In mock verifier mode it is bound through the local-test-only",
+            "proof fixture: recipient bytes appear in proof_c[0..32] and enter tx_hash",
+            "via pubkeys_hash (proof_b[0..32])."
+          ],
+          "writable": true
+        },
+        {
+          "name": "note_tree_state",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  110,
+                  111,
+                  116,
+                  101,
+                  95,
+                  116,
+                  114,
+                  101,
+                  101
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "proof_a",
+          "type": {
+            "array": [
+              "u8",
+              64
+            ]
+          }
+        },
+        {
+          "name": "proof_b",
+          "type": {
+            "array": [
+              "u8",
+              128
+            ]
+          }
+        },
+        {
+          "name": "proof_c",
+          "type": {
+            "array": [
+              "u8",
+              64
+            ]
+          }
+        },
+        {
+          "name": "root",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        },
+        {
+          "name": "nullifier_hash",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        },
+        {
+          "name": "denomination",
+          "type": "u64"
+        },
+        {
+          "name": "fee",
+          "type": "u64"
+        },
+        {
+          "name": "expiry_slot",
+          "type": "u64"
+        },
+        {
+          "name": "circuit_version",
+          "type": "u64"
+        }
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "name": "NoteTreeState",
+      "discriminator": [
+        37,
+        238,
+        107,
+        83,
+        189,
+        18,
+        107,
+        116
+      ]
+    },
+    {
+      "name": "NullifierMarker",
+      "discriminator": [
+        160,
+        124,
+        83,
+        42,
+        185,
+        14,
+        141,
+        101
+      ]
+    },
+    {
+      "name": "PoolState",
+      "discriminator": [
+        247,
+        237,
+        227,
+        245,
+        215,
+        195,
+        222,
+        70
+      ]
+    },
+    {
+      "name": "Psr1DomainRegistration",
+      "discriminator": [
+        165,
+        62,
+        175,
+        228,
+        123,
+        166,
+        218,
+        58
+      ]
+    },
+    {
+      "name": "Psr1ShardFrontier",
+      "discriminator": [
+        1,
+        247,
+        70,
+        191,
+        63,
+        136,
+        208,
+        175
+      ]
+    },
+    {
+      "name": "VerifierConfig",
+      "discriminator": [
+        176,
+        103,
+        248,
+        36,
+        138,
+        167,
+        176,
+        220
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "DepositReceived",
+      "discriminator": [
+        9,
+        208,
+        152,
+        63,
+        64,
+        32,
+        185,
+        118
+      ]
+    },
+    {
+      "name": "NoteDeposited",
+      "discriminator": [
+        27,
+        177,
+        212,
+        105,
+        19,
+        136,
+        143,
+        45
+      ]
+    },
+    {
+      "name": "NullifierConsumed",
+      "discriminator": [
+        116,
+        24,
+        170,
+        52,
+        187,
+        132,
+        74,
+        53
+      ]
+    },
+    {
+      "name": "ProtocolPaused",
+      "discriminator": [
+        35,
+        111,
+        245,
+        138,
+        237,
+        199,
+        79,
+        223
+      ]
+    },
+    {
+      "name": "ProtocolUnpaused",
+      "discriminator": [
+        248,
+        204,
+        112,
+        239,
+        72,
+        67,
+        127,
+        216
+      ]
+    },
+    {
+      "name": "Psr1TransitionAccepted",
+      "discriminator": [
+        77,
+        190,
+        193,
+        32,
+        59,
+        40,
+        189,
+        81
+      ]
+    },
+    {
+      "name": "VerifierConfigUpdated",
+      "discriminator": [
+        205,
+        34,
+        160,
+        252,
+        177,
+        234,
+        231,
+        191
+      ]
+    },
+    {
+      "name": "WithdrawExecuted",
+      "discriminator": [
+        132,
+        197,
+        103,
+        54,
+        18,
+        141,
+        117,
+        0
+      ]
+    },
+    {
+      "name": "ZkWithdrawExecuted",
+      "discriminator": [
+        185,
+        14,
+        179,
+        200,
+        181,
+        40,
+        148,
+        245
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "code": 6000,
+      "name": "Paused",
+      "msg": "Contract is paused"
+    },
+    {
+      "code": 6001,
+      "name": "InvalidChainId",
+      "msg": "Invalid chain ID"
+    },
+    {
+      "code": 6002,
+      "name": "SettlementExpired",
+      "msg": "Settlement expired"
+    },
+    {
+      "code": 6003,
+      "name": "InvalidAmount",
+      "msg": "Invalid withdrawal amount"
+    },
+    {
+      "code": 6004,
+      "name": "InvalidFee",
+      "msg": "Invalid fee"
+    },
+    {
+      "code": 6005,
+      "name": "FeeTooLow",
+      "msg": "Fee too low"
+    },
+    {
+      "code": 6006,
+      "name": "InsufficientPoolBalance",
+      "msg": "Insufficient pool balance"
+    },
+    {
+      "code": 6007,
+      "name": "NullifierAlreadyUsed",
+      "msg": "Nullifier already used"
+    },
+    {
+      "code": 6008,
+      "name": "ArithmeticOverflow",
+      "msg": "Arithmetic overflow"
+    },
+    {
+      "code": 6009,
+      "name": "Unauthorized",
+      "msg": "Unauthorized"
+    },
+    {
+      "code": 6010,
+      "name": "BindingMismatch",
+      "msg": "Binding mismatch"
+    },
+    {
+      "code": 6011,
+      "name": "InvalidAccountData",
+      "msg": "Invalid account data"
+    },
+    {
+      "code": 6012,
+      "name": "AttestationFailed",
+      "msg": "Attestation failed"
+    },
+    {
+      "code": 6013,
+      "name": "UnauthorizedAdmin",
+      "msg": "Unauthorized admin: signer is not config.admin_authority"
+    },
+    {
+      "code": 6014,
+      "name": "InvalidThreshold",
+      "msg": "Invalid threshold: must be > 0 and <= verifier count"
+    },
+    {
+      "code": 6015,
+      "name": "DuplicateVerifier",
+      "msg": "Duplicate verifier pubkey in set"
+    },
+    {
+      "code": 6016,
+      "name": "TooManyVerifiers",
+      "msg": "Verifier count exceeds MAX_VERIFIERS"
+    },
+    {
+      "code": 6017,
+      "name": "EmptyVerifierSet",
+      "msg": "Verifier set must not be empty"
+    },
+    {
+      "code": 6018,
+      "name": "DefaultVerifierKey",
+      "msg": "Default pubkey (all zeros) not allowed as verifier"
+    },
+    {
+      "code": 6019,
+      "name": "UnknownMerkleRoot",
+      "msg": "Merkle root not in allowed_roots registry"
+    },
+    {
+      "code": 6020,
+      "name": "DefaultMerkleRoot",
+      "msg": "Default (all-zeros) value not allowed as Merkle root"
+    },
+    {
+      "code": 6021,
+      "name": "DuplicateMerkleRoot",
+      "msg": "Merkle root already present in allowed_roots"
+    },
+    {
+      "code": 6022,
+      "name": "MerkleRootNotFound",
+      "msg": "Merkle root not found in allowed_roots"
+    },
+    {
+      "code": 6023,
+      "name": "MerkleRootSetFull",
+      "msg": "Merkle root registry is at capacity (MAX_ROOTS)"
+    },
+    {
+      "code": 6024,
+      "name": "AlreadyMigrated",
+      "msg": "Account is already at the current layout size; migration not needed"
+    },
+    {
+      "code": 6025,
+      "name": "UnexpectedAccountSize",
+      "msg": "Account size does not match the expected legacy or current layout"
+    },
+    {
+      "code": 6026,
+      "name": "InvalidDepositAmount",
+      "msg": "Deposit amount must be greater than zero"
+    },
+    {
+      "code": 6027,
+      "name": "InvalidCommitment",
+      "msg": "Commitment must be a non-zero BN254 Fr element"
+    },
+    {
+      "code": 6028,
+      "name": "NonCanonicalCommitment",
+      "msg": "Commitment is not a canonical BN254 Fr element (>= field modulus)"
+    },
+    {
+      "code": 6029,
+      "name": "InvalidDenomination",
+      "msg": "Denomination is not in the allowed bucket set"
+    },
+    {
+      "code": 6030,
+      "name": "TreeFull",
+      "msg": "Merkle tree is full (leaf_count >= capacity)"
+    },
+    {
+      "code": 6031,
+      "name": "InvalidTreeDepth",
+      "msg": "Note tree has unexpected tree_depth; was it initialized by a compatible version?"
+    },
+    {
+      "code": 6032,
+      "name": "UnauthorizedRootSubmitter",
+      "msg": "Unauthorized root submitter: signer is not config.root_submitter_authority"
+    },
+    {
+      "code": 6033,
+      "name": "InvalidRootSubmitterAuthority",
+      "msg": "Invalid root submitter authority: default pubkey (all zeros) is not allowed"
+    },
+    {
+      "code": 6034,
+      "name": "NoAllowedRootsConfigured",
+      "msg": "Merkle root allowlist is empty; no ZK withdrawals possible until a root is submitted"
+    },
+    {
+      "code": 6035,
+      "name": "InvalidProof",
+      "msg": "Groth16 proof verification failed"
+    },
+    {
+      "code": 6036,
+      "name": "InvalidCircuitVersion",
+      "msg": "circuit_version does not match the supported verifier version"
+    },
+    {
+      "code": 6037,
+      "name": "HashComputationFailed",
+      "msg": "Poseidon hash computation failed"
+    },
+    {
+      "code": 6038,
+      "name": "NonCanonicalRoot",
+      "msg": "root is not a canonical BN254 Fr element"
+    },
+    {
+      "code": 6039,
+      "name": "NonCanonicalNullifierHash",
+      "msg": "nullifier_hash is not a canonical BN254 Fr element"
+    },
+    {
+      "code": 6040,
+      "name": "ClaimExpired",
+      "msg": "Claim action expired (current slot is past expiry_slot)"
+    },
+    {
+      "code": 6041,
+      "name": "NonCanonicalClaimIntentHash",
+      "msg": "claim_intent_hash is not a canonical BN254 Fr element"
+    },
+    {
+      "code": 6042,
+      "name": "NonCanonicalClaimContextCommitment",
+      "msg": "claim_context_commitment is not a canonical BN254 Fr element"
+    },
+    {
+      "code": 6043,
+      "name": "ClaimIntentHashMismatch",
+      "msg": "claim_intent_hash does not match the on-chain recomputation"
+    },
+    {
+      "code": 6044,
+      "name": "ClaimVerifierUnavailable",
+      "msg": "No PRIVATE_CLAIM_V1 verifying key is integrated; private_claim fails closed"
+    },
+    {
+      "code": 6045,
+      "name": "NoteTreeRootUnknown",
+      "msg": "root is not present in the program-maintained canonical root ring"
+    },
+    {
+      "code": 6046,
+      "name": "NoteTreeNotInitialized",
+      "msg": "note tree is not initialized; canonical root history is unavailable"
+    },
+    {
+      "code": 6047,
+      "name": "CustodyFloorViolation",
+      "msg": "withdrawal would reduce the pool below the note-backing floor"
+    },
+    {
+      "code": 6048,
+      "name": "NoteBackingUnderflow",
+      "msg": "note-backing floor underflow: a withdrawal exceeded the recorded backing"
+    },
+    {
+      "code": 6049,
+      "name": "NotPaused",
+      "msg": "protocol must be paused for this migration; unpaused migration is not authorized"
+    },
+    {
+      "code": 6050,
+      "name": "Psr1InputCountExceeded",
+      "msg": "PSR transition supplies more inputs than N_IN"
+    },
+    {
+      "code": 6051,
+      "name": "Psr1OutputCountExceeded",
+      "msg": "PSR transition supplies more outputs than N_OUT"
+    },
+    {
+      "code": 6052,
+      "name": "Psr1AccountShapeMismatch",
+      "msg": "PSR optional-account presence does not match the transition's activity"
+    },
+    {
+      "code": 6053,
+      "name": "Psr1WindowInverted",
+      "msg": "PSR validity window is inverted (w_lo > w_hi)"
+    },
+    {
+      "code": 6054,
+      "name": "Psr1WindowNotOpen",
+      "msg": "PSR validity window is not open yet (slot < w_lo)"
+    },
+    {
+      "code": 6055,
+      "name": "Psr1WindowExpired",
+      "msg": "PSR validity window has expired (slot > w_hi)"
+    },
+    {
+      "code": 6056,
+      "name": "Psr1NonCanonicalEphemeral",
+      "msg": "PSR ephemeral public E is not a canonical Fr"
+    },
+    {
+      "code": 6057,
+      "name": "Psr1ZeroEphemeral",
+      "msg": "PSR ephemeral public E is zero"
+    },
+    {
+      "code": 6058,
+      "name": "Psr1NonCanonicalNullifier",
+      "msg": "PSR active nullifier is not a canonical Fr"
+    },
+    {
+      "code": 6059,
+      "name": "Psr1PadNullifierAsActive",
+      "msg": "PSR active nullifier equals the slot-padding nullifier"
+    },
+    {
+      "code": 6060,
+      "name": "Psr1NullifiersNotStrictlyAscending",
+      "msg": "PSR active nullifiers are not strictly ascending"
+    },
+    {
+      "code": 6061,
+      "name": "Psr1NonCanonicalCommitment",
+      "msg": "PSR active commitment is not a canonical Fr"
+    },
+    {
+      "code": 6062,
+      "name": "Psr1PadCommitmentAsActive",
+      "msg": "PSR active commitment equals the slot-padding commitment"
+    },
+    {
+      "code": 6063,
+      "name": "Psr1NonCanonicalPayload",
+      "msg": "PSR payload component is not a canonical Fr"
+    },
+    {
+      "code": 6064,
+      "name": "Psr1RootIndexOutOfRange",
+      "msg": "PSR root index is outside the root ring"
+    },
+    {
+      "code": 6065,
+      "name": "Psr1FrontierAddressMismatch",
+      "msg": "PSR shard frontier is not the canonical PDA of its stored shard id"
+    },
+    {
+      "code": 6066,
+      "name": "Psr1SourceFrontierInvalid",
+      "msg": "PSR source frontier is not a program-owned shard frontier"
+    },
+    {
+      "code": 6067,
+      "name": "Psr1RootNotRetained",
+      "msg": "PSR root ring entry at the root index is empty"
+    },
+    {
+      "code": 6068,
+      "name": "Psr1ShardCapacityExceeded",
+      "msg": "PSR destination shard has no capacity for the outputs"
+    },
+    {
+      "code": 6069,
+      "name": "Psr1PublicationRecordAddressMismatch",
+      "msg": "PSR publication record is not the canonical PDA of the transition id"
+    },
+    {
+      "code": 6070,
+      "name": "Psr1TransitionAlreadyAccepted",
+      "msg": "PSR transition id was already accepted"
+    },
+    {
+      "code": 6071,
+      "name": "Psr1NullifierMarkerAddressMismatch",
+      "msg": "PSR nullifier marker is not the canonical PDA of the nullifier"
+    },
+    {
+      "code": 6072,
+      "name": "Psr1NullifierAlreadyConsumed",
+      "msg": "PSR nullifier was already consumed"
+    },
+    {
+      "code": 6073,
+      "name": "Psr1TargetAccountInvalid",
+      "msg": "PSR replay target account is foreign-owned, carries data, or is the payer"
+    },
+    {
+      "code": 6074,
+      "name": "Psr1BindRecomputationFailed",
+      "msg": "PSR BIND recomputation failed"
+    },
+    {
+      "code": 6075,
+      "name": "Psr1InternalInvariant",
+      "msg": "PSR internal invariant violated"
+    },
+    {
+      "code": 6076,
+      "name": "Psr1ShardIdZero",
+      "msg": "PSR shard id 0 is reserved and has no frontier"
+    },
+    {
+      "code": 6077,
+      "name": "Psr1DomainRegistrationAddressMismatch",
+      "msg": "PSR domain registration is not the canonical domain-1 PDA"
+    },
+    {
+      "code": 6078,
+      "name": "Psr1DomainRegistrationNonconforming",
+      "msg": "PSR domain registration does not conform to domain 1"
+    },
+    {
+      "code": 6079,
+      "name": "Psr1DomainInactive",
+      "msg": "PSR domain is inactive; effect legs are refused"
+    },
+    {
+      "code": 6080,
+      "name": "Psr1DomainStatusUnchanged",
+      "msg": "PSR domain status is already the requested value"
+    },
+    {
+      "code": 6081,
+      "name": "Psr1DepositorInvalid",
+      "msg": "PSR depositor is not a valid System-owned funding signer"
+    },
+    {
+      "code": 6082,
+      "name": "Psr1RecipientInvalid",
+      "msg": "PSR recipient is executable or aliases a forbidden account"
+    },
+    {
+      "code": 6083,
+      "name": "Psr1AdmitMeasurementMismatch",
+      "msg": "PSR measured admission does not equal the bound amount"
+    },
+    {
+      "code": 6084,
+      "name": "Psr1SettleMeasurementMismatch",
+      "msg": "PSR measured settlement does not equal the bound amount"
+    },
+    {
+      "code": 6085,
+      "name": "Psr1InsufficientReserve",
+      "msg": "PSR reserve backing is below the settlement amount"
+    },
+    {
+      "code": 6086,
+      "name": "Psr1LiabilityOverflow",
+      "msg": "PSR domain liability would overflow"
+    },
+    {
+      "code": 6087,
+      "name": "Psr1LiabilityUnderflow",
+      "msg": "PSR domain liability would underflow"
+    },
+    {
+      "code": 6088,
+      "name": "Psr1ReserveInvariantViolated",
+      "msg": "PSR reserve backing is below its liability or rent floor"
+    }
+  ],
+  "types": [
+    {
+      "name": "DepositReceived",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "depositor",
+            "type": "pubkey"
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          },
+          {
+            "name": "slot",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "NoteDeposited",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "commitment",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "denomination",
+            "type": "u64"
+          },
+          {
+            "name": "leaf_index",
+            "type": "u64"
+          },
+          {
+            "name": "depositor",
+            "type": "pubkey"
+          },
+          {
+            "name": "slot",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "NoteTreeState",
+      "docs": [
+        "Canonical, program-maintained note tree state (contract §1.3).",
+        "",
+        "The four appended fields turn this account from a bare leaf counter into the",
+        "sole authority on which Merkle roots a value-bearing ZK withdrawal may use.",
+        "`deposit_note` is the ONLY writer of `filled_subtrees`, `recent_roots`,",
+        "`recent_roots_index` and `current_root`; `withdraw_zk` reads them and never",
+        "consults `config.allowed_roots`."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "leaf_count",
+            "type": "u64"
+          },
+          {
+            "name": "tree_depth",
+            "type": "u8"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "padding",
+            "type": {
+              "array": [
+                "u8",
+                6
+              ]
+            }
+          },
+          {
+            "name": "filled_subtrees",
+            "docs": [
+              "Incremental-append frontier. `filled_subtrees[i]` is the most recent",
+              "complete subtree of height `i` whose sibling is still outstanding."
+            ],
+            "type": {
+              "array": [
+                {
+                  "array": [
+                    "u8",
+                    32
+                  ]
+                },
+                20
+              ]
+            }
+          },
+          {
+            "name": "recent_roots",
+            "docs": [
+              "Canonical root ring. A withdrawal root is accepted only if it is nonzero",
+              "and equal to one of these entries."
+            ],
+            "type": {
+              "array": [
+                {
+                  "array": [
+                    "u8",
+                    32
+                  ]
+                },
+                32
+              ]
+            }
+          },
+          {
+            "name": "recent_roots_index",
+            "docs": [
+              "Next write position in `recent_roots`, advancing modulo the window."
+            ],
+            "type": "u8"
+          },
+          {
+            "name": "current_root",
+            "docs": [
+              "The root after the most recent append. Equal to `EMPTY_SUBTREES[20]` for",
+              "a freshly initialized or freshly reset tree."
+            ],
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "NullifierConsumed",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "nullifier",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "slot",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "NullifierMarker",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "used",
+            "type": "bool"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PoolState",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "authority",
+            "type": "pubkey"
+          },
+          {
+            "name": "total_deposits",
+            "type": "u64"
+          },
+          {
+            "name": "total_withdrawals",
+            "type": "u64"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "note_backed_lamports",
+            "docs": [
+              "CONSERVATIVE NOTE-BACKING / RESERVE FLOOR `B` (contract §3.3).",
+              "",
+              "Deposited canonical note value minus successfully withdrawn canonical",
+              "note value. It is an UPPER BOUND on currently redeemable withdrawal",
+              "liability, never an exact measure of it, and it must never be described",
+              "as exact liability.",
+              "",
+              "Transitions, exhaustively:",
+              "successful `deposit_note(C, D)`   `B += D`",
+              "successful `withdraw_zk(.., D)`   `B -= D` (checked; underflow aborts)",
+              "successful `private_claim`        UNCHANGED — the handler has neither",
+              "the pool account nor a public",
+              "denomination, so a sacrificially",
+              "claimed note stops being redeemable",
+              "while its amount stays reserved",
+              "plain `deposit` / raw transfer    UNCHANGED (committee-custodied surplus)",
+              "committee non-ZK `withdraw(W)`    UNCHANGED, and permitted only if the",
+              "post-withdraw spendable pool >= B",
+              "failed or replayed operation      UNCHANGED",
+              "",
+              "`B >= L` always after deposit binding; `B > L` permanently whenever a",
+              "note was claimed sacrificially, a commitment was duplicated, or two notes",
+              "share one secret. Over-reservation is the SAFE direction: it constrains",
+              "the committee further and can never permit an over-withdrawal. Do not",
+              "\"correct\" it into exact accounting — blindly decrementing `B` on",
+              "`private_claim` would be unsafe because that handler authenticates no",
+              "amount, and inferring one from caller input would open a new hole."
+            ],
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ProtocolPaused",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "admin",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ProtocolUnpaused",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "admin",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Psr1DomainRegistration",
+      "docs": [
+        "The registration account of domain 1. It IS the domain's exclusive reserve: the",
+        "lamports above its rent floor are the counted backing, and `liability` is `L_1`."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "domain_id",
+            "type": "u64"
+          },
+          {
+            "name": "interface_identity",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "active",
+            "type": "bool"
+          },
+          {
+            "name": "liability",
+            "type": "u64"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Psr1InputArgs",
+      "docs": [
+        "One consumed input: the ring slot of the proved root in its source shard, and NF."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "root_index",
+            "type": "u8"
+          },
+          {
+            "name": "nullifier",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Psr1OutputArgs",
+      "docs": [
+        "One positive output: its commitment and the six transported components in selector",
+        "order 0, 1, 2, 3, 4, 6."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "commitment",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "payload",
+            "type": {
+              "array": [
+                {
+                  "array": [
+                    "u8",
+                    32
+                  ]
+                },
+                6
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Psr1RootRing",
+      "docs": [
+        "A shard's retained roots: program-written, append-only, bounded.",
+        "",
+        "An entry is either all-zero (\"never written\") or a root the program computed",
+        "after an insertion batch. Zero is never admitted, so an unwritten slot can never",
+        "satisfy membership. Nothing outside this module can write an entry."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "entries",
+            "type": {
+              "array": [
+                {
+                  "array": [
+                    "u8",
+                    32
+                  ]
+                },
+                32
+              ]
+            }
+          },
+          {
+            "name": "next",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Psr1ShardFrontier",
+      "docs": [
+        "One PSR commitment shard: the B06 frontier at `d = 18` plus its root ring.",
+        "",
+        "`levels` mirrors the accepted B06 frontier invariant over levels `0 ..= 18`:",
+        "level `h` is occupied exactly when bit `h` of `next_append_index` is set, and an",
+        "unoccupied level is all-zero. Occupancy is DERIVED, never stored. Level 18 is",
+        "written only by the final append and holds the full tree's root.",
+        "",
+        "Fields are module-private: only `initial` creates a state and only",
+        "`append_positive_outputs` changes one."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "shard_id",
+            "type": "u64"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "next_append_index",
+            "type": "u32"
+          },
+          {
+            "name": "levels",
+            "type": {
+              "array": [
+                {
+                  "array": [
+                    "u8",
+                    32
+                  ]
+                },
+                19
+              ]
+            }
+          },
+          {
+            "name": "ring",
+            "type": {
+              "defined": {
+                "name": "Psr1RootRing"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Psr1TransitionAccepted",
+      "docs": [
+        "Emitted once, at the writer's success point (P7.5). Carries no NF, TID, E, payload or",
+        "key. Presence in logs is not durable success; see the module comment."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "destination_shard_id",
+            "type": "u64"
+          },
+          {
+            "name": "first_leaf_index",
+            "type": "u32"
+          },
+          {
+            "name": "inserted_count",
+            "type": "u8"
+          },
+          {
+            "name": "post_root",
+            "type": {
+              "option": {
+                "array": [
+                  "u8",
+                  32
+                ]
+              }
+            }
+          },
+          {
+            "name": "admit_lamports",
+            "type": "u64"
+          },
+          {
+            "name": "settle_lamports",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "VerifierConfig",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "admin_authority",
+            "type": "pubkey"
+          },
+          {
+            "name": "attester_pubkey",
+            "type": "pubkey"
+          },
+          {
+            "name": "root_submitter_authority",
+            "type": "pubkey"
+          },
+          {
+            "name": "chain_id",
+            "type": "u64"
+          },
+          {
+            "name": "paused",
+            "type": "bool"
+          },
+          {
+            "name": "threshold",
+            "type": "u8"
+          },
+          {
+            "name": "verifier_pubkeys",
+            "type": {
+              "vec": "pubkey"
+            }
+          },
+          {
+            "name": "allowed_roots",
+            "type": {
+              "vec": {
+                "array": [
+                  "u8",
+                  32
+                ]
+              }
+            }
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "VerifierConfigUpdated",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "admin",
+            "type": "pubkey"
+          },
+          {
+            "name": "threshold",
+            "type": "u8"
+          },
+          {
+            "name": "verifier_count",
+            "type": "u8"
+          },
+          {
+            "name": "paused",
+            "type": "bool"
+          }
+        ]
+      }
+    },
+    {
+      "name": "WithdrawExecuted",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "intent_hash",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "handshake_hash",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "nullifier",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "recipient",
+            "type": "pubkey"
+          },
+          {
+            "name": "relayer",
+            "type": "pubkey"
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          },
+          {
+            "name": "fee",
+            "type": "u64"
+          },
+          {
+            "name": "signer_count",
+            "type": "u8"
+          },
+          {
+            "name": "threshold",
+            "type": "u8"
+          },
+          {
+            "name": "slot",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "WithdrawIntent",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "commitment",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "nullifier",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "recipient",
+            "type": "pubkey"
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          },
+          {
+            "name": "fee",
+            "type": "u64"
+          },
+          {
+            "name": "relayer",
+            "type": "pubkey"
+          },
+          {
+            "name": "chain_id",
+            "type": "u64"
+          },
+          {
+            "name": "nonce",
+            "type": "u64"
+          },
+          {
+            "name": "audit_hash",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "policy_id",
+            "type": "u8"
+          },
+          {
+            "name": "merkle_root",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "ZkWithdrawExecuted",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "nullifier_hash",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "recipient",
+            "type": "pubkey"
+          },
+          {
+            "name": "relayer",
+            "type": "pubkey"
+          },
+          {
+            "name": "denomination",
+            "type": "u64"
+          },
+          {
+            "name": "fee",
+            "type": "u64"
+          },
+          {
+            "name": "circuit_version",
+            "type": "u64"
+          },
+          {
+            "name": "slot",
+            "type": "u64"
+          }
+        ]
+      }
+    }
+  ],
+  "constants": [
+    {
+      "name": "SEED",
+      "type": "string",
+      "value": "\"anchor\""
+    }
+  ]
+}

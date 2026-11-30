@@ -1,0 +1,768 @@
+# PSR-1 Lite V1 publication manifest (tab-separated).
+# This manifest lists every tracked publication file except itself.
+# SOURCE rows: one per entry of source tree 9eb383823317108e3b30015aa5b4e154b6ebb01f (387 rows), in Git tree order.
+#   columns: SOURCE, mode, blob, path, disposition (UNCHANGED | DERIVED | EXCLUDED), destination (path or -),
+#   original_sha256 (DERIVED rows: SHA-256 of the original file; otherwise -)
+# DESTINATION rows: one per tracked publication file except this manifest (374 rows), in path order.
+#   columns: DESTINATION, path, mode, sha256, blob, source (source path, or NEW for a new publication document)
+SOURCE	100644	e48157190dbde4f99664ca4007a4e66e343b369f	.github/workflows/ci.yml	UNCHANGED	.github/workflows/ci.yml	-
+SOURCE	100644	2e8489de78dd97aa071e58353199cd762fa9cd9d	.gitignore	UNCHANGED	.gitignore	-
+SOURCE	100644	414258343f682e52142eeb3fe08b13c753c10e31	.prettierignore	UNCHANGED	.prettierignore	-
+SOURCE	100644	e03b0f5539fc701529d1c825f4b4e47a8905e586	Anchor.toml	UNCHANGED	Anchor.toml	-
+SOURCE	100644	f2727246a9530ae8548c853ba96923379a5882e1	Cargo.lock	UNCHANGED	Cargo.lock	-
+SOURCE	100644	3c4ba877f4c611a6182c4026c9906dbe6269d3b5	Cargo.toml	UNCHANGED	Cargo.toml	-
+SOURCE	100644	b0eb11cb6c12d5a871668973f5981a69bbdc0ffe	LICENSE	UNCHANGED	LICENSE	-
+SOURCE	100644	f289af38205ee56ab6be029c0f9b2fdcbc90749f	README.md	EXCLUDED	-	-
+SOURCE	100644	4e2885031ded40e8828b33e44876c9932d06fff5	circuits/DEPOSIT_NOTE_BIND_V1.circom	UNCHANGED	circuits/DEPOSIT_NOTE_BIND_V1.circom	-
+SOURCE	100644	0467b24a66504dad58ddb86870abd85dcf671840	circuits/PRIVATE_CLAIM_V1.circom	UNCHANGED	circuits/PRIVATE_CLAIM_V1.circom	-
+SOURCE	100644	4c615ccdc46a8c00d6c6999f8924ab10848c17c7	circuits/PSR1_RELATION_V1.circom	UNCHANGED	circuits/PSR1_RELATION_V1.circom	-
+SOURCE	100644	d56f9067dea33eb597bd49aeaf3d8c45fb205ac5	circuits/README.md	UNCHANGED	circuits/README.md	-
+SOURCE	100644	6128ca776187893b4f7c515761d5bc82cb2ed6cd	circuits/WITHDRAW_SOL_V1.circom	UNCHANGED	circuits/WITHDRAW_SOL_V1.circom	-
+SOURCE	100644	40dd14153efda3701d590a788f320306539fecd4	circuits/package.json	UNCHANGED	circuits/package.json	-
+SOURCE	100644	5629397d79d12e216e2760078e443c35ec8d768b	crates/shielded-pool-interface/Cargo.toml	UNCHANGED	crates/shielded-pool-interface/Cargo.toml	-
+SOURCE	100644	2179791bed6ef0921d4b8118e3d67446898125f9	crates/shielded-pool-interface/examples/parity_vectors.rs	UNCHANGED	crates/shielded-pool-interface/examples/parity_vectors.rs	-
+SOURCE	100644	d7239a59ffee7267d9be4f387e1243db293ad775	crates/shielded-pool-interface/src/commitment.rs	UNCHANGED	crates/shielded-pool-interface/src/commitment.rs	-
+SOURCE	100644	bbe1c4dbe5906e388f6d5a7c9472992a649a7782	crates/shielded-pool-interface/src/instruction.rs	UNCHANGED	crates/shielded-pool-interface/src/instruction.rs	-
+SOURCE	100644	47c3737bc86c89ae57ef18f56e23bd8d39f65fdd	crates/shielded-pool-interface/src/lib.rs	UNCHANGED	crates/shielded-pool-interface/src/lib.rs	-
+SOURCE	100644	7bf03a825edc7818552803865e3e1939ce2a335f	crates/shielded-pool-interface/src/pda.rs	UNCHANGED	crates/shielded-pool-interface/src/pda.rs	-
+SOURCE	100644	0db61d3b1415a6fa9e110964b9828c7c35ba340b	crates/shielded-pool-interface/src/state.rs	UNCHANGED	crates/shielded-pool-interface/src/state.rs	-
+SOURCE	100644	bebcb7d6398e67b3ee2e71b7008a59109755d9d3	docs/ADAPTER_MODEL.md	UNCHANGED	docs/ADAPTER_MODEL.md	-
+SOURCE	100644	e38c3a3ee6ff3dbc63a6086385cbacda2d8eae28	docs/DELAYED_ADAPTER_BINDING.md	UNCHANGED	docs/DELAYED_ADAPTER_BINDING.md	-
+SOURCE	100644	a526757d19e1b1142f0dd9798f6dca9c7fc74613	docs/DEPOSIT_NOTE_BIND_V1.md	UNCHANGED	docs/DEPOSIT_NOTE_BIND_V1.md	-
+SOURCE	100644	b96b72d164ec7b9523e400f4db8a33f7ee4ecd56	docs/DEVNET_ALPHA_RUNBOOK.md	UNCHANGED	docs/DEVNET_ALPHA_RUNBOOK.md	-
+SOURCE	100644	cb3702959ba04af5b5b8b4abb3c25036c528ef91	docs/DEVNET_ALPHA_TESTER_QUICKSTART.md	UNCHANGED	docs/DEVNET_ALPHA_TESTER_QUICKSTART.md	-
+SOURCE	100644	7280df47028c53a9f5656cf3f32cfbe4a356ad95	docs/DEVNET_UPGRADE_RUNBOOK.md	UNCHANGED	docs/DEVNET_UPGRADE_RUNBOOK.md	-
+SOURCE	100644	5548580f14b251e92a504a9472b80b08572e1a23	docs/DIAGNOSTIC_LAYER_SCOPE.md	UNCHANGED	docs/DIAGNOSTIC_LAYER_SCOPE.md	-
+SOURCE	100644	e797e633544bc991bec21bfcf1269472ab190bb2	docs/FREEZE_MATRIX.md	UNCHANGED	docs/FREEZE_MATRIX.md	-
+SOURCE	100644	6abbcb582438f5245038277d9a26bcfd69e54bff	docs/HIDDEN_EXIT_COMMITMENT.md	UNCHANGED	docs/HIDDEN_EXIT_COMMITMENT.md	-
+SOURCE	100644	168af3e429f39e17dad23b11938738bf0801bc75	docs/INCIDENT_RESPONSE.md	UNCHANGED	docs/INCIDENT_RESPONSE.md	-
+SOURCE	100644	8d77b00b6c7f5aa896cade28e51d2cd60f9ef24d	docs/KNOWN_LIMITATIONS.md	UNCHANGED	docs/KNOWN_LIMITATIONS.md	-
+SOURCE	100644	b901b9ec34fee22c17802ea8f9c8edf3137c4047	docs/PRIVACY_DIAGNOSTIC_MODEL.md	UNCHANGED	docs/PRIVACY_DIAGNOSTIC_MODEL.md	-
+SOURCE	100644	acd4dae2158a847322d90eb63f0fcda50c15597b	docs/PRIVACY_SURFACE_MODEL.md	UNCHANGED	docs/PRIVACY_SURFACE_MODEL.md	-
+SOURCE	100644	0f6481698099f95e4519cb317d28fad2d886e711	docs/PRIVATE_CLAIM_V1.md	UNCHANGED	docs/PRIVATE_CLAIM_V1.md	-
+SOURCE	100644	16c183c0cf81108a5413cb60b84ad1a9250373c5	docs/PRIVATE_CLAIM_V1_DEVNET_PROMOTION_PLAN.md	UNCHANGED	docs/PRIVATE_CLAIM_V1_DEVNET_PROMOTION_PLAN.md	-
+SOURCE	100644	c28f409399b2dc6c7e3201d13fd125b0ad9dedff	docs/PRIVATE_CLAIM_V1_DEVNET_PROMOTION_RESULT.md	UNCHANGED	docs/PRIVATE_CLAIM_V1_DEVNET_PROMOTION_RESULT.md	-
+SOURCE	100644	873033df0cba40c00b3eb41607bf2196946d2b46	docs/PRIVATE_CLAIM_V1_DEVNET_PROMOTION_RESULT_TEMPLATE.md	UNCHANGED	docs/PRIVATE_CLAIM_V1_DEVNET_PROMOTION_RESULT_TEMPLATE.md	-
+SOURCE	100644	5f14554d119afa1902cbea57a609fd5a5e450e00	docs/PRIVATE_CLAIM_V1_IMPLEMENTATION_DECISIONS.md	EXCLUDED	-	-
+SOURCE	100644	9fb127ea26c5f44310483fd8ba285a1c6536b790	docs/PRIVATE_CLAIM_V1_IMPLEMENTATION_PLAN.md	EXCLUDED	-	-
+SOURCE	100644	4dbf6b9b1affc5553e231e2b5fe695a074176195	docs/PRIVATE_CLAIM_V1_M2_COMPLETION_SUMMARY.md	UNCHANGED	docs/PRIVATE_CLAIM_V1_M2_COMPLETION_SUMMARY.md	-
+SOURCE	100644	4aa3ff43f70c7c5413111f53a25b3f734d8008c5	docs/PRIVATE_CLAIM_V1_STAGE0_PREFLIGHT.md	EXCLUDED	-	-
+SOURCE	100644	97709382897ca3152ec6261971b9266078b9f5fd	docs/PRIVATE_CLAIM_V1_STAGE2C_PREFLIGHT.md	EXCLUDED	-	-
+SOURCE	100644	7e45dd9643801c65ffa7fadcb3a2714a9bc7fa47	docs/PRIVATE_CLAIM_V1_STAGE3A_BUILDER_WITNESS_REHEARSAL.md	EXCLUDED	-	-
+SOURCE	100644	fc88cb8b8af8c6ce7fe8e46ca322004b1c70f640	docs/PRIVATE_CLAIM_V1_STAGE3B_VERIFIER_EXPORT_PLAN.md	EXCLUDED	-	-
+SOURCE	100644	9ea3a126a9100a2a584c15a9b78bdaa771c1032d	docs/PRIVATE_CLAIM_V1_STAGE3C_PROOF_VERIFIER_REHEARSAL.md	EXCLUDED	-	-
+SOURCE	100644	1a305ded8090f39b83423fd910e2091791191b06	docs/PRIVATE_CLAIM_V1_STAGE4A_INTEGRATION_BOUNDARY.md	UNCHANGED	docs/PRIVATE_CLAIM_V1_STAGE4A_INTEGRATION_BOUNDARY.md	-
+SOURCE	100644	8afa20d1ddf60389a5ee489d1312b5ff42b7126e	docs/PRIVATE_CLAIM_V1_STAGE4B_VK_EXPORT_REHEARSAL.md	EXCLUDED	-	-
+SOURCE	100644	6e1881dbf8478f890d245ca5784e200ec0d8163e	docs/PRIVATE_CLAIM_V1_STAGE4B_VK_PROMOTION_READINESS.md	UNCHANGED	docs/PRIVATE_CLAIM_V1_STAGE4B_VK_PROMOTION_READINESS.md	-
+SOURCE	100644	0f0c5243fac42111008c20fbebb53891494ec1cc	docs/PRIVATE_CLAIM_V1_STAGE4C_HUMAN_APPROVAL_RECORD.md	EXCLUDED	-	-
+SOURCE	100644	6dc14c86ab066968d1709170451e05be800445b0	docs/PRIVATE_CLAIM_V1_STAGE4C_VK_REPRESENTATION_REVIEW_RESULT.md	EXCLUDED	-	-
+SOURCE	100644	3bb9cde9a57f0ce5a40353b099271a56304b6f2b	docs/PRIVATE_CLAIM_V1_STAGE4C_VK_TRANSCRIPTION_REVIEW.md	UNCHANGED	docs/PRIVATE_CLAIM_V1_STAGE4C_VK_TRANSCRIPTION_REVIEW.md	-
+SOURCE	100644	6cccf25b1a22daa7bd56d392326bdb6cb3fd4b84	docs/PRIVATE_CLAIM_V1_STAGE5A_HANDLER_SCAFFOLD_PLAN.md	EXCLUDED	-	-
+SOURCE	100644	a282aba5aca9625006c1813286f5dfacf8b6d68c	docs/PRIVATE_CLAIM_V1_STAGE5A_HANDLER_SCAFFOLD_RESULT.md	EXCLUDED	-	-
+SOURCE	100644	18e585abff8515027eafbea9bbca3ec6b846a9de	docs/PRIVATE_CLAIM_V1_STAGE5B_VERIFIER_INTEGRATION_RESULT.md	EXCLUDED	-	-
+SOURCE	100644	052ffa6c5053e676beb4a20a4c59cda6cea4856d	docs/PRIVATE_CLAIM_V1_STAGE5C_E2E_REHEARSAL_RESULT.md	UNCHANGED	docs/PRIVATE_CLAIM_V1_STAGE5C_E2E_REHEARSAL_RESULT.md	-
+SOURCE	100644	f0a5eb42639f8c8240647ed9b22db3f264a312d3	docs/PSR1_LITE_V1_D1_CONTRACT_IDENTITY_ALLOCATION.md	UNCHANGED	docs/PSR1_LITE_V1_D1_CONTRACT_IDENTITY_ALLOCATION.md	-
+SOURCE	100644	3bc377a9d76e2272d631fec0e76feecc2439932f	docs/PSR1_LITE_V1_DEVNET_PROMOTION_PLAN.md	UNCHANGED	docs/PSR1_LITE_V1_DEVNET_PROMOTION_PLAN.md	-
+SOURCE	100644	40513e2a659698df9b08a7e866a1248bc24ecf7f	docs/PSR1_RELATION_V1.md	UNCHANGED	docs/PSR1_RELATION_V1.md	-
+SOURCE	100644	8a19ebb0a5ed65d04ca7bd80f3ed5103b5051392	docs/PUBLIC_RELEASE_CHECKLIST.md	EXCLUDED	-	-
+SOURCE	100644	4bf5545d07cdb747300c03fb7e90e13d75d869a9	docs/RECOVERY_PROCEDURES.md	UNCHANGED	docs/RECOVERY_PROCEDURES.md	-
+SOURCE	100644	27640436e2796a69030d8e59b2c6c5da83e249ce	docs/SECURITY_MODEL.md	UNCHANGED	docs/SECURITY_MODEL.md	-
+SOURCE	100644	74f76fc01d07e23845fe47d0bb899cd63f2c062d	docs/SHARED_POOL_DEPOSIT_REHEARSAL.md	UNCHANGED	docs/SHARED_POOL_DEPOSIT_REHEARSAL.md	-
+SOURCE	100644	56ee625b8583566bca4adaa65de5b1a0384040b1	docs/TESTER_ONBOARDING.md	UNCHANGED	docs/TESTER_ONBOARDING.md	-
+SOURCE	100644	cf7390319e92ae445994bdf31b54e811bf29e1c4	docs/ZK_ARTIFACTS.md	UNCHANGED	docs/ZK_ARTIFACTS.md	-
+SOURCE	100644	ab8fb36bdf847185e49fba3ed908ffcdf6667003	docs/ZK_DEPOSIT_AND_INDEXER_SPEC.md	UNCHANGED	docs/ZK_DEPOSIT_AND_INDEXER_SPEC.md	-
+SOURCE	100644	1cabe896dd5e9a2f990078983da34b01b66cbd1d	docs/ZK_REAL_PROOF_CU_BENCHMARK.md	UNCHANGED	docs/ZK_REAL_PROOF_CU_BENCHMARK.md	-
+SOURCE	100644	41be841613074d09a7ea67d496f7eb01bd692557	docs/adapters/CONFORMANCE_CHECKLIST.md	UNCHANGED	docs/adapters/CONFORMANCE_CHECKLIST.md	-
+SOURCE	100644	d5db8edf11a9ef02b08ea8965e0400851b2306f9	docs/adapters/PRIVATE_CLAIM_V1.md	UNCHANGED	docs/adapters/PRIVATE_CLAIM_V1.md	-
+SOURCE	100644	419e9f69e3247368a0a900c3116086f3c1c74533	docs/adapters/README.md	UNCHANGED	docs/adapters/README.md	-
+SOURCE	100644	0d20328cbbc401171b001b78ef4df7b186e9296f	docs/adapters/WITHDRAW_SOL_V1.md	UNCHANGED	docs/adapters/WITHDRAW_SOL_V1.md	-
+SOURCE	100644	073eb078683a457e4c36139b89ac120ca8af20a5	docs/indexer_finality_policy.md	UNCHANGED	docs/indexer_finality_policy.md	-
+SOURCE	100644	239cd2cef39e25bad213359b773baab9b7d2592a	docs/releases/RELEASE_SNAPSHOT_v1_6_3.md	UNCHANGED	docs/releases/RELEASE_SNAPSHOT_v1_6_3.md	-
+SOURCE	100644	0c5ff9a7b5130651fd9113c9fc5682479f22a013	docs/status/README.md	UNCHANGED	docs/status/README.md	-
+SOURCE	100644	c03e5355162ea00e36ac8f14e63bdac3d373e34b	docs/status/devnet-alpha/GUIDED_TESTER_DEPOSIT_REHEARSAL_2026-06-12.md	EXCLUDED	-	-
+SOURCE	100644	edd8c06da3ea34464dde367de6d50b7a85aed32e	docs/status/devnet-alpha/GUIDED_TESTER_WITHDRAW_ZK_SIMULATE_REHEARSAL_2026-06-12.md	EXCLUDED	-	-
+SOURCE	100644	a3b1b57fad152d5f6cd3be005b8a059c00243b4f	docs/status/devnet-alpha/SHARED_POOL_SIMULATE_REHEARSAL_2026-06-12.md	EXCLUDED	-	-
+SOURCE	100644	7ce1515a596474e7a0e4acaf9e9c3867dad321bc	docs/status/devnet-alpha/WITHDRAW_ZK_E2E_REHEARSAL_2026-06-11.md	UNCHANGED	docs/status/devnet-alpha/WITHDRAW_ZK_E2E_REHEARSAL_2026-06-11.md	-
+SOURCE	100644	18d606c500decad54a2eb4bcd5b6895fc4d30f03	docs/status/devnet/2026-06-08-withdraw-zk-live-send-smoke.md	UNCHANGED	docs/status/devnet/2026-06-08-withdraw-zk-live-send-smoke.md	-
+SOURCE	100644	8fd2466d07111df9f844ff7efe721277d24d46f6	docs/status/devnet/2026-06-08-withdraw-zk-real-proof-smoke.md	UNCHANGED	docs/status/devnet/2026-06-08-withdraw-zk-real-proof-smoke.md	-
+SOURCE	100644	86aa3fc02ef204597f36abfc2a79d270fa4312b6	docs/status/devnet/2026-06-09-snapshot-hygiene-report.md	UNCHANGED	docs/status/devnet/2026-06-09-snapshot-hygiene-report.md	-
+SOURCE	100644	7e0234e2f658d3316c5c48d54626e3a8d2f57cc8	docs/status/devnet/2026-06-09-withdraw-zk-post-send-verifier.md	UNCHANGED	docs/status/devnet/2026-06-09-withdraw-zk-post-send-verifier.md	-
+SOURCE	100644	fe5a0927be83992c806cba5f32282ce6f8d979a8	docs/status/devnet/2026-07-07-private-claim-v1-devnet-promotion.md	UNCHANGED	docs/status/devnet/2026-07-07-private-claim-v1-devnet-promotion.md	-
+SOURCE	100644	c7e72d40c7bb3730f95b0f96ce258852a20ecd21	docs/status/phase4/PHASE4_GROTH16_VERIFIER_WIRING_PLAN.md	UNCHANGED	docs/status/phase4/PHASE4_GROTH16_VERIFIER_WIRING_PLAN.md	-
+SOURCE	100644	29b89e4090bbc64ad27379e5a37d811174b95246	docs/status/phase4/PHASE4_REAL_ARTIFACT_PREFLIGHT_RUNBOOK.md	UNCHANGED	docs/status/phase4/PHASE4_REAL_ARTIFACT_PREFLIGHT_RUNBOOK.md	-
+SOURCE	100644	e367a16f2c6e7c00d535f06cc004f006b72dabf3	docs/status/phase4/PHASE4_STATUS_AND_GROTH16_CHECKLIST.md	UNCHANGED	docs/status/phase4/PHASE4_STATUS_AND_GROTH16_CHECKLIST.md	-
+SOURCE	100644	a11c190b882acd29832e2f8d5f81274bac10953c	docs/status/phase4/PHASE4_WITHDRAW_ZK_INTERFACE.md	UNCHANGED	docs/status/phase4/PHASE4_WITHDRAW_ZK_INTERFACE.md	-
+SOURCE	100644	6075c364380c5033be6e15e2325c47fd8cf06b22	docs/status/phase4/PHASE4_WITNESS_EXPORT.md	UNCHANGED	docs/status/phase4/PHASE4_WITNESS_EXPORT.md	-
+SOURCE	100644	83ef795de3174f58ac1529ceb64eeafb10b66c56	docs/status/psr1/PSR1_LITE_V1_B14_LOCAL_VALIDATOR_REHEARSAL_RESULT.md	DERIVED	docs/status/psr1/PSR1_LITE_V1_B14_LOCAL_VALIDATOR_REHEARSAL_RESULT.md	e2d3dea91c814c1a974d08f6ef2f9821d19eaf2d54dee7c79dc915296ff13075
+SOURCE	100644	7efc3b5586ae014eff77ec5d1eb3b8c21da48a00	docs/status/psr1/PSR1_LITE_V1_DEVNET_PROMOTION_RESULT.md	DERIVED	docs/status/psr1/PSR1_LITE_V1_DEVNET_PROMOTION_RESULT.md	3d3452d1084cbef0fe9ad1367b32dc3bc844a875d7d1783778bdeae86677b4a8
+SOURCE	100644	98c6068fe75f17a20293d039b73fae1531b4239c	idl/shielded_pool_anchor.json	UNCHANGED	idl/shielded_pool_anchor.json	-
+SOURCE	100644	558d9bdf011149ddec7640894bdfa68e76c958e7	lib/crypto.ts	UNCHANGED	lib/crypto.ts	-
+SOURCE	100644	3a0bbcdc4be9903e9e10f6c4d636b57f8ffee86b	lib/psr1/README.md	UNCHANGED	lib/psr1/README.md	-
+SOURCE	100644	37be4d347cc87556d43a6c4711c2a678329678ae	lib/psr1/accounts.ts	UNCHANGED	lib/psr1/accounts.ts	-
+SOURCE	100644	ac6a8da5a95c14f2971418bb23ae4b406e6fbd22	lib/psr1/artifact_manifest.ts	UNCHANGED	lib/psr1/artifact_manifest.ts	-
+SOURCE	100644	11b6fd845d641f243e41e24735e6aedbc0d38db8	lib/psr1/attempt_lifecycle.ts	UNCHANGED	lib/psr1/attempt_lifecycle.ts	-
+SOURCE	100644	153960b21675904f7ae55c22ef558db4b6d2500d	lib/psr1/bind.ts	UNCHANGED	lib/psr1/bind.ts	-
+SOURCE	100644	774ba7b1d91528d87307b86449a844a20547ce88	lib/psr1/constants.ts	UNCHANGED	lib/psr1/constants.ts	-
+SOURCE	100644	97d2cc962301c042bb031dc818e06900fd4eced6	lib/psr1/delivery.ts	UNCHANGED	lib/psr1/delivery.ts	-
+SOURCE	100644	d912ac70057f5af2710519e300e349d4fe525e85	lib/psr1/deployment.ts	UNCHANGED	lib/psr1/deployment.ts	-
+SOURCE	100644	f30a65f9e8af3ff93ac78f526aa7b052011fb260	lib/psr1/empty_table.ts	UNCHANGED	lib/psr1/empty_table.ts	-
+SOURCE	100644	d12d7aeb3ec935646983b07f4a9fb251f834c759	lib/psr1/fr.ts	UNCHANGED	lib/psr1/fr.ts	-
+SOURCE	100644	07c7895e0560bb71850ad8d6c54aa7a2202d72fb	lib/psr1/hfold.ts	UNCHANGED	lib/psr1/hfold.ts	-
+SOURCE	100644	b7374d1a40fce9ed55fb3c61d3e340ef6cae3d64	lib/psr1/history.ts	UNCHANGED	lib/psr1/history.ts	-
+SOURCE	100644	0eb3418c7d2141e887209d2e7eb84da095d51c96	lib/psr1/instruction.ts	UNCHANGED	lib/psr1/instruction.ts	-
+SOURCE	100644	59f7e38fc8830df1dae2c6b19672b3056273c5cc	lib/psr1/leaf.ts	UNCHANGED	lib/psr1/leaf.ts	-
+SOURCE	100644	6f5f415741aeddb5edb9541df7abcbb85492ee4c	lib/psr1/output_class.ts	UNCHANGED	lib/psr1/output_class.ts	-
+SOURCE	100644	65c52d63da4e5edfb968a184516c6d80c1dc5aae	lib/psr1/proof_compression.ts	UNCHANGED	lib/psr1/proof_compression.ts	-
+SOURCE	100644	8414a3270ebb6a9e8b696112ae7fcaae8854fa9b	lib/psr1/prover.ts	UNCHANGED	lib/psr1/prover.ts	-
+SOURCE	100644	d15107f622308bb3f716d42df847f476d590f219	lib/psr1/public_inputs.ts	UNCHANGED	lib/psr1/public_inputs.ts	-
+SOURCE	100644	03518708b1659a1852e61ba3d78f54d32218b3d1	lib/psr1/recipient.ts	UNCHANGED	lib/psr1/recipient.ts	-
+SOURCE	100644	86b351fdc3c2f324d3a6df4d7a99879789f95293	lib/psr1/relation.ts	UNCHANGED	lib/psr1/relation.ts	-
+SOURCE	100644	6704852b21e5bb4b12796e37868b88b9744dcf9e	lib/psr1/replacement_gate.ts	UNCHANGED	lib/psr1/replacement_gate.ts	-
+SOURCE	100644	e7d9184052f8d7fec011ee25163496d7646a5d13	lib/psr1/rng.ts	UNCHANGED	lib/psr1/rng.ts	-
+SOURCE	100644	4a52732374fe895463483265661d3ae36e1937bc	lib/psr1/schedule.ts	UNCHANGED	lib/psr1/schedule.ts	-
+SOURCE	100644	647ac3fe6a4482f7ce2e44b4630849ea5f2fecf4	lib/psr1/submission_core.ts	UNCHANGED	lib/psr1/submission_core.ts	-
+SOURCE	100644	cf71d5ef3cf88901d02a67cc20b06174737b9dab	lib/psr1/transition_intent.ts	UNCHANGED	lib/psr1/transition_intent.ts	-
+SOURCE	100644	f8cb92c959c7cb742ac6473ad89dd71e116adb46	lib/psr1/tree.ts	UNCHANGED	lib/psr1/tree.ts	-
+SOURCE	100644	a71d1d6c8cf861ac7f76673022a6010471c7649a	lib/psr1/validity.ts	UNCHANGED	lib/psr1/validity.ts	-
+SOURCE	100644	94a2049f73e0e7ef364319d1cbadb1666651a687	lib/psr1/witness.ts	UNCHANGED	lib/psr1/witness.ts	-
+SOURCE	100644	db9cbf19ea0ffc80bc659a6fbce9fb3c880d06fa	lib/zk_hygiene/snapshot.ts	UNCHANGED	lib/zk_hygiene/snapshot.ts	-
+SOURCE	100644	7ac8e02697038f28ab56a9af541122f9d5faf3c0	lib/zk_indexer/anchor_event_parser_adapter.ts	UNCHANGED	lib/zk_indexer/anchor_event_parser_adapter.ts	-
+SOURCE	100644	28d20342536adbeb30546b3f90054933a607d25c	lib/zk_indexer/constants.ts	UNCHANGED	lib/zk_indexer/constants.ts	-
+SOURCE	100644	56862f56444b3b4f14f20924c5bcd834cd303fea	lib/zk_indexer/domain_tag_registry.ts	UNCHANGED	lib/zk_indexer/domain_tag_registry.ts	-
+SOURCE	100644	f7de237de15a80c3b26a1cdc6a2e0560743fa77b	lib/zk_indexer/event_decoder.ts	UNCHANGED	lib/zk_indexer/event_decoder.ts	-
+SOURCE	100644	190c48cbacad8105960bf3872e5876584c29d07b	lib/zk_indexer/event_log.ts	UNCHANGED	lib/zk_indexer/event_log.ts	-
+SOURCE	100644	35f65e5e55f35decddeb25e671e557a4074a64d7	lib/zk_indexer/incremental_tree.ts	UNCHANGED	lib/zk_indexer/incremental_tree.ts	-
+SOURCE	100644	488c6b29453ff98d27b59a66d265140ea7ae7287	lib/zk_indexer/log_parser.ts	UNCHANGED	lib/zk_indexer/log_parser.ts	-
+SOURCE	100644	88863b35f612b2a87a52cf8e9aaaaa729917e327	lib/zk_indexer/persistence.ts	UNCHANGED	lib/zk_indexer/persistence.ts	-
+SOURCE	100644	33c3135c472bad3845fa83de538fb6ba88e0a197	lib/zk_indexer/poseidon.ts	UNCHANGED	lib/zk_indexer/poseidon.ts	-
+SOURCE	100644	e97f79af157ce71639a57fb194afeb6b924d7807	lib/zk_indexer/psr1_identity_registry.ts	UNCHANGED	lib/zk_indexer/psr1_identity_registry.ts	-
+SOURCE	100644	1da4850691614a2db4eeb412d31ab863b139ebb7	lib/zk_indexer/rpc_adapter.ts	UNCHANGED	lib/zk_indexer/rpc_adapter.ts	-
+SOURCE	100644	16f9d887786b38bd90afd1d229bcf2aa614df62e	lib/zk_prover/deposit_note_bind_artifacts.ts	UNCHANGED	lib/zk_prover/deposit_note_bind_artifacts.ts	-
+SOURCE	100644	13a2742fed4966bb86f3f75157ff7e9bcbe32339	lib/zk_prover/deposit_note_bind_input.ts	UNCHANGED	lib/zk_prover/deposit_note_bind_input.ts	-
+SOURCE	100644	a89234592e62bd9ef1b0ccca7afebefc46326d02	lib/zk_prover/deposit_note_bind_instruction.ts	UNCHANGED	lib/zk_prover/deposit_note_bind_instruction.ts	-
+SOURCE	100644	28f49698a1c066e5f8d0f1e1661a5664a6f58f80	lib/zk_prover/fixture.ts	UNCHANGED	lib/zk_prover/fixture.ts	-
+SOURCE	100644	b5c850e4e362e01f65f00f87451b3c8f22066389	lib/zk_prover/private_claim_input.ts	UNCHANGED	lib/zk_prover/private_claim_input.ts	-
+SOURCE	100644	ee9161cd1b00409df661cdbdc95a4205b2ed0a2e	lib/zk_prover/private_claim_interface.ts	UNCHANGED	lib/zk_prover/private_claim_interface.ts	-
+SOURCE	100644	45fc89730e2f17c38f7c32bb729fd84f04da7268	lib/zk_prover/private_claim_vk_generator.ts	UNCHANGED	lib/zk_prover/private_claim_vk_generator.ts	-
+SOURCE	100644	fbaea005389de50ebf4dd402e8d6de4229153644	lib/zk_prover/private_claim_vk_readiness.ts	UNCHANGED	lib/zk_prover/private_claim_vk_readiness.ts	-
+SOURCE	100644	d702290302886a8ad20db5968a4bda085ee8655e	lib/zk_prover/proof_encoder.ts	UNCHANGED	lib/zk_prover/proof_encoder.ts	-
+SOURCE	100644	e6982168cd426d1c64498faa827e7b6c4389b78b	lib/zk_prover/public_inputs.ts	UNCHANGED	lib/zk_prover/public_inputs.ts	-
+SOURCE	100644	fde05e9d1625f465389734c15068d715f15247dc	lib/zk_prover/vk_parser.ts	UNCHANGED	lib/zk_prover/vk_parser.ts	-
+SOURCE	100644	cdcbb1c0561cfb7ff2466a22c3202e0c4c966f1e	lib/zk_prover/withdraw_zk_artifacts.ts	UNCHANGED	lib/zk_prover/withdraw_zk_artifacts.ts	-
+SOURCE	100644	efb2657f7a29ba418a67462838479a6dc8430698	lib/zk_prover/withdraw_zk_instruction.ts	UNCHANGED	lib/zk_prover/withdraw_zk_instruction.ts	-
+SOURCE	100644	43841a20b3f3a14472bdc372b8e8ef336503cb83	lib/zk_prover/witness.ts	UNCHANGED	lib/zk_prover/witness.ts	-
+SOURCE	100644	ea854a52c687063e1ea5756d8f0711627907dda4	migrations/deploy.ts	UNCHANGED	migrations/deploy.ts	-
+SOURCE	100644	347eb3243aa41cc59a9811ebbaee2ba047a91bcc	package-lock.json	UNCHANGED	package-lock.json	-
+SOURCE	100644	47af661d5f18419289d3b03fd31b107c35f7b4e4	package.json	UNCHANGED	package.json	-
+SOURCE	100644	1eae0cf6700cebfee743504d0bdeaf642a11f012	packages/devnet-alpha/.gitignore	UNCHANGED	packages/devnet-alpha/.gitignore	-
+SOURCE	100644	ca45e7b01e2d76ce283907d47bf56a6b258d64d5	packages/devnet-alpha/README.md	UNCHANGED	packages/devnet-alpha/README.md	-
+SOURCE	100644	34f257dd3994ed64152362e48043a3625b786972	packages/devnet-alpha/package.json	UNCHANGED	packages/devnet-alpha/package.json	-
+SOURCE	100644	bffb96c7538afa70db680bfe363cab446fc178bf	packages/devnet-alpha/src/cli.ts	UNCHANGED	packages/devnet-alpha/src/cli.ts	-
+SOURCE	100644	bf3e9d997ee88c7a931a4c13b3b063f113cff6b7	packages/devnet-alpha/tsconfig.json	UNCHANGED	packages/devnet-alpha/tsconfig.json	-
+SOURCE	100644	de233be40f11e7db11f548b1b80514fa231b9d79	programs/shielded_pool_anchor/Cargo.toml	UNCHANGED	programs/shielded_pool_anchor/Cargo.toml	-
+SOURCE	100644	86b417ea0d6467394965e6757f4c81cd8c27ee16	programs/shielded_pool_anchor/src/constants.rs	UNCHANGED	programs/shielded_pool_anchor/src/constants.rs	-
+SOURCE	100644	69c34c2765a94021255b37f5333b9ea9f9706b72	programs/shielded_pool_anchor/src/domain_tags.rs	UNCHANGED	programs/shielded_pool_anchor/src/domain_tags.rs	-
+SOURCE	100644	5045cc7fba37e9682b2bc01dd7fb5e2677e92d81	programs/shielded_pool_anchor/src/errors.rs	UNCHANGED	programs/shielded_pool_anchor/src/errors.rs	-
+SOURCE	100644	c52674f6f66d95b344dcd8be3fc5b83cb91cf11c	programs/shielded_pool_anchor/src/instructions/add_allowed_root.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/add_allowed_root.rs	-
+SOURCE	100644	9b1d844e6a8e668cc7bf89f84122662787adf1f4	programs/shielded_pool_anchor/src/instructions/attestation.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/attestation.rs	-
+SOURCE	100644	ba9f20158adfd27f29fae9ac5a107f5f0ed45594	programs/shielded_pool_anchor/src/instructions/deposit.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/deposit.rs	-
+SOURCE	100644	f899b55a5b6db7f4da832b333917f44ee2a393a3	programs/shielded_pool_anchor/src/instructions/deposit_note.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/deposit_note.rs	-
+SOURCE	100644	8e7bdce077eb21dff680a7bdf32710304117aeb7	programs/shielded_pool_anchor/src/instructions/init_note_tree.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/init_note_tree.rs	-
+SOURCE	100644	a6e0f38788387012cde13cb47d02ac516089e8b9	programs/shielded_pool_anchor/src/instructions/initialize.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/initialize.rs	-
+SOURCE	100644	b6a0b519ddfcf962bb15f7e9806c1920f20f62f1	programs/shielded_pool_anchor/src/instructions/initialize_config.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/initialize_config.rs	-
+SOURCE	100644	04b0ceceb935605dee58b49268fb351f1dfcd798	programs/shielded_pool_anchor/src/instructions/initialize_pool.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/initialize_pool.rs	-
+SOURCE	100644	6de103939b2618b3042bd94042ea0847aae33659	programs/shielded_pool_anchor/src/instructions/migrate_config.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/migrate_config.rs	-
+SOURCE	100644	3fa87d362d8b03a9effbbd82d6af28ce19198a04	programs/shielded_pool_anchor/src/instructions/migrate_note_tree.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/migrate_note_tree.rs	-
+SOURCE	100644	a6d8ded1328a2c57d3f7560a05a9415644db15df	programs/shielded_pool_anchor/src/instructions/migrate_pool.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/migrate_pool.rs	-
+SOURCE	100644	8bfab5a9e5ffddd946a65d8f5bcb984ef5a43484	programs/shielded_pool_anchor/src/instructions/mod.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/mod.rs	-
+SOURCE	100644	738c599a6e0478b6ae3c626b8804fe57fdc55442	programs/shielded_pool_anchor/src/instructions/private_claim.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/private_claim.rs	-
+SOURCE	100644	46831fd08666045c2dbb9b961e4b596dcbded666	programs/shielded_pool_anchor/src/instructions/psr1_domain_registry.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/psr1_domain_registry.rs	-
+SOURCE	100644	51ee76383f054ed9075b8c24d8418255703ea3a2	programs/shielded_pool_anchor/src/instructions/psr1_init_shard.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/psr1_init_shard.rs	-
+SOURCE	100644	39ad0dbcadeea69b19b76317ac2e87c19f599e8c	programs/shielded_pool_anchor/src/instructions/psr1_transition.rs	DERIVED	programs/shielded_pool_anchor/src/instructions/psr1_transition.rs	0a93c38903dd919479c9fd21f7cc724e4c2da969b5b2c2a985b0e8c3d674d634
+SOURCE	100644	e51eedd7b0178d7548e9a697246813adc9edde67	programs/shielded_pool_anchor/src/instructions/remove_allowed_root.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/remove_allowed_root.rs	-
+SOURCE	100644	50a4deb59821a61deb3e3abbd9c85830e8c76fee	programs/shielded_pool_anchor/src/instructions/set_root_submitter_authority.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/set_root_submitter_authority.rs	-
+SOURCE	100644	6d3c478bb5816a77685f0e196afd7adb8b259f94	programs/shielded_pool_anchor/src/instructions/update_verifier_config.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/update_verifier_config.rs	-
+SOURCE	100644	b613a0bc4b2ad8fb772c5cb11c8ea8fe2a591019	programs/shielded_pool_anchor/src/instructions/withdraw.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/withdraw.rs	-
+SOURCE	100644	5df9eca9d7f81eefd7a699d5cbc859ee5410544f	programs/shielded_pool_anchor/src/instructions/withdraw_zk.rs	UNCHANGED	programs/shielded_pool_anchor/src/instructions/withdraw_zk.rs	-
+SOURCE	100644	8a9dfa51cd76ccd710f45456452167a5f3fb4f49	programs/shielded_pool_anchor/src/lib.rs	UNCHANGED	programs/shielded_pool_anchor/src/lib.rs	-
+SOURCE	100644	3d18d3ea21ea21ce0929857a0cf9517d28069381	programs/shielded_pool_anchor/src/migration.rs	UNCHANGED	programs/shielded_pool_anchor/src/migration.rs	-
+SOURCE	100644	2c3639b3ad32354d74e81c9847a97bf06257e995	programs/shielded_pool_anchor/src/note_tree.rs	UNCHANGED	programs/shielded_pool_anchor/src/note_tree.rs	-
+SOURCE	100644	e5ae3386dceb31bd0bdc1d0af8b234a581f89174	programs/shielded_pool_anchor/src/psr1_bind.rs	UNCHANGED	programs/shielded_pool_anchor/src/psr1_bind.rs	-
+SOURCE	100644	3796659d8a2a6162d8b4abd0f4334019cc2f25bb	programs/shielded_pool_anchor/src/psr1_domain_state.rs	DERIVED	programs/shielded_pool_anchor/src/psr1_domain_state.rs	ae7eee6a699b592633675536f931f55cb5e16757062d1afbe977df3a834d1252
+SOURCE	100644	b44b0b896dce2f1e238c39f6cad28e7fee669b65	programs/shielded_pool_anchor/src/psr1_fr.rs	UNCHANGED	programs/shielded_pool_anchor/src/psr1_fr.rs	-
+SOURCE	100644	75978b4170ce2230c5a94b193ac80cc0a3e53fd3	programs/shielded_pool_anchor/src/psr1_frontier.rs	UNCHANGED	programs/shielded_pool_anchor/src/psr1_frontier.rs	-
+SOURCE	100644	56ff1dd26a5455d3bc2dd92ad3bdce1b236438e6	programs/shielded_pool_anchor/src/psr1_hfold.rs	UNCHANGED	programs/shielded_pool_anchor/src/psr1_hfold.rs	-
+SOURCE	100644	66b97750382d06bd4f18a024a09622efaef042c9	programs/shielded_pool_anchor/src/psr1_identity.rs	UNCHANGED	programs/shielded_pool_anchor/src/psr1_identity.rs	-
+SOURCE	100644	ed567ed8bc6a0370bb3c034fa2181f9d05a0eed1	programs/shielded_pool_anchor/src/psr1_leaf.rs	UNCHANGED	programs/shielded_pool_anchor/src/psr1_leaf.rs	-
+SOURCE	100644	2f92fa098ef4543618c9b982de0bbf676d32b0b2	programs/shielded_pool_anchor/src/psr1_schedule.rs	UNCHANGED	programs/shielded_pool_anchor/src/psr1_schedule.rs	-
+SOURCE	100644	d116242c7353de1f7023a37554109a515158d490	programs/shielded_pool_anchor/src/psr1_state.rs	DERIVED	programs/shielded_pool_anchor/src/psr1_state.rs	1743ed2d013f03e7e374cc461666aa8502e0d210d1879ea1f9fefc7b1ab0e118
+SOURCE	100644	40138720b128d06302dc322a1b85c2bdd14eb319	programs/shielded_pool_anchor/src/psr1_validity.rs	UNCHANGED	programs/shielded_pool_anchor/src/psr1_validity.rs	-
+SOURCE	100644	d7d0b1cee82ae6c13b73c3f7e15cda8e78cbb6eb	programs/shielded_pool_anchor/src/state.rs	UNCHANGED	programs/shielded_pool_anchor/src/state.rs	-
+SOURCE	100644	749a1e0541f52c474a025a631b020b32204f4398	programs/shielded_pool_anchor/src/zk_hash.rs	UNCHANGED	programs/shielded_pool_anchor/src/zk_hash.rs	-
+SOURCE	100644	8216741b13d1e8706acedc4516553cb3b6c52b54	programs/shielded_pool_anchor/src/zk_verifier.rs	UNCHANGED	programs/shielded_pool_anchor/src/zk_verifier.rs	-
+SOURCE	100644	ce7cf26a81e9b8b3fb3cb6546293406673308898	programs/shielded_pool_anchor/src/zk_vk_deposit_note_bind_v1.rs	UNCHANGED	programs/shielded_pool_anchor/src/zk_vk_deposit_note_bind_v1.rs	-
+SOURCE	100644	ad2d495afe70ba2076e986897b16e682d79d2df9	programs/shielded_pool_anchor/src/zk_vk_private_claim_v1.rs	UNCHANGED	programs/shielded_pool_anchor/src/zk_vk_private_claim_v1.rs	-
+SOURCE	100644	099ab9c866715353e202d1e309df30e9c89829e7	programs/shielded_pool_anchor/src/zk_vk_psr1_lite_v1.rs	UNCHANGED	programs/shielded_pool_anchor/src/zk_vk_psr1_lite_v1.rs	-
+SOURCE	100644	c3e2de874f236e7dfd9c61f9652c9ac0f8a92e39	programs/shielded_pool_anchor/src/zk_vk_withdraw_sol_v1.rs	UNCHANGED	programs/shielded_pool_anchor/src/zk_vk_withdraw_sol_v1.rs	-
+SOURCE	100644	0fba57851a19cded5da7a54f3b5e06a24bbff14b	programs/shielded_pool_anchor/tests/litesvm_custody_floor.rs	UNCHANGED	programs/shielded_pool_anchor/tests/litesvm_custody_floor.rs	-
+SOURCE	100644	304a73f9b20f933c411111d95d407a88db2ba0c5	programs/shielded_pool_anchor/tests/litesvm_deposit_note_bind.rs	UNCHANGED	programs/shielded_pool_anchor/tests/litesvm_deposit_note_bind.rs	-
+SOURCE	100644	58c834933b00452a117bfc6a8a0d0e2b483ba0f9	programs/shielded_pool_anchor/tests/litesvm_note_tree_canonical.rs	UNCHANGED	programs/shielded_pool_anchor/tests/litesvm_note_tree_canonical.rs	-
+SOURCE	100644	3f48021ac2e53c12eb64b1ed58b3ad730ad0711a	programs/shielded_pool_anchor/tests/litesvm_private_claim_real_proof.rs	UNCHANGED	programs/shielded_pool_anchor/tests/litesvm_private_claim_real_proof.rs	-
+SOURCE	100644	710ca013eecce37f71bdf1518677e3517433cc2f	programs/shielded_pool_anchor/tests/litesvm_private_claim_scaffold.rs	UNCHANGED	programs/shielded_pool_anchor/tests/litesvm_private_claim_scaffold.rs	-
+SOURCE	100644	1b3cdb13cc549b159e49033b4d2bb05ed0a49f08	programs/shielded_pool_anchor/tests/litesvm_psr1_client_flow.rs	UNCHANGED	programs/shielded_pool_anchor/tests/litesvm_psr1_client_flow.rs	-
+SOURCE	100644	4ce2fd86e58dd845e64e01d863ab2c00a1a16ec4	programs/shielded_pool_anchor/tests/litesvm_psr1_transition.rs	DERIVED	programs/shielded_pool_anchor/tests/litesvm_psr1_transition.rs	9f1089afbba41b1d8367f71f5603e9a945b917c37fe15a11a3f2941e016bf45f
+SOURCE	100644	689c3902ebee7961ce98eee2a596834902ab2bc3	programs/shielded_pool_anchor/tests/litesvm_real_proof.rs	UNCHANGED	programs/shielded_pool_anchor/tests/litesvm_real_proof.rs	-
+SOURCE	100644	cb684c012375408adedaca62213299cfe861f723	rust-toolchain.toml	UNCHANGED	rust-toolchain.toml	-
+SOURCE	100755	d0c1c08d689370396baaaf23b5e9a9aa1bf21135	scripts/bootstrap_alpha_wallets.sh	UNCHANGED	scripts/bootstrap_alpha_wallets.sh	-
+SOURCE	100755	7fd813cfa2a9ecb417081e2b090eabb7dc6c20e3	scripts/deploy_devnet.sh	UNCHANGED	scripts/deploy_devnet.sh	-
+SOURCE	100644	017cfa1dfa43b9f84e5d68b8420cba2367c35849	scripts/generate_rust_vk.ts	UNCHANGED	scripts/generate_rust_vk.ts	-
+SOURCE	100644	33aae96a26b042773a4878d11de87fa0a9990839	scripts/generate_rust_vk_deposit_note_bind_v1.ts	UNCHANGED	scripts/generate_rust_vk_deposit_note_bind_v1.ts	-
+SOURCE	100644	c21889af6a6e38208401acaee2038d15eb42465e	scripts/generate_rust_vk_private_claim_v1.ts	UNCHANGED	scripts/generate_rust_vk_private_claim_v1.ts	-
+SOURCE	100644	4c4b1ae3598e59f740b5967e81108180109fc869	scripts/generate_rust_vk_psr1_lite_v1.ts	UNCHANGED	scripts/generate_rust_vk_psr1_lite_v1.ts	-
+SOURCE	100644	72f8006c0b145f3b4f8af6e0c79c58fe9ce2bc36	scripts/ops/analyze_allowed_roots_hygiene.ts	UNCHANGED	scripts/ops/analyze_allowed_roots_hygiene.ts	-
+SOURCE	100644	90cd1e2dad4f6f2801178e5f14dfa308b3fe3795	scripts/ops/analyze_snapshot_hygiene.ts	UNCHANGED	scripts/ops/analyze_snapshot_hygiene.ts	-
+SOURCE	100644	60b29265d11f7fcac724874ba0e0c65c9d40542d	scripts/ops/check_deploy_artifact_not_mock.sh	UNCHANGED	scripts/ops/check_deploy_artifact_not_mock.sh	-
+SOURCE	100644	9ec04c9ccdbbf529898cc4431000080c7125ac0e	scripts/ops/check_hard_freeze_diff.sh	UNCHANGED	scripts/ops/check_hard_freeze_diff.sh	-
+SOURCE	100755	0bc6f84f0d64f5486f6a7724686b3e2b829232a0	scripts/ops/check_public_hygiene.sh	UNCHANGED	scripts/ops/check_public_hygiene.sh	-
+SOURCE	100755	cab60ae0fd94412f9b09c05405666a8803ffa646	scripts/ops/check_security_test_inventory.sh	UNCHANGED	scripts/ops/check_security_test_inventory.sh	-
+SOURCE	100644	7ba8e2448dfbe7039da1b7e3aefc52f9c00370fb	scripts/ops/cirrus_devnet_alpha_profile.ts	UNCHANGED	scripts/ops/cirrus_devnet_alpha_profile.ts	-
+SOURCE	100644	bc4e0f2cb3548dcfad334295bc5fc3495dffa8c0	scripts/ops/deposit_note_devnet.ts	UNCHANGED	scripts/ops/deposit_note_devnet.ts	-
+SOURCE	100644	39587a7c251f8957b9ed8d9186448980d156cd9b	scripts/ops/devnet_alpha_plan.ts	UNCHANGED	scripts/ops/devnet_alpha_plan.ts	-
+SOURCE	100755	d26d0ee3b4ff86224c9339de5c53c55721058bac	scripts/ops/devnet_doctor.ts	UNCHANGED	scripts/ops/devnet_doctor.ts	-
+SOURCE	100644	fa7f8f2a11bc4b40028431cfca90980f9e06ddd1	scripts/ops/generate_note_secret.ts	UNCHANGED	scripts/ops/generate_note_secret.ts	-
+SOURCE	100644	aa78d9f63cd5ce2b113afb31381664514ef58376	scripts/ops/init_devnet.ts	UNCHANGED	scripts/ops/init_devnet.ts	-
+SOURCE	100644	ae44d0f2563c333c3728809c0cf7590f1cdd0002	scripts/ops/init_note_tree_devnet.ts	UNCHANGED	scripts/ops/init_note_tree_devnet.ts	-
+SOURCE	100644	be9391045a502ac2970468cf9e413083b59425cb	scripts/ops/inspect_allowed_roots_devnet.ts	UNCHANGED	scripts/ops/inspect_allowed_roots_devnet.ts	-
+SOURCE	100644	6960879fa563535da8e609840f6e69f1a0934809	scripts/ops/inspect_nullifier_state_devnet.ts	UNCHANGED	scripts/ops/inspect_nullifier_state_devnet.ts	-
+SOURCE	100644	4338cc6695550b30d9f475900d28e65fc6ad1da6	scripts/ops/migrate_devnet.ts	UNCHANGED	scripts/ops/migrate_devnet.ts	-
+SOURCE	100644	1369e2f70819f45ab4c120b6b93ae4d594ecbbcb	scripts/ops/private_claim_v1_devnet.ts	UNCHANGED	scripts/ops/private_claim_v1_devnet.ts	-
+SOURCE	100644	965d4a48e3ddb5d53587b593d2c2d79addb57522	scripts/ops/private_claim_v1_promotion_preflight.ts	UNCHANGED	scripts/ops/private_claim_v1_promotion_preflight.ts	-
+SOURCE	100644	4929b891bc15ed5c2057576e7e8c0e43b2cc2682	scripts/ops/private_claim_v1_stage5c_rehearsal.ts	UNCHANGED	scripts/ops/private_claim_v1_stage5c_rehearsal.ts	-
+SOURCE	100644	c9166f905e84a9622c976f20a3059b2ad446b162	scripts/ops/psr1_lite_v1_devnet_transfer.ts	UNCHANGED	scripts/ops/psr1_lite_v1_devnet_transfer.ts	-
+SOURCE	100644	a9f569e8c70c50b5b896b2f6cc2272dd2bea3bc7	scripts/ops/psr1_lite_v1_submission.ts	DERIVED	scripts/ops/psr1_lite_v1_submission.ts	6cd831674d00e004346aa0ace80c474f7cb8415d76512fa676dd382b6d1cf165
+SOURCE	100644	4eb9dae51ad1277e5ae2c8fb78dfe89db039d1bf	scripts/ops/remove_allowed_root_devnet.ts	UNCHANGED	scripts/ops/remove_allowed_root_devnet.ts	-
+SOURCE	100644	8d49d83d0be2d7c5fd1a7256bc8e877a06db473c	scripts/ops/set_root_submitter_devnet.ts	UNCHANGED	scripts/ops/set_root_submitter_devnet.ts	-
+SOURCE	100644	b33255cc4e2b6ef411d42fb4a11a5ff8ff03a796	scripts/ops/shared_pool_deposit_plan.ts	UNCHANGED	scripts/ops/shared_pool_deposit_plan.ts	-
+SOURCE	100644	db47db614f6870518e818432a22113355234cf08	scripts/ops/shared_pool_privacy_diagnostics.ts	UNCHANGED	scripts/ops/shared_pool_privacy_diagnostics.ts	-
+SOURCE	100644	225ac304ead82b2a2996540d3a716ce04884b0da	scripts/ops/shared_pool_status_devnet.ts	UNCHANGED	scripts/ops/shared_pool_status_devnet.ts	-
+SOURCE	100644	5da4a87f6010d9beb6070e7ba8430b371bbaac06	scripts/ops/shared_pool_tester_deposit.ts	UNCHANGED	scripts/ops/shared_pool_tester_deposit.ts	-
+SOURCE	100644	093914e1b2e5327624e5f0eec8b2ce381f18765a	scripts/ops/shared_pool_tester_withdraw_simulate.ts	UNCHANGED	scripts/ops/shared_pool_tester_withdraw_simulate.ts	-
+SOURCE	100644	adf0cbf18fd988e79fb08346d593809f4f0f1ea7	scripts/ops/submit_root_devnet.ts	UNCHANGED	scripts/ops/submit_root_devnet.ts	-
+SOURCE	100644	3442ac191aa9c2e409f21f8e64d9f0d93b5cc653	scripts/ops/verify_withdraw_zk_send_devnet.ts	UNCHANGED	scripts/ops/verify_withdraw_zk_send_devnet.ts	-
+SOURCE	100644	c13e6f304cfee3cf71d1dc910c0c4411abb494ea	scripts/ops/verify_zk_artifacts.ts	UNCHANGED	scripts/ops/verify_zk_artifacts.ts	-
+SOURCE	100644	977ac023e81e2a64992cc028a2176c9cd99a893a	scripts/ops/withdraw_zk_devnet.ts	UNCHANGED	scripts/ops/withdraw_zk_devnet.ts	-
+SOURCE	100644	2b59c8abedb9b74843f73779d8eeef46d35fc705	scripts/private_alpha_admin.ts	UNCHANGED	scripts/private_alpha_admin.ts	-
+SOURCE	100644	3a7a393dc93fc66503476f11249f8d7ed308d5db	scripts/private_alpha_demo.ts	UNCHANGED	scripts/private_alpha_demo.ts	-
+SOURCE	100644	581182e4fde1c75b9d051189a6d6b974fe0d8ac8	scripts/psr1_artifact_preflight.ts	UNCHANGED	scripts/psr1_artifact_preflight.ts	-
+SOURCE	100755	2317a1b2633d4a8149688ea1348a7b70d482e9c1	scripts/run_all_tests.sh	UNCHANGED	scripts/run_all_tests.sh	-
+SOURCE	100644	e49570b3df47c802751aef58c18bf8beb0c5d416	scripts/zk_indexer_fixture.ts	UNCHANGED	scripts/zk_indexer_fixture.ts	-
+SOURCE	100644	c45e412f1aa72fa9735be5f4f442f427b72b3467	scripts/zk_indexer_rpc_fetch.ts	UNCHANGED	scripts/zk_indexer_rpc_fetch.ts	-
+SOURCE	100644	f1201827f75e598b07b4a4386ec3c4ac0c5857ce	scripts/zk_prover_export_witness.ts	UNCHANGED	scripts/zk_prover_export_witness.ts	-
+SOURCE	100644	3048b8572b57231d9e6e7ea3b901b7747ef83320	scripts/zk_witness_dry_run.ts	UNCHANGED	scripts/zk_witness_dry_run.ts	-
+SOURCE	100644	2a502820b3e1ec28c81be29a18bfdc788d61b9ad	tests/admin_hardening.ts	UNCHANGED	tests/admin_hardening.ts	-
+SOURCE	100644	66a268904e05796814d5c6b47b76358306e90a41	tests/attestation_threshold.ts	UNCHANGED	tests/attestation_threshold.ts	-
+SOURCE	100644	0fb958cefc90bd36dc89d67afd16ec6632116eb5	tests/deposit.ts	UNCHANGED	tests/deposit.ts	-
+SOURCE	100644	e18e151fc327428f696442e52f354d8d1394e4fd	tests/deposit_note.ts	UNCHANGED	tests/deposit_note.ts	-
+SOURCE	100644	3930738e714b490c4c10882afe05223af7051fbb	tests/fixtures/parity_vectors.json	UNCHANGED	tests/fixtures/parity_vectors.json	-
+SOURCE	100644	02a4d1478f80886d4a5608ebac7df7dbd8a646b7	tests/fixtures/psr1/b15_recover_r1/RPC_recover-r1_20261117T145240385Z.jsonl	UNCHANGED	tests/fixtures/psr1/b15_recover_r1/RPC_recover-r1_20261117T145240385Z.jsonl	-
+SOURCE	100644	1aca5b6f3f26fe14114a471b7001421563d76fc0	tests/fixtures/psr1/b15_recover_r1/record.json	UNCHANGED	tests/fixtures/psr1/b15_recover_r1/record.json	-
+SOURCE	100644	43b1a976a960d242d266fcb40842b8efb02edd60	tests/fixtures/psr1/v1/delivery.json	UNCHANGED	tests/fixtures/psr1/v1/delivery.json	-
+SOURCE	100644	7911c3cc18032a80036d6df4d76a8754dadf438a	tests/fixtures/psr1/v1/hfold_profile.json	DERIVED	tests/fixtures/psr1/v1/hfold_profile.json	c2d066dde66a0adedb851c9cdfbe86aa4c9d592d6c697f66b7239c3c2c8703e8
+SOURCE	100644	9130a5d0082cc44e44ac95ecc123dff6acdbd2b5	tests/fixtures/psr1/v1/hfold_vectors.json	DERIVED	tests/fixtures/psr1/v1/hfold_vectors.json	e08b8df965a2090bb0c81dc3afe2f737a9bb30ccaabe9c6f0d36d7cda72fa04e
+SOURCE	100644	bd184ec0b5e12b94ea3876456ae441a8a57403ee	tests/fixtures/psr1/v1/relation_bind.json	UNCHANGED	tests/fixtures/psr1/v1/relation_bind.json	-
+SOURCE	100644	9d7cf7d204825c89302b04b0463d09b3b5388b61	tests/fixtures/psr1/v1/relation_v1.json	UNCHANGED	tests/fixtures/psr1/v1/relation_v1.json	-
+SOURCE	100644	1a1747dea36e1ce8f3f7590ed6d8cb78199ea91a	tests/fixtures/psr1/v1/tree.json	UNCHANGED	tests/fixtures/psr1/v1/tree.json	-
+SOURCE	100644	b1942974f4593bf41e278bbf7deb3280c75c609f	tests/fixtures/zk/deposit_note_bind_v1/README.md	UNCHANGED	tests/fixtures/zk/deposit_note_bind_v1/README.md	-
+SOURCE	100644	4e1bf4500d75626784411cde882fe94c4aeffc4e	tests/fixtures/zk/deposit_note_bind_v1/artifact_manifest.json	UNCHANGED	tests/fixtures/zk/deposit_note_bind_v1/artifact_manifest.json	-
+SOURCE	100644	24161ed21d8e0e2f9f9d16e0ee43ae3fb46f7733	tests/fixtures/zk/private_claim_v1/README.md	UNCHANGED	tests/fixtures/zk/private_claim_v1/README.md	-
+SOURCE	100644	afdef424c42ae8b1181d748022a5b9c6e3178c61	tests/fixtures/zk/private_claim_v1/artifact_manifest.json	UNCHANGED	tests/fixtures/zk/private_claim_v1/artifact_manifest.json	-
+SOURCE	100644	59920a44b9b10ff1967189ba75ad5e89ccf7cdea	tests/fixtures/zk/psr1_lite_v1/artifact_manifest.json	UNCHANGED	tests/fixtures/zk/psr1_lite_v1/artifact_manifest.json	-
+SOURCE	100644	16edd0249bae8f361d52782360c38445de339c46	tests/fixtures/zk/withdraw_sol_v1/README.md	UNCHANGED	tests/fixtures/zk/withdraw_sol_v1/README.md	-
+SOURCE	100644	98a08d975d6cd2bc6907f9bac9e0aabfdda9bfde	tests/fixtures/zk/withdraw_sol_v1/artifact_manifest.json	UNCHANGED	tests/fixtures/zk/withdraw_sol_v1/artifact_manifest.json	-
+SOURCE	100644	d26a1c698d372e1be913bfb8533d11438f83a94b	tests/fixtures/zk/withdraw_sol_v1/public_test_vector.json	UNCHANGED	tests/fixtures/zk/withdraw_sol_v1/public_test_vector.json	-
+SOURCE	100644	7f5d9a09929ec88f770e5b70dc7bb0661b01b579	tests/fixtures/zk/withdraw_sol_v1/synthetic_public_json_shape.json	UNCHANGED	tests/fixtures/zk/withdraw_sol_v1/synthetic_public_json_shape.json	-
+SOURCE	100644	ab95b06fae1338550aaec91925e46d3d551b3251	tests/fixtures/zk/withdraw_sol_v1/synthetic_snarkjs_proof_shape.json	UNCHANGED	tests/fixtures/zk/withdraw_sol_v1/synthetic_snarkjs_proof_shape.json	-
+SOURCE	100644	79a5f937bcece0844b00b7d00d9f40417f7423b2	tests/fixtures/zk/withdraw_sol_v1/synthetic_verification_key_shape.json	UNCHANGED	tests/fixtures/zk/withdraw_sol_v1/synthetic_verification_key_shape.json	-
+SOURCE	100644	ef27fb05fe8691142632d6841cd48e93423b9bf9	tests/init_note_tree.ts	UNCHANGED	tests/init_note_tree.ts	-
+SOURCE	100644	48321430267c97c6f621d296ce83f5f9eb5d4493	tests/migration.ts	UNCHANGED	tests/migration.ts	-
+SOURCE	100644	d444f35e45a4a61d2406bd10d46546cd97bb7bc5	tests/npm_devnet_alpha_pack_smoke.ts	UNCHANGED	tests/npm_devnet_alpha_pack_smoke.ts	-
+SOURCE	100644	ec5ea290d86a269aad7bab6db8caaf6069aa1cdb	tests/npm_devnet_alpha_package.ts	UNCHANGED	tests/npm_devnet_alpha_package.ts	-
+SOURCE	100644	d840ffaee44d970bcd7567bdb9246fdaaaa25c7c	tests/ops_analyze_allowed_roots_hygiene.ts	UNCHANGED	tests/ops_analyze_allowed_roots_hygiene.ts	-
+SOURCE	100644	f2fcc94ee1273bfbaffecd4eeb1032f5edf9826b	tests/ops_analyze_snapshot_hygiene.ts	UNCHANGED	tests/ops_analyze_snapshot_hygiene.ts	-
+SOURCE	100644	032a788ee863e40297927b1e66d6f14f9222899f	tests/ops_deposit_note_devnet.ts	UNCHANGED	tests/ops_deposit_note_devnet.ts	-
+SOURCE	100644	41e8bc0fae0fb3e0fbd80b6f78cd0897796c8aa7	tests/ops_devnet_alpha_plan.ts	UNCHANGED	tests/ops_devnet_alpha_plan.ts	-
+SOURCE	100644	ecebff3efc57d58c7dbeefbc06a5408c7666f03a	tests/ops_devnet_doctor_allowed_roots.ts	UNCHANGED	tests/ops_devnet_doctor_allowed_roots.ts	-
+SOURCE	100644	893c8fe50e145db64807aa23f84a106232d64cbd	tests/ops_devnet_doctor_note_tree.ts	UNCHANGED	tests/ops_devnet_doctor_note_tree.ts	-
+SOURCE	100644	824e44caac5ad9dc44f985905af59002165617fb	tests/ops_generate_note_secret.ts	UNCHANGED	tests/ops_generate_note_secret.ts	-
+SOURCE	100644	41b5e065e800a3f64d773743ed7c2ff91720a0bd	tests/ops_init_note_tree_devnet.ts	UNCHANGED	tests/ops_init_note_tree_devnet.ts	-
+SOURCE	100644	d386c1f347bde800f0edaf5d7353a9fd42b83c42	tests/ops_inspect_allowed_roots_devnet.ts	UNCHANGED	tests/ops_inspect_allowed_roots_devnet.ts	-
+SOURCE	100644	15a46eeb072b4f934c49bed08f33aa75f1ed1a89	tests/ops_inspect_nullifier_state_devnet.ts	UNCHANGED	tests/ops_inspect_nullifier_state_devnet.ts	-
+SOURCE	100644	14fd29af194a571fd7440b754619198736710e0e	tests/ops_private_claim_v1_devnet.ts	UNCHANGED	tests/ops_private_claim_v1_devnet.ts	-
+SOURCE	100644	50b81f76416ebe4499f32c020a79943f78e346ea	tests/ops_private_claim_v1_promotion_preflight.ts	UNCHANGED	tests/ops_private_claim_v1_promotion_preflight.ts	-
+SOURCE	100644	5de6e95fc8ef7643bbce43ec16343b4ec474717b	tests/ops_psr1_lite_v1_devnet_transfer.ts	DERIVED	tests/ops_psr1_lite_v1_devnet_transfer.ts	06b6d041b90ad8d9e6ca6214e0b26777ce4ac09e3693cbe078d5c6ac6953c59e
+SOURCE	100644	30b4283725e59e5996ee1a79993803f17ac6e7a2	tests/ops_remove_allowed_root_devnet.ts	UNCHANGED	tests/ops_remove_allowed_root_devnet.ts	-
+SOURCE	100644	c47ce80c919cf9ac9b2f269ff1e2a2fc7099b612	tests/ops_set_root_submitter_devnet.ts	UNCHANGED	tests/ops_set_root_submitter_devnet.ts	-
+SOURCE	100644	56afff53c20bdc110c149238c8c0b2b7088579df	tests/ops_shared_pool_deposit_plan.ts	UNCHANGED	tests/ops_shared_pool_deposit_plan.ts	-
+SOURCE	100644	26ca371f4f40094109ca7ed569b99aecacbd6abf	tests/ops_shared_pool_privacy_diagnostics.ts	UNCHANGED	tests/ops_shared_pool_privacy_diagnostics.ts	-
+SOURCE	100644	6e8750d75f98f818a92384b87532562326ce1025	tests/ops_shared_pool_status_devnet.ts	UNCHANGED	tests/ops_shared_pool_status_devnet.ts	-
+SOURCE	100644	a200343e25a5c99d716fe86158665f55f40fd181	tests/ops_shared_pool_tester_deposit.ts	UNCHANGED	tests/ops_shared_pool_tester_deposit.ts	-
+SOURCE	100644	78b5c49a8a7ae4e265e510fdf7fd7abf05e24605	tests/ops_shared_pool_tester_withdraw_simulate.ts	UNCHANGED	tests/ops_shared_pool_tester_withdraw_simulate.ts	-
+SOURCE	100644	50d094c3b7cea03795d09f450bc8ebbce43c0dce	tests/ops_submit_root_devnet.ts	UNCHANGED	tests/ops_submit_root_devnet.ts	-
+SOURCE	100644	2aa3ccdcc18720795d9d9b8306ca14890e56d00c	tests/ops_verify_withdraw_zk_send_devnet.ts	UNCHANGED	tests/ops_verify_withdraw_zk_send_devnet.ts	-
+SOURCE	100644	006234c831cfcd5fb2e207648dfc17cdbcd12128	tests/ops_verify_zk_artifacts.ts	UNCHANGED	tests/ops_verify_zk_artifacts.ts	-
+SOURCE	100644	d52f63f046d5eed07079d8672965b90a9a145ef9	tests/ops_withdraw_zk_devnet.ts	UNCHANGED	tests/ops_withdraw_zk_devnet.ts	-
+SOURCE	100644	c5d15da6d21f7fd8da6af32dd911c0bf1ec85468	tests/parity_canonical.ts	UNCHANGED	tests/parity_canonical.ts	-
+SOURCE	100644	6aadbd08704478529f4cd73c787c9a942c0df755	tests/psr1_artifact_identity.ts	UNCHANGED	tests/psr1_artifact_identity.ts	-
+SOURCE	100644	82ea927c4a9599ba6777c4fd4c2188d9a1fc8361	tests/psr1_atom_encoding_gates.ts	UNCHANGED	tests/psr1_atom_encoding_gates.ts	-
+SOURCE	100644	de2ef718d81dfb68262d1399a15d416fcf5b88ca	tests/psr1_circuit_extraction.ts	UNCHANGED	tests/psr1_circuit_extraction.ts	-
+SOURCE	100644	f6b776fb708c29c3cb1dbcec361a950313947665	tests/psr1_clause_validity.ts	UNCHANGED	tests/psr1_clause_validity.ts	-
+SOURCE	100644	3a1ef2aa49de70c534283db7ca724f809e2d7afc	tests/psr1_client_conformance.ts	DERIVED	tests/psr1_client_conformance.ts	dd99fc9f9561c98e0c23dfad838d5d3bd69ad12f84bd9ed4c72822444c8b2796
+SOURCE	100644	2a49191b8e574e0df602174e095e069165368807	tests/psr1_client_flow.ts	DERIVED	tests/psr1_client_flow.ts	cf0f76ac947efc2c40de741d704fd3dfba2c79e42a7172bb85d7c3852bbba129
+SOURCE	100644	2ab8cbf437d43c4e469d3b0815f72d7495b0fff1	tests/psr1_consumed_successor_stages.ts	UNCHANGED	tests/psr1_consumed_successor_stages.ts	-
+SOURCE	100644	bb1ef0453a39d87e67bdbe350b2e01ba96ae1633	tests/psr1_contract_rust_parity.ts	UNCHANGED	tests/psr1_contract_rust_parity.ts	-
+SOURCE	100644	b24d02fb7b9f8bda79ac8f6f1b8324bf54e8e430	tests/psr1_delivery.ts	UNCHANGED	tests/psr1_delivery.ts	-
+SOURCE	100644	57f402e27e843e64faf4170ad1263371a8151f6d	tests/psr1_hfold_profile.ts	DERIVED	tests/psr1_hfold_profile.ts	fe8cd546a1644b6ead6d9c5a4caa0b9b4a69755c5db8950d8f25153df07330f3
+SOURCE	100644	a3c2fbe60ef2355ef19731eb8519f858744cba6f	tests/psr1_hfold_rust_parity.ts	UNCHANGED	tests/psr1_hfold_rust_parity.ts	-
+SOURCE	100644	5d085a02b503384a51541b82940db9bb8e723e67	tests/psr1_identity_registry.ts	UNCHANGED	tests/psr1_identity_registry.ts	-
+SOURCE	100644	7c4de565d8f24201871e2660d357db04d7cfc367	tests/psr1_leaf_commitment.ts	UNCHANGED	tests/psr1_leaf_commitment.ts	-
+SOURCE	100644	92ca34e6a53b6aa0eefa6b3cf34e58a2352b5310	tests/psr1_lite_v1_e2e.ts	DERIVED	tests/psr1_lite_v1_e2e.ts	f4936b9922cbdbff6eca3bed316ef1c9bfebce798d36af640690f32a54a7c07a
+SOURCE	100644	c1daf67586c5639c4f73467c629889433d2736d9	tests/psr1_nem_gate.ts	UNCHANGED	tests/psr1_nem_gate.ts	-
+SOURCE	100644	bc00ee0f71649d0d689a780ca3160121bb71f271	tests/psr1_nullifier_identity.ts	UNCHANGED	tests/psr1_nullifier_identity.ts	-
+SOURCE	100644	f1ce648685c7614218def0795052af7167a69dd1	tests/psr1_production_hfold.ts	UNCHANGED	tests/psr1_production_hfold.ts	-
+SOURCE	100644	a9c18f7b6669c3c60025e10c7c74709a76018466	tests/psr1_production_leaf.ts	UNCHANGED	tests/psr1_production_leaf.ts	-
+SOURCE	100644	7b5b1dff965e03603fd34432963067d485672172	tests/psr1_production_output_class.ts	UNCHANGED	tests/psr1_production_output_class.ts	-
+SOURCE	100644	1a591eb78b08bd5ebb2277bb804036f5474574ae	tests/psr1_production_schedule.ts	UNCHANGED	tests/psr1_production_schedule.ts	-
+SOURCE	100644	ab9a07a9fe88679d93b9a116b80310c9441ed98a	tests/psr1_production_validity.ts	UNCHANGED	tests/psr1_production_validity.ts	-
+SOURCE	100644	20ffe80a34f7918f2ed3384c10079d13b34dfded	tests/psr1_reference_isolation.ts	UNCHANGED	tests/psr1_reference_isolation.ts	-
+SOURCE	100644	8e97d452acd54aa8b4a5b984fe8cb562d132f40c	tests/psr1_relation_bind.ts	DERIVED	tests/psr1_relation_bind.ts	27b245a5709df4ee19b1bd150d31a2552f7137262a6741e52037481ac705b4de
+SOURCE	100644	e1132e42264c59de2e34e4733fe9368708764c77	tests/psr1_relation_bind_rust_parity.ts	UNCHANGED	tests/psr1_relation_bind_rust_parity.ts	-
+SOURCE	100644	a5466197798bc80c7efb656fd234123f82d7558c	tests/psr1_relation_v1.ts	UNCHANGED	tests/psr1_relation_v1.ts	-
+SOURCE	100644	32e5928e94978622e62b27f4ecd018534ce8a95e	tests/psr1_relation_v1_parity.ts	UNCHANGED	tests/psr1_relation_v1_parity.ts	-
+SOURCE	100644	2983447163dcb8660dc7ab0d89c0b2b3ef5112c0	tests/psr1_retry_hybrid.ts	DERIVED	tests/psr1_retry_hybrid.ts	97931482751964def5b865275c1fee6b794f64735cf13bb02d834b686b760a37
+SOURCE	100644	efb46131574fec6b36d3c63c67c01ecf9e448daf	tests/psr1_rng.ts	UNCHANGED	tests/psr1_rng.ts	-
+SOURCE	100644	7cbb5f2ecba22012d795c6e217755a38a2a91ce4	tests/psr1_successor_normalization.ts	UNCHANGED	tests/psr1_successor_normalization.ts	-
+SOURCE	100644	f436ff7adce213a52b683418b04b191e864dbcd7	tests/psr1_terminal_value_output_class.ts	UNCHANGED	tests/psr1_terminal_value_output_class.ts	-
+SOURCE	100644	6b56d2bd3e0bdd5a53c25d380774cec2a1237864	tests/psr1_tree.ts	DERIVED	tests/psr1_tree.ts	dcf9eca793fd5f933ec8b24b37004e588bb6f13c92fcbe153cc71009f00deef4
+SOURCE	100644	63fb6a74684318fd9e90bac15d3706a67f0b8d96	tests/psr1_tree_rust_parity.ts	UNCHANGED	tests/psr1_tree_rust_parity.ts	-
+SOURCE	100644	8d7f6a8b726c73d1da91e7a54db106dffd74bc0b	tests/psr1_witness_builder.ts	UNCHANGED	tests/psr1_witness_builder.ts	-
+SOURCE	100644	a7931d839a995e50dd1aeaa5a258b463bf0e39d6	tests/reference/psr1_v1/README.md	DERIVED	tests/reference/psr1_v1/README.md	4860f4eb069cb0bc9e143942c58b77fb269bfe63f81e92f512f3fab35d7ce583
+SOURCE	100644	9df404f9760940c1d54bf392481da11e973e2aba	tests/reference/psr1_v1/atom_encoding_gates.ts	UNCHANGED	tests/reference/psr1_v1/atom_encoding_gates.ts	-
+SOURCE	100644	7f42f5229d766bf1f637ac5cfd0d45f308cb9c36	tests/reference/psr1_v1/bind.ts	UNCHANGED	tests/reference/psr1_v1/bind.ts	-
+SOURCE	100644	b929d4b3d73ab54967be0a60932c269c69ecd413	tests/reference/psr1_v1/clause_validity.ts	UNCHANGED	tests/reference/psr1_v1/clause_validity.ts	-
+SOURCE	100644	4cdb9d4bc141a9a798cbb6e76e8cb0013b1ec4cb	tests/reference/psr1_v1/consumed_successor_stages.ts	UNCHANGED	tests/reference/psr1_v1/consumed_successor_stages.ts	-
+SOURCE	100644	0edeb2fe4cedc8d0205ae93a50c363beb02e41e0	tests/reference/psr1_v1/delivery.ts	UNCHANGED	tests/reference/psr1_v1/delivery.ts	-
+SOURCE	100644	c3c53656621a57e21b622d3b71d3b81100bd96e7	tests/reference/psr1_v1/hfold.ts	UNCHANGED	tests/reference/psr1_v1/hfold.ts	-
+SOURCE	100644	7d912934897df9562f437351ee0a076517af4636	tests/reference/psr1_v1/hfold_params.ts	DERIVED	tests/reference/psr1_v1/hfold_params.ts	87ffe5dda65686a5e1e070256df625e4ab452bc3dc0ddfc88ad77878477aa7df
+SOURCE	100644	fe4b384efc83136c1b34b8aa0bf3605936075c42	tests/reference/psr1_v1/leaf_commitment.ts	UNCHANGED	tests/reference/psr1_v1/leaf_commitment.ts	-
+SOURCE	100644	daf969822623849d15ae41995e49277dfc1d65ac	tests/reference/psr1_v1/nullifier_identity.ts	UNCHANGED	tests/reference/psr1_v1/nullifier_identity.ts	-
+SOURCE	100644	06eef5d8918758afcfee24c9f8b6b44af5880312	tests/reference/psr1_v1/relation.ts	UNCHANGED	tests/reference/psr1_v1/relation.ts	-
+SOURCE	100644	a3529aec6e057a40e82400bc2239d09bd621129b	tests/reference/psr1_v1/successor_normalization.ts	UNCHANGED	tests/reference/psr1_v1/successor_normalization.ts	-
+SOURCE	100644	7b24fbb4e6060b1dd78fea395bf9551d1aed6ff5	tests/reference/psr1_v1/terminal_value_output_class.ts	UNCHANGED	tests/reference/psr1_v1/terminal_value_output_class.ts	-
+SOURCE	100644	e901961aed7221c7b65dfd1495ddf3d82767db70	tests/reference/psr1_v1/tree.ts	UNCHANGED	tests/reference/psr1_v1/tree.ts	-
+SOURCE	100644	3ec7b4e70e7882ada55d5fe50d4dc11e5eebf0d2	tests/reference/psr1_v1/vector_emitter.ts	DERIVED	tests/reference/psr1_v1/vector_emitter.ts	89d7020d277bb2d30736fb1551d85d13105d61c74504e20c6a8c2ab350ec2a5e
+SOURCE	100644	1700a4163aa8c49d91f8c2805a57d9b033df5caa	tests/withdraw.ts	UNCHANGED	tests/withdraw.ts	-
+SOURCE	100644	a22791b066c0cb153c4065f6363ad8930f787aa1	tests/withdraw_zk.ts	UNCHANGED	tests/withdraw_zk.ts	-
+SOURCE	100644	dc52684415fef350c8d14ec6c97724dd276209ce	tests/zk_claim_intent_parity.ts	UNCHANGED	tests/zk_claim_intent_parity.ts	-
+SOURCE	100644	489c6fb790db3aa86cad2d41b7a6edcf1d9afd64	tests/zk_deposit_note_bind_artifacts.ts	UNCHANGED	tests/zk_deposit_note_bind_artifacts.ts	-
+SOURCE	100644	b7fe149de46e2905e651932d5b649b6022964831	tests/zk_deposit_note_bind_input.ts	UNCHANGED	tests/zk_deposit_note_bind_input.ts	-
+SOURCE	100644	191664c00cc192757c9948aab6a16d8bfb454834	tests/zk_deposit_note_bind_instruction.ts	UNCHANGED	tests/zk_deposit_note_bind_instruction.ts	-
+SOURCE	100644	6eca0183d05f255e1193ba4f91a9344b00278105	tests/zk_deposit_note_bind_parity.ts	UNCHANGED	tests/zk_deposit_note_bind_parity.ts	-
+SOURCE	100644	5dd485333829df6393c143d8b776b42d43ed7617	tests/zk_domain_tag_registry.ts	UNCHANGED	tests/zk_domain_tag_registry.ts	-
+SOURCE	100644	cf06fdcf11895aacde017e99c340affa34c9e2b2	tests/zk_indexer_anchor_event_parser_adapter.ts	UNCHANGED	tests/zk_indexer_anchor_event_parser_adapter.ts	-
+SOURCE	100644	8b41b46eb44370aa1599ba05daa6b6c9b94aebbf	tests/zk_indexer_e2e.ts	UNCHANGED	tests/zk_indexer_e2e.ts	-
+SOURCE	100644	4f2573d5ac322331cff79094e5eec2655ddaaf46	tests/zk_indexer_event_decoder.ts	UNCHANGED	tests/zk_indexer_event_decoder.ts	-
+SOURCE	100644	6fda66656ada5c65b531ee06cea1f6634a6a3f97	tests/zk_indexer_events.ts	UNCHANGED	tests/zk_indexer_events.ts	-
+SOURCE	100644	27b2a9a5d59269cd9b821634c647f3123edba214	tests/zk_indexer_fixture.ts	UNCHANGED	tests/zk_indexer_fixture.ts	-
+SOURCE	100644	490299d30710bf69094ea5c9714142ac95af48f3	tests/zk_indexer_log_parser.ts	UNCHANGED	tests/zk_indexer_log_parser.ts	-
+SOURCE	100644	9d1564023339c65f70343cab07b144196a66f872	tests/zk_indexer_persistence.ts	UNCHANGED	tests/zk_indexer_persistence.ts	-
+SOURCE	100644	4286d95be4f6db3cb14d5e4d695154d579aabbd1	tests/zk_indexer_rpc_adapter.ts	UNCHANGED	tests/zk_indexer_rpc_adapter.ts	-
+SOURCE	100644	c5142edaf4dbe7f55ef41b69b63e49bdf62c2239	tests/zk_indexer_rpc_fetch.ts	UNCHANGED	tests/zk_indexer_rpc_fetch.ts	-
+SOURCE	100644	505db720b67772d521b7849d3671e2d1da51b8f0	tests/zk_indexer_tree.ts	UNCHANGED	tests/zk_indexer_tree.ts	-
+SOURCE	100644	d5334416b56cea25e8376efd993729782be4e7b4	tests/zk_private_claim_handler_shape.ts	UNCHANGED	tests/zk_private_claim_handler_shape.ts	-
+SOURCE	100644	415f240f53dd9909e89f030b94ca1e758c9b7dc6	tests/zk_private_claim_input.ts	UNCHANGED	tests/zk_private_claim_input.ts	-
+SOURCE	100644	8161439097aa449c84dffc2dac8e6ba632d73a48	tests/zk_private_claim_interface.ts	UNCHANGED	tests/zk_private_claim_interface.ts	-
+SOURCE	100644	d86ff5b143f75f1c708e941a8ef26f7c0e666271	tests/zk_private_claim_vk_generator.ts	UNCHANGED	tests/zk_private_claim_vk_generator.ts	-
+SOURCE	100644	39681724fbe7d6b9e897f1fac0586ff486e0b2df	tests/zk_private_claim_vk_readiness.ts	UNCHANGED	tests/zk_private_claim_vk_readiness.ts	-
+SOURCE	100644	e4bc50414d54622ba8c471728c02fad1dea22243	tests/zk_proof_encoder_shape.ts	UNCHANGED	tests/zk_proof_encoder_shape.ts	-
+SOURCE	100644	c3aa1cdc54c412cd19d9e71c79cad677de82c9fa	tests/zk_prover_witness.ts	UNCHANGED	tests/zk_prover_witness.ts	-
+SOURCE	100644	a2868e136236e54af1c0727d4508a828b6f65865	tests/zk_public_inputs_shape.ts	UNCHANGED	tests/zk_public_inputs_shape.ts	-
+SOURCE	100644	c00bd64606dfd862c907e5ef306f4a240da21c10	tests/zk_real_fixture_shape.ts	UNCHANGED	tests/zk_real_fixture_shape.ts	-
+SOURCE	100644	597e655717d2eea907961fca374f9ba2d26c82d5	tests/zk_tx_hash_parity.ts	UNCHANGED	tests/zk_tx_hash_parity.ts	-
+SOURCE	100644	84b6909c16994458b76c1e3c95483931c8bc6a57	tests/zk_vk_parser_shape.ts	UNCHANGED	tests/zk_vk_parser_shape.ts	-
+SOURCE	100644	ddddf75d6f74c65fddb70227cc8ec92c17b14e82	tests/zk_withdraw_artifacts.ts	UNCHANGED	tests/zk_withdraw_artifacts.ts	-
+SOURCE	100644	6adecec842cd04b9825d733e52f51d3a97301ecf	tests/zk_withdraw_instruction.ts	UNCHANGED	tests/zk_withdraw_instruction.ts	-
+SOURCE	100644	56efc6ac392f8cc401c0e327a55b6c7cc53c6521	tsconfig.json	UNCHANGED	tsconfig.json	-
+DESTINATION	.github/workflows/ci.yml	100644	3b3e126241e8166377d620f12cc3e880039e167360ade457e170337ed8284d57	e48157190dbde4f99664ca4007a4e66e343b369f	.github/workflows/ci.yml
+DESTINATION	.gitignore	100644	f052f87570d699a0edcadda3d5e0be59106922f877b74b6f21a858b5eabc29dd	2e8489de78dd97aa071e58353199cd762fa9cd9d	.gitignore
+DESTINATION	.prettierignore	100644	5e0368022141f5120d220f47ae5134cd3153b13ca523ed0f61915bc312ec7db9	414258343f682e52142eeb3fe08b13c753c10e31	.prettierignore
+DESTINATION	Anchor.toml	100644	ab0efb035990efda4e4ecf779620cd8b54aad8a261a65e13674174528f88eea3	e03b0f5539fc701529d1c825f4b4e47a8905e586	Anchor.toml
+DESTINATION	Cargo.lock	100644	cc1828831aeb7592cd3a15ec8244eb28aeff23053e4139f4bcebdce11684c71a	f2727246a9530ae8548c853ba96923379a5882e1	Cargo.lock
+DESTINATION	Cargo.toml	100644	1884bf224025dbd9ce2c510d43916cad96724efcc4c471edaec1c95f3a32e2de	3c4ba877f4c611a6182c4026c9906dbe6269d3b5	Cargo.toml
+DESTINATION	LICENSE	100644	7f0809c42944dfcf3c3a65793b793601a8c62f1dad4ae29d4773b6643da1db43	b0eb11cb6c12d5a871668973f5981a69bbdc0ffe	LICENSE
+DESTINATION	README.md	100644	36018fb652a0951618f123088f4536426a3ce0025db2a623dd9be5cbac2e24bb	c52fbf2ad584b9d17ebcff45b91ace1e94e57ff4	NEW
+DESTINATION	THIRD_PARTY_NOTICES.md	100644	154094216a965afec133bbd43a162a1a242488a9393dd03f4082e724104e0426	8ba0e8f8cd78f88d5f5aa92b0e6283e31cff5e70	NEW
+DESTINATION	circuits/DEPOSIT_NOTE_BIND_V1.circom	100644	469d1649311eaf0eb70c4e1626078aa9d25e91976000eaf4a86ce28aea039c36	4e2885031ded40e8828b33e44876c9932d06fff5	circuits/DEPOSIT_NOTE_BIND_V1.circom
+DESTINATION	circuits/PRIVATE_CLAIM_V1.circom	100644	9aad97d6ad12e049ec70fb91956c381f67a5a58de0e4593e276ede9fc35aae1c	0467b24a66504dad58ddb86870abd85dcf671840	circuits/PRIVATE_CLAIM_V1.circom
+DESTINATION	circuits/PSR1_RELATION_V1.circom	100644	92400e2a9ef1d51cefca231fffa72c46ef541d754f96c2552047dd1b70f38d2b	4c615ccdc46a8c00d6c6999f8924ab10848c17c7	circuits/PSR1_RELATION_V1.circom
+DESTINATION	circuits/README.md	100644	4a2d819b5343278bce2fd7f285b1645883e9bf1e971f91c18786976eeae7253a	d56f9067dea33eb597bd49aeaf3d8c45fb205ac5	circuits/README.md
+DESTINATION	circuits/WITHDRAW_SOL_V1.circom	100644	e8933a4f92244520ffac29e2772ebdcc5bc428adaa60045470917372ae776e04	6128ca776187893b4f7c515761d5bc82cb2ed6cd	circuits/WITHDRAW_SOL_V1.circom
+DESTINATION	circuits/package.json	100644	889c62785718116b64b99a10d4d3edc0e93589f6ee821b8b706cb599c9f34b3a	40dd14153efda3701d590a788f320306539fecd4	circuits/package.json
+DESTINATION	crates/shielded-pool-interface/Cargo.toml	100644	bfd1df077d75b3ca4c89e4746eb1704a021db15f5b0d2111b6af0845dc462da4	5629397d79d12e216e2760078e443c35ec8d768b	crates/shielded-pool-interface/Cargo.toml
+DESTINATION	crates/shielded-pool-interface/examples/parity_vectors.rs	100644	e7199f03f51b0a8e6adea323fc56d6b9847da0d04931970f193f76352f60aa8a	2179791bed6ef0921d4b8118e3d67446898125f9	crates/shielded-pool-interface/examples/parity_vectors.rs
+DESTINATION	crates/shielded-pool-interface/src/commitment.rs	100644	a561a7d16970b6ce9a510199a29ba505c4a84d5383cb0b5f9732001f9765e0ed	d7239a59ffee7267d9be4f387e1243db293ad775	crates/shielded-pool-interface/src/commitment.rs
+DESTINATION	crates/shielded-pool-interface/src/instruction.rs	100644	d3736b100c6534bd1d632757f86059211af231768c53f2e6112799ab37dba1da	bbe1c4dbe5906e388f6d5a7c9472992a649a7782	crates/shielded-pool-interface/src/instruction.rs
+DESTINATION	crates/shielded-pool-interface/src/lib.rs	100644	eccd9b43b25a9d1f54481e3f6a7cb1b58ff7dba7e1d17c901a7b41a9fd02ff47	47c3737bc86c89ae57ef18f56e23bd8d39f65fdd	crates/shielded-pool-interface/src/lib.rs
+DESTINATION	crates/shielded-pool-interface/src/pda.rs	100644	0fc9efd5a8e2f22db81063e98c46312683587fb16649e89040320e925a0d3999	7bf03a825edc7818552803865e3e1939ce2a335f	crates/shielded-pool-interface/src/pda.rs
+DESTINATION	crates/shielded-pool-interface/src/state.rs	100644	cd5427b8b84ed6badbc03edcfebb0179d135d0f75bede04eb2c4f42d573b0522	0db61d3b1415a6fa9e110964b9828c7c35ba340b	crates/shielded-pool-interface/src/state.rs
+DESTINATION	docs/ADAPTER_MODEL.md	100644	32427ee82f72c7a3e20f6bb6e89eb8fa7d1fc5f7e1cd194a02ec75c4bfa1dcef	bebcb7d6398e67b3ee2e71b7008a59109755d9d3	docs/ADAPTER_MODEL.md
+DESTINATION	docs/DELAYED_ADAPTER_BINDING.md	100644	5d200466f984900ccb74f786c8385b252040fe5b700a694df3661197560e3535	e38c3a3ee6ff3dbc63a6086385cbacda2d8eae28	docs/DELAYED_ADAPTER_BINDING.md
+DESTINATION	docs/DEPOSIT_NOTE_BIND_V1.md	100644	a823cebf866cf5193498c49c9e146324328cbc7492ed7b149847da2c7be16bd6	a526757d19e1b1142f0dd9798f6dca9c7fc74613	docs/DEPOSIT_NOTE_BIND_V1.md
+DESTINATION	docs/DEVNET_ALPHA_RUNBOOK.md	100644	f120ad3f3984d173c9d445fef7b3bba766e820d19c2081cc0d1641f9e8058d01	b96b72d164ec7b9523e400f4db8a33f7ee4ecd56	docs/DEVNET_ALPHA_RUNBOOK.md
+DESTINATION	docs/DEVNET_ALPHA_TESTER_QUICKSTART.md	100644	42a58c14abe67214bcdd7ba49325d7c454b626c05ee41b312bf7da685d7f23e6	cb3702959ba04af5b5b8b4abb3c25036c528ef91	docs/DEVNET_ALPHA_TESTER_QUICKSTART.md
+DESTINATION	docs/DEVNET_UPGRADE_RUNBOOK.md	100644	03169790288b4287a357d955db0e0c2a55091b0c5ed96c946c9ff54e26be7939	7280df47028c53a9f5656cf3f32cfbe4a356ad95	docs/DEVNET_UPGRADE_RUNBOOK.md
+DESTINATION	docs/DIAGNOSTIC_LAYER_SCOPE.md	100644	0a37473cdb497ff489219eb70696a9f7ac0fa3c289992ca5a8adf9fda913eec4	5548580f14b251e92a504a9472b80b08572e1a23	docs/DIAGNOSTIC_LAYER_SCOPE.md
+DESTINATION	docs/FREEZE_MATRIX.md	100644	bc258ddc0a719fc73750e6ddd83d3261663305fd16099f2bb8b711f25ca984dd	e797e633544bc991bec21bfcf1269472ab190bb2	docs/FREEZE_MATRIX.md
+DESTINATION	docs/HIDDEN_EXIT_COMMITMENT.md	100644	2e6885224c9342a791bd3b5f570920eeedc7be365e5de761d466d26b220a87d9	6abbcb582438f5245038277d9a26bcfd69e54bff	docs/HIDDEN_EXIT_COMMITMENT.md
+DESTINATION	docs/INCIDENT_RESPONSE.md	100644	a67728fca7901df4115b0e039009e21146cb511bb4036b23e6afb7d1b40db651	168af3e429f39e17dad23b11938738bf0801bc75	docs/INCIDENT_RESPONSE.md
+DESTINATION	docs/KNOWN_LIMITATIONS.md	100644	fe8d3c928154ca78e361f0b4d1829aa5bb0804a73db3fd98c3942902f2b7e6ad	8d77b00b6c7f5aa896cade28e51d2cd60f9ef24d	docs/KNOWN_LIMITATIONS.md
+DESTINATION	docs/PRIVACY_DIAGNOSTIC_MODEL.md	100644	0dd021cd083c71a8aaeabdf3a52f0733a9d8c8eeaceadef1335260e17f255881	b901b9ec34fee22c17802ea8f9c8edf3137c4047	docs/PRIVACY_DIAGNOSTIC_MODEL.md
+DESTINATION	docs/PRIVACY_SURFACE_MODEL.md	100644	c5703b0eae6413114c682d6bc80549957cd1ec28d1f4f85628f8b7df71bf3b45	acd4dae2158a847322d90eb63f0fcda50c15597b	docs/PRIVACY_SURFACE_MODEL.md
+DESTINATION	docs/PRIVATE_CLAIM_V1.md	100644	62f3452c5bc485a9d6e10a4e90b4cdc5ddd955a5f1b8d9bec49350c85d92c19a	0f6481698099f95e4519cb317d28fad2d886e711	docs/PRIVATE_CLAIM_V1.md
+DESTINATION	docs/PRIVATE_CLAIM_V1_DEVNET_PROMOTION_PLAN.md	100644	e230dad22bb7c7ec8085aedd3bd9aaa158b81e366066082570a51e3255dffe21	16c183c0cf81108a5413cb60b84ad1a9250373c5	docs/PRIVATE_CLAIM_V1_DEVNET_PROMOTION_PLAN.md
+DESTINATION	docs/PRIVATE_CLAIM_V1_DEVNET_PROMOTION_RESULT.md	100644	6780b8c36008388ac00ac66c8a3192804e2de615384cc0108a86ebdb48f20715	c28f409399b2dc6c7e3201d13fd125b0ad9dedff	docs/PRIVATE_CLAIM_V1_DEVNET_PROMOTION_RESULT.md
+DESTINATION	docs/PRIVATE_CLAIM_V1_DEVNET_PROMOTION_RESULT_TEMPLATE.md	100644	6efa10d5b37e06fc79db4993ae288443bdc5d7e296d0a95d0a4dea79246cd53f	873033df0cba40c00b3eb41607bf2196946d2b46	docs/PRIVATE_CLAIM_V1_DEVNET_PROMOTION_RESULT_TEMPLATE.md
+DESTINATION	docs/PRIVATE_CLAIM_V1_M2_COMPLETION_SUMMARY.md	100644	873fe91b83b2a17aec16459d025878c9cf576592e24e43cbd286faef59830940	4dbf6b9b1affc5553e231e2b5fe695a074176195	docs/PRIVATE_CLAIM_V1_M2_COMPLETION_SUMMARY.md
+DESTINATION	docs/PRIVATE_CLAIM_V1_STAGE4A_INTEGRATION_BOUNDARY.md	100644	418a5c642c314a02f15bfb267fba0fe5e83207cfc10d6e13614c930f52cf170b	1a305ded8090f39b83423fd910e2091791191b06	docs/PRIVATE_CLAIM_V1_STAGE4A_INTEGRATION_BOUNDARY.md
+DESTINATION	docs/PRIVATE_CLAIM_V1_STAGE4B_VK_PROMOTION_READINESS.md	100644	dcfb48a3838247224a08e2b1013f6a0972b8f95dbc1c815f6bbae0530cf7e5ed	6e1881dbf8478f890d245ca5784e200ec0d8163e	docs/PRIVATE_CLAIM_V1_STAGE4B_VK_PROMOTION_READINESS.md
+DESTINATION	docs/PRIVATE_CLAIM_V1_STAGE4C_VK_TRANSCRIPTION_REVIEW.md	100644	26ad67c2b9ce7c43c1c56f186a0ad03812b380fd06a051f7cfeb45e39c4e3995	3bb9cde9a57f0ce5a40353b099271a56304b6f2b	docs/PRIVATE_CLAIM_V1_STAGE4C_VK_TRANSCRIPTION_REVIEW.md
+DESTINATION	docs/PRIVATE_CLAIM_V1_STAGE5C_E2E_REHEARSAL_RESULT.md	100644	ad51a4b10b7a9066bf53c660c332be845751740f5aee57550ea3815a76737d42	052ffa6c5053e676beb4a20a4c59cda6cea4856d	docs/PRIVATE_CLAIM_V1_STAGE5C_E2E_REHEARSAL_RESULT.md
+DESTINATION	docs/PSR1_LITE_V1_D1_CONTRACT_IDENTITY_ALLOCATION.md	100644	e69caf0b64958f0b2bbd19958ce342d63d8c3bac3eb3943a6eff9e34dfb38711	f0a5eb42639f8c8240647ed9b22db3f264a312d3	docs/PSR1_LITE_V1_D1_CONTRACT_IDENTITY_ALLOCATION.md
+DESTINATION	docs/PSR1_LITE_V1_DEVNET_PROMOTION_PLAN.md	100644	45453832d7145bc79efb829607840b82cf4349883aa3fd38557ae4c558a1da8e	3bc377a9d76e2272d631fec0e76feecc2439932f	docs/PSR1_LITE_V1_DEVNET_PROMOTION_PLAN.md
+DESTINATION	docs/PSR1_RELATION_V1.md	100644	f284c17ad95e5a7cecb92764572b8985d88c8d364316b3a27cdbb5a249de578d	40513e2a659698df9b08a7e866a1248bc24ecf7f	docs/PSR1_RELATION_V1.md
+DESTINATION	docs/RECOVERY_PROCEDURES.md	100644	2bb7a97cd340d40a576babb97dd0f6fea0c836c341eb20b90f20e01b0596242f	4bf5545d07cdb747300c03fb7e90e13d75d869a9	docs/RECOVERY_PROCEDURES.md
+DESTINATION	docs/SECURITY_MODEL.md	100644	8721d844380747dd4fb393538f44729b9f81b86fe8fb4cc433e243f32cf925bc	27640436e2796a69030d8e59b2c6c5da83e249ce	docs/SECURITY_MODEL.md
+DESTINATION	docs/SHARED_POOL_DEPOSIT_REHEARSAL.md	100644	536a657e7246ca61b39a263c81f9749a64bca1ff1e9347dd1a120da2641d4bce	74f76fc01d07e23845fe47d0bb899cd63f2c062d	docs/SHARED_POOL_DEPOSIT_REHEARSAL.md
+DESTINATION	docs/TESTER_ONBOARDING.md	100644	87d48174db7cea2017201bf47db375eb3827473add352bc37e3f3cc79a6931e7	56ee625b8583566bca4adaa65de5b1a0384040b1	docs/TESTER_ONBOARDING.md
+DESTINATION	docs/ZK_ARTIFACTS.md	100644	023ff25a860ff13e1787bccdeec9a4ae32ba289c5d61065725375dcee19307fc	cf7390319e92ae445994bdf31b54e811bf29e1c4	docs/ZK_ARTIFACTS.md
+DESTINATION	docs/ZK_DEPOSIT_AND_INDEXER_SPEC.md	100644	4f2669227b4d1e4c987547ac0b625c3c7d4dbbeb6e6a42577e368815e0cfb594	ab8fb36bdf847185e49fba3ed908ffcdf6667003	docs/ZK_DEPOSIT_AND_INDEXER_SPEC.md
+DESTINATION	docs/ZK_REAL_PROOF_CU_BENCHMARK.md	100644	4c31d543c8a4f1d31fccfa549525c2cb37a18d40de8b2088318a82b219e2c031	1cabe896dd5e9a2f990078983da34b01b66cbd1d	docs/ZK_REAL_PROOF_CU_BENCHMARK.md
+DESTINATION	docs/adapters/CONFORMANCE_CHECKLIST.md	100644	ce5fbd04a8c610196ca91500bc08f30c263046b5a56b352729e453288c806923	41be841613074d09a7ea67d496f7eb01bd692557	docs/adapters/CONFORMANCE_CHECKLIST.md
+DESTINATION	docs/adapters/PRIVATE_CLAIM_V1.md	100644	d477ff4bda990baae37abf3e70298687fd08dbcbf98d2423ba4976ff27f55b52	d5db8edf11a9ef02b08ea8965e0400851b2306f9	docs/adapters/PRIVATE_CLAIM_V1.md
+DESTINATION	docs/adapters/README.md	100644	3f506f9f4b725b92f1893c82faa1d2bf89928f6d14163ca314bcd2324bc1a682	419e9f69e3247368a0a900c3116086f3c1c74533	docs/adapters/README.md
+DESTINATION	docs/adapters/WITHDRAW_SOL_V1.md	100644	841a62f9d47b50bcea0c4d988efc70215f716cfcfd7c32dc0ccc11720f0610b2	0d20328cbbc401171b001b78ef4df7b186e9296f	docs/adapters/WITHDRAW_SOL_V1.md
+DESTINATION	docs/indexer_finality_policy.md	100644	30e453ed004900863d483f2cad79d304f6a222f40ac0ba8f016ad330f3deec5d	073eb078683a457e4c36139b89ac120ca8af20a5	docs/indexer_finality_policy.md
+DESTINATION	docs/publication/PROVENANCE.md	100644	0e071158971564de020467efe80c9ede87690b4e50057405a589f764ce3dcedc	301fbf9f93f0faa80f2376a85f6fbcf2c96868ab	NEW
+DESTINATION	docs/publication/REPRODUCIBILITY.md	100644	2bf4d063d40b59f672d9b51123d0ae4bae8dd59092abbab1427cb5896ce06f3e	c73b844b66ee64872128e45e7bb048027f2fbff1	NEW
+DESTINATION	docs/publication/STATUS_AND_CLAIMS.md	100644	e0247b18d0e2682b961a7471d5bac740ad3e4bef930500b11479b52552acdf74	5780a3cc37871e929c3327f7c1f0ec0fb819eb15	NEW
+DESTINATION	docs/releases/RELEASE_SNAPSHOT_v1_6_3.md	100644	5d47ea440f79357be0d4655162d48c7636cde8bc2de941c8a64a6ea0a4d96479	239cd2cef39e25bad213359b773baab9b7d2592a	docs/releases/RELEASE_SNAPSHOT_v1_6_3.md
+DESTINATION	docs/status/README.md	100644	f0bca4bb6b4799bd929d371478bdc7281e2d66bdd9f50fdf79ecbe99e540fec3	0c5ff9a7b5130651fd9113c9fc5682479f22a013	docs/status/README.md
+DESTINATION	docs/status/devnet-alpha/WITHDRAW_ZK_E2E_REHEARSAL_2026-06-11.md	100644	85c195038dd0227eaab44eba63460e6239b63950ff794492af6a138e80d38058	7ce1515a596474e7a0e4acaf9e9c3867dad321bc	docs/status/devnet-alpha/WITHDRAW_ZK_E2E_REHEARSAL_2026-06-11.md
+DESTINATION	docs/status/devnet/2026-06-08-withdraw-zk-live-send-smoke.md	100644	6ef82dc83cdc8f4bc11beeae957f3658b201d3403ccd408cb4e28017168a23f8	18d606c500decad54a2eb4bcd5b6895fc4d30f03	docs/status/devnet/2026-06-08-withdraw-zk-live-send-smoke.md
+DESTINATION	docs/status/devnet/2026-06-08-withdraw-zk-real-proof-smoke.md	100644	24a72b1a635d2d3ea7b18a35cf5ec6bfd856daea31e09025bfcada76c1767cb0	8fd2466d07111df9f844ff7efe721277d24d46f6	docs/status/devnet/2026-06-08-withdraw-zk-real-proof-smoke.md
+DESTINATION	docs/status/devnet/2026-06-09-snapshot-hygiene-report.md	100644	c1eee193d21265347cdae95ae9e9297d96345b5cfc4bf1ccac784c9719ddecd1	86aa3fc02ef204597f36abfc2a79d270fa4312b6	docs/status/devnet/2026-06-09-snapshot-hygiene-report.md
+DESTINATION	docs/status/devnet/2026-06-09-withdraw-zk-post-send-verifier.md	100644	507e0e99c7f520a7d69c14c35f43aa6f3d4350dc345bc15129a91790b7f4310a	7e0234e2f658d3316c5c48d54626e3a8d2f57cc8	docs/status/devnet/2026-06-09-withdraw-zk-post-send-verifier.md
+DESTINATION	docs/status/devnet/2026-07-07-private-claim-v1-devnet-promotion.md	100644	a19e3f5f897678246f8d4568a975df7f6008fc81fa0081cf79ab071d6546dd16	fe5a0927be83992c806cba5f32282ce6f8d979a8	docs/status/devnet/2026-07-07-private-claim-v1-devnet-promotion.md
+DESTINATION	docs/status/phase4/PHASE4_GROTH16_VERIFIER_WIRING_PLAN.md	100644	0bb159818a960792306da9c2d7eea0d71b4fd2dd3fcb0c47b624abd28b981d9d	c7e72d40c7bb3730f95b0f96ce258852a20ecd21	docs/status/phase4/PHASE4_GROTH16_VERIFIER_WIRING_PLAN.md
+DESTINATION	docs/status/phase4/PHASE4_REAL_ARTIFACT_PREFLIGHT_RUNBOOK.md	100644	82d5a379c2885807d7bbf40c905f8a7bbc261d01cebce4aa18a8cd31dbfc885d	29b89e4090bbc64ad27379e5a37d811174b95246	docs/status/phase4/PHASE4_REAL_ARTIFACT_PREFLIGHT_RUNBOOK.md
+DESTINATION	docs/status/phase4/PHASE4_STATUS_AND_GROTH16_CHECKLIST.md	100644	05f3ebf2dfb1053ea4eeb6aa83abd6b93e09d3121b295bec4a4045b118497033	e367a16f2c6e7c00d535f06cc004f006b72dabf3	docs/status/phase4/PHASE4_STATUS_AND_GROTH16_CHECKLIST.md
+DESTINATION	docs/status/phase4/PHASE4_WITHDRAW_ZK_INTERFACE.md	100644	8cb060f7322e3185e576573dcf00d0589cfd97414fad4407c6c7acf5ab8fba2a	a11c190b882acd29832e2f8d5f81274bac10953c	docs/status/phase4/PHASE4_WITHDRAW_ZK_INTERFACE.md
+DESTINATION	docs/status/phase4/PHASE4_WITNESS_EXPORT.md	100644	9b6f1c358d78c51b128ef6520c53c71ec7ab1f2710a2019a40f5ebdb98605f61	6075c364380c5033be6e15e2325c47fd8cf06b22	docs/status/phase4/PHASE4_WITNESS_EXPORT.md
+DESTINATION	docs/status/psr1/PSR1_LITE_V1_B14_LOCAL_VALIDATOR_REHEARSAL_RESULT.md	100644	8ec313708dea4e290acfb0ddb9c7fbcff1cc90074a560914986413b4120d5e61	6ad7b6e8bf52ca4e4cd59b18350d8f11bda4abf6	docs/status/psr1/PSR1_LITE_V1_B14_LOCAL_VALIDATOR_REHEARSAL_RESULT.md
+DESTINATION	docs/status/psr1/PSR1_LITE_V1_DEVNET_PROMOTION_RESULT.md	100644	e49bc7bb7158f64b87d55b9c5782b8ccbbf861376543792b9dd83b0da119192f	a973011f605850850dd699e59b5145e0771e65a0	docs/status/psr1/PSR1_LITE_V1_DEVNET_PROMOTION_RESULT.md
+DESTINATION	idl/shielded_pool_anchor.json	100644	d36f1e61992230f9eda5ee33e85f51d276b50e2dda005fbeb34aa0af5fdb7b7c	98c6068fe75f17a20293d039b73fae1531b4239c	idl/shielded_pool_anchor.json
+DESTINATION	lib/crypto.ts	100644	e68ac3ac24d23b552959d321a8b7fd66aeb8a423a5856523c7b86e0b94b07166	558d9bdf011149ddec7640894bdfa68e76c958e7	lib/crypto.ts
+DESTINATION	lib/psr1/README.md	100644	dfc6768305914a4ca5220f4219423dd55e5fa47d1c2af1925ed7a621433d7cde	3a0bbcdc4be9903e9e10f6c4d636b57f8ffee86b	lib/psr1/README.md
+DESTINATION	lib/psr1/accounts.ts	100644	ea78a0c24eec8c989143f7d24639d3eeee1b3c7575b1b3c31cdbbd4b534bc60d	37be4d347cc87556d43a6c4711c2a678329678ae	lib/psr1/accounts.ts
+DESTINATION	lib/psr1/artifact_manifest.ts	100644	4334a205537a0e99ccc712ba8619705c0b7611d7dc1c544d6a9382fe1b6881c4	ac6a8da5a95c14f2971418bb23ae4b406e6fbd22	lib/psr1/artifact_manifest.ts
+DESTINATION	lib/psr1/attempt_lifecycle.ts	100644	d9cc0714a280d4dd47c3649c2c4bad79f44ef44c1f76bb792ed8040a81ac72e0	11b6fd845d641f243e41e24735e6aedbc0d38db8	lib/psr1/attempt_lifecycle.ts
+DESTINATION	lib/psr1/bind.ts	100644	2ee1977c97d23556bfdd1959556cd1288663a04d6998821a4cf97fc06bf1b50c	153960b21675904f7ae55c22ef558db4b6d2500d	lib/psr1/bind.ts
+DESTINATION	lib/psr1/constants.ts	100644	766f20d28b63af3f4f2d8c1533943f52cbc813daa811d68e6179258f53aa1cd2	774ba7b1d91528d87307b86449a844a20547ce88	lib/psr1/constants.ts
+DESTINATION	lib/psr1/delivery.ts	100644	fcd8b8a0839ccaf64dc6a1ca7f5ed16291c25641dee937462149449bcd8f91a8	97d2cc962301c042bb031dc818e06900fd4eced6	lib/psr1/delivery.ts
+DESTINATION	lib/psr1/deployment.ts	100644	f7b52b80b3ad3a827c7fb7749f81b486db056af1947caac54a3e600fd1dab284	d912ac70057f5af2710519e300e349d4fe525e85	lib/psr1/deployment.ts
+DESTINATION	lib/psr1/empty_table.ts	100644	f7c2ee24321f838daec5f6c0267d2ba3966c38d55bc40683b778037cd9cd4237	f30a65f9e8af3ff93ac78f526aa7b052011fb260	lib/psr1/empty_table.ts
+DESTINATION	lib/psr1/fr.ts	100644	447cf0d8eddeb9d3cb2c8849523bf90e633075d83eb42b2e0422df40107b1c47	d12d7aeb3ec935646983b07f4a9fb251f834c759	lib/psr1/fr.ts
+DESTINATION	lib/psr1/hfold.ts	100644	7eb4024375709d0eec43a5afb4f5e551177332f49357011bc1e04464afca0c2e	07c7895e0560bb71850ad8d6c54aa7a2202d72fb	lib/psr1/hfold.ts
+DESTINATION	lib/psr1/history.ts	100644	0114d9bb56a0a888b9b941755fcb8435b75de5b5d06d58fd0eb7c114e4a41173	b7374d1a40fce9ed55fb3c61d3e340ef6cae3d64	lib/psr1/history.ts
+DESTINATION	lib/psr1/instruction.ts	100644	c44c93d1ea66f11b2d4d447ecc4261906b51b2656ca4b43f77ec4c92936b5efc	0eb3418c7d2141e887209d2e7eb84da095d51c96	lib/psr1/instruction.ts
+DESTINATION	lib/psr1/leaf.ts	100644	001cba4149c84485873561571593cfb6564c136cfee3ccd4d57db1d645cb421f	59f7e38fc8830df1dae2c6b19672b3056273c5cc	lib/psr1/leaf.ts
+DESTINATION	lib/psr1/output_class.ts	100644	80a497e18d2a5c1a79f0a0790e95cef5a9c7b6ba1e12e26ae19781da84a96ac1	6f5f415741aeddb5edb9541df7abcbb85492ee4c	lib/psr1/output_class.ts
+DESTINATION	lib/psr1/proof_compression.ts	100644	74c29e49c9843a4316c224cea17b42b23a40172de7de1a647f139d0cf615d2ee	65c52d63da4e5edfb968a184516c6d80c1dc5aae	lib/psr1/proof_compression.ts
+DESTINATION	lib/psr1/prover.ts	100644	fa0fbd71c593a69b33b80f7f358ee0e75737e60ccdb632e7e2972283b4ca2e9c	8414a3270ebb6a9e8b696112ae7fcaae8854fa9b	lib/psr1/prover.ts
+DESTINATION	lib/psr1/public_inputs.ts	100644	6f3665e09e4a1b4aa36dbe7d81d2f6920b0a18755cb1f4493141b030be6162e0	d15107f622308bb3f716d42df847f476d590f219	lib/psr1/public_inputs.ts
+DESTINATION	lib/psr1/recipient.ts	100644	4500f7cd0ea6b7d572408a897a9cca9807e68974d497de5e74351b5304e433a8	03518708b1659a1852e61ba3d78f54d32218b3d1	lib/psr1/recipient.ts
+DESTINATION	lib/psr1/relation.ts	100644	22f1333af28b2f601d67c7ba22d9fc6de11da3e7622a416447452809580c4f2e	86b351fdc3c2f324d3a6df4d7a99879789f95293	lib/psr1/relation.ts
+DESTINATION	lib/psr1/replacement_gate.ts	100644	1619cf56a609c05fcfc94bc955165ef6c96e932230b20db626ca14970d11c8b1	6704852b21e5bb4b12796e37868b88b9744dcf9e	lib/psr1/replacement_gate.ts
+DESTINATION	lib/psr1/rng.ts	100644	0ca2263cce781dd7663bb50b077dacd112d65120c5b559f4e9b244c789adba62	e7d9184052f8d7fec011ee25163496d7646a5d13	lib/psr1/rng.ts
+DESTINATION	lib/psr1/schedule.ts	100644	5424faeade188b9ade7d54f1c3aaf7aac96bb0e55eeddd7cc5b849abc0abe214	4a52732374fe895463483265661d3ae36e1937bc	lib/psr1/schedule.ts
+DESTINATION	lib/psr1/submission_core.ts	100644	ed3f1f0344e62ab93a124b6dbf085cafe0b0def573550d562c6098c0121b35b8	647ac3fe6a4482f7ce2e44b4630849ea5f2fecf4	lib/psr1/submission_core.ts
+DESTINATION	lib/psr1/transition_intent.ts	100644	983029f5f30ea501928f78b4f3b44c7f684c360c2ba2718cc2f7de8b54137957	cf71d5ef3cf88901d02a67cc20b06174737b9dab	lib/psr1/transition_intent.ts
+DESTINATION	lib/psr1/tree.ts	100644	0cf44eae5f1c37b650aac84c3b9f0a7c561e87d098a2b5039589538a0176b030	f8cb92c959c7cb742ac6473ad89dd71e116adb46	lib/psr1/tree.ts
+DESTINATION	lib/psr1/validity.ts	100644	f7a5bda4de133992ccbb52cf2da992eb217cb05e6528ae45756837547fce1b95	a71d1d6c8cf861ac7f76673022a6010471c7649a	lib/psr1/validity.ts
+DESTINATION	lib/psr1/witness.ts	100644	6ec6f1bbeb8ec285f0937ef5a25e5f231f69c0de5d5a775f51efd37f81246f2d	94a2049f73e0e7ef364319d1cbadb1666651a687	lib/psr1/witness.ts
+DESTINATION	lib/zk_hygiene/snapshot.ts	100644	584a1952f769a5c602ae1c9ac52c4cafef752161c7308dbe845c94935d74594b	db9cbf19ea0ffc80bc659a6fbce9fb3c880d06fa	lib/zk_hygiene/snapshot.ts
+DESTINATION	lib/zk_indexer/anchor_event_parser_adapter.ts	100644	4afabb3277397b9f6ed7e63ca7349533d43b1233fe3af7281a4146e71987ce94	7ac8e02697038f28ab56a9af541122f9d5faf3c0	lib/zk_indexer/anchor_event_parser_adapter.ts
+DESTINATION	lib/zk_indexer/constants.ts	100644	defb21e4da527429a26d8d9bfae10b088ea02bfbb062de2176c363c505692623	28d20342536adbeb30546b3f90054933a607d25c	lib/zk_indexer/constants.ts
+DESTINATION	lib/zk_indexer/domain_tag_registry.ts	100644	8f2271f59102cc8982c8290fe0a0aec11a1c5053104670e752eb615314dbcfa1	56862f56444b3b4f14f20924c5bcd834cd303fea	lib/zk_indexer/domain_tag_registry.ts
+DESTINATION	lib/zk_indexer/event_decoder.ts	100644	fe56e735be4e3b7e1d8eb2114d42ec7ab9dc74e9d7c6d39852c71355e71857a5	f7de237de15a80c3b26a1cdc6a2e0560743fa77b	lib/zk_indexer/event_decoder.ts
+DESTINATION	lib/zk_indexer/event_log.ts	100644	02c45764ad7243b3fcf53e57f358de7345757e5702b6359e0dca986750642411	190c48cbacad8105960bf3872e5876584c29d07b	lib/zk_indexer/event_log.ts
+DESTINATION	lib/zk_indexer/incremental_tree.ts	100644	a243ec91b6f4b7b88d95c7bb104d8bedabd0600f853c85340f5b40bab3c741b6	35f65e5e55f35decddeb25e671e557a4074a64d7	lib/zk_indexer/incremental_tree.ts
+DESTINATION	lib/zk_indexer/log_parser.ts	100644	214f7999df77c91147b350ac2def172765b54f6a5971049cca3f6e3a1bb2061e	488c6b29453ff98d27b59a66d265140ea7ae7287	lib/zk_indexer/log_parser.ts
+DESTINATION	lib/zk_indexer/persistence.ts	100644	a85b82ca508f91da0155ba9ab93f69973dafd6eeb5ea1ebe84c3e6a24d8cad60	88863b35f612b2a87a52cf8e9aaaaa729917e327	lib/zk_indexer/persistence.ts
+DESTINATION	lib/zk_indexer/poseidon.ts	100644	405516ca23ee59d0f0f487d2b4e26a505046dd6c419b50302edd2b84696ae638	33c3135c472bad3845fa83de538fb6ba88e0a197	lib/zk_indexer/poseidon.ts
+DESTINATION	lib/zk_indexer/psr1_identity_registry.ts	100644	3e2517c88555e31f7befe133d3791e957f9327ba16045b8f252dc077646122b7	e97f79af157ce71639a57fb194afeb6b924d7807	lib/zk_indexer/psr1_identity_registry.ts
+DESTINATION	lib/zk_indexer/rpc_adapter.ts	100644	5181119a78fa1c8dbe2ce973672da831e1b7db18b0e205ce42099cc9e4e8a401	1da4850691614a2db4eeb412d31ab863b139ebb7	lib/zk_indexer/rpc_adapter.ts
+DESTINATION	lib/zk_prover/deposit_note_bind_artifacts.ts	100644	17fde47fbabc4cc48fc3a38096221d2d04f3d25279336cc0f584256bc977d3ac	16f9d887786b38bd90afd1d229bcf2aa614df62e	lib/zk_prover/deposit_note_bind_artifacts.ts
+DESTINATION	lib/zk_prover/deposit_note_bind_input.ts	100644	c9045db7e4fcc584bbe6e074315911eccabbe652d111a7260446d59039719e97	13a2742fed4966bb86f3f75157ff7e9bcbe32339	lib/zk_prover/deposit_note_bind_input.ts
+DESTINATION	lib/zk_prover/deposit_note_bind_instruction.ts	100644	72ed0259abb2d6d6d796fbc7ea6cc11137a5193ca096f760b4090f207d60cb46	a89234592e62bd9ef1b0ccca7afebefc46326d02	lib/zk_prover/deposit_note_bind_instruction.ts
+DESTINATION	lib/zk_prover/fixture.ts	100644	d64e4c1f270d1fedb3b407a1c63ca3e2988f3b0b6196a6a1615739d3889aa214	28f49698a1c066e5f8d0f1e1661a5664a6f58f80	lib/zk_prover/fixture.ts
+DESTINATION	lib/zk_prover/private_claim_input.ts	100644	8a6105c6df9b71e52eacb765c66211bae2b26d311156cb20beb7e694c4dcae18	b5c850e4e362e01f65f00f87451b3c8f22066389	lib/zk_prover/private_claim_input.ts
+DESTINATION	lib/zk_prover/private_claim_interface.ts	100644	c58216d1b275259a70bc47202dd4e124d1c668ba15cf4943975ec143c818e0ac	ee9161cd1b00409df661cdbdc95a4205b2ed0a2e	lib/zk_prover/private_claim_interface.ts
+DESTINATION	lib/zk_prover/private_claim_vk_generator.ts	100644	6781e4fd90c564a590f15e8d55b022ae643f7803aa86e082334bbae6f7d9c9bf	45fc89730e2f17c38f7c32bb729fd84f04da7268	lib/zk_prover/private_claim_vk_generator.ts
+DESTINATION	lib/zk_prover/private_claim_vk_readiness.ts	100644	25e028b921bc45e3b792134f4f4f1a36204556c9db76aceae935a76b4a767c5d	fbaea005389de50ebf4dd402e8d6de4229153644	lib/zk_prover/private_claim_vk_readiness.ts
+DESTINATION	lib/zk_prover/proof_encoder.ts	100644	317a12d3b41db60138b464c67225144d81a9f8c4d4fde1d6f1ecd1f345ebda60	d702290302886a8ad20db5968a4bda085ee8655e	lib/zk_prover/proof_encoder.ts
+DESTINATION	lib/zk_prover/public_inputs.ts	100644	fcfb42184fb09c77cc64a73daf414bfc67c78dac44ca3a8c755104b23ba82d63	e6982168cd426d1c64498faa827e7b6c4389b78b	lib/zk_prover/public_inputs.ts
+DESTINATION	lib/zk_prover/vk_parser.ts	100644	01bd6ea5061a5a53c723c51fc562c8859373b0b12181d982988b27aa8017ccc3	fde05e9d1625f465389734c15068d715f15247dc	lib/zk_prover/vk_parser.ts
+DESTINATION	lib/zk_prover/withdraw_zk_artifacts.ts	100644	f38098d6d00765c74b377ee48b909ce7421b28dff57ee99fc2ca2e360fed4852	cdcbb1c0561cfb7ff2466a22c3202e0c4c966f1e	lib/zk_prover/withdraw_zk_artifacts.ts
+DESTINATION	lib/zk_prover/withdraw_zk_instruction.ts	100644	cdad39a98670f43403f96a4541ce3182ec3f93568eaa30e48366acc87545f850	efb2657f7a29ba418a67462838479a6dc8430698	lib/zk_prover/withdraw_zk_instruction.ts
+DESTINATION	lib/zk_prover/witness.ts	100644	59d2bb3dd06d40a8a41164daa43635a419d8817de91728d3abc760e656b9bfe6	43841a20b3f3a14472bdc372b8e8ef336503cb83	lib/zk_prover/witness.ts
+DESTINATION	migrations/deploy.ts	100644	ef37f9a00e811e0c324917e7b900503418863276fc51ed7e8346886501540a15	ea854a52c687063e1ea5756d8f0711627907dda4	migrations/deploy.ts
+DESTINATION	package-lock.json	100644	0e6306c9e2ba69ae237a329730e855b2ac50fda4646de0a6cdc4f791c98b1eaf	347eb3243aa41cc59a9811ebbaee2ba047a91bcc	package-lock.json
+DESTINATION	package.json	100644	b728132bb0c5356a908deda2ba6dae8fb69b339b4c980c45ae34e92c5e830e6a	47af661d5f18419289d3b03fd31b107c35f7b4e4	package.json
+DESTINATION	packages/devnet-alpha/.gitignore	100644	58aea3d6b4b0f8799c1e00c3b023898516997f6369ee8e13d8d4b4215f70a62b	1eae0cf6700cebfee743504d0bdeaf642a11f012	packages/devnet-alpha/.gitignore
+DESTINATION	packages/devnet-alpha/README.md	100644	0b46b2f07e6036b0407c170618b7ce55464d136bba298438acf1535634ad16e9	ca45e7b01e2d76ce283907d47bf56a6b258d64d5	packages/devnet-alpha/README.md
+DESTINATION	packages/devnet-alpha/package.json	100644	f0b87f79e55dc9df31294e07e5e69b19a44faae3f8df366b134dad349b10be33	34f257dd3994ed64152362e48043a3625b786972	packages/devnet-alpha/package.json
+DESTINATION	packages/devnet-alpha/src/cli.ts	100644	21b5940668aa511afa7b806275ae7be2868f811fe1418854213078f082ef88e8	bffb96c7538afa70db680bfe363cab446fc178bf	packages/devnet-alpha/src/cli.ts
+DESTINATION	packages/devnet-alpha/tsconfig.json	100644	ecdcc252c52711b8633fb243426c71dec16b824e333cbfb32668973843c0c552	bf3e9d997ee88c7a931a4c13b3b063f113cff6b7	packages/devnet-alpha/tsconfig.json
+DESTINATION	programs/shielded_pool_anchor/Cargo.toml	100644	24b1ebd2f1d0f3714bc6464e0efb851a3d9f206ef51cdd428b346d6b52eb7441	de233be40f11e7db11f548b1b80514fa231b9d79	programs/shielded_pool_anchor/Cargo.toml
+DESTINATION	programs/shielded_pool_anchor/src/constants.rs	100644	c090eddfad819c5070c42532198de7e379c4d86efa2b666e53f2e0092d34236d	86b417ea0d6467394965e6757f4c81cd8c27ee16	programs/shielded_pool_anchor/src/constants.rs
+DESTINATION	programs/shielded_pool_anchor/src/domain_tags.rs	100644	2a0d3eba98b468c2a16e021a203dda409a4f2e5040b6e637acf4e31f1344435d	69c34c2765a94021255b37f5333b9ea9f9706b72	programs/shielded_pool_anchor/src/domain_tags.rs
+DESTINATION	programs/shielded_pool_anchor/src/errors.rs	100644	3a19f3e90c91b3434fe20ded971ad6892700cf416e3491e56d3c438cb981cadc	5045cc7fba37e9682b2bc01dd7fb5e2677e92d81	programs/shielded_pool_anchor/src/errors.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/add_allowed_root.rs	100644	cbc14f39458096b40a860c6cabad4c8905305dc4363db1a2591d0b508239d43e	c52674f6f66d95b344dcd8be3fc5b83cb91cf11c	programs/shielded_pool_anchor/src/instructions/add_allowed_root.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/attestation.rs	100644	1b63943a1d66bc4d00018dea12d59fbfa4f708bf51239831bde166cf523a94f3	9b1d844e6a8e668cc7bf89f84122662787adf1f4	programs/shielded_pool_anchor/src/instructions/attestation.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/deposit.rs	100644	1fbd12623da15451254b1572fd76fe57080f0cfa8ab03a942fe0a1b574d04c98	ba9f20158adfd27f29fae9ac5a107f5f0ed45594	programs/shielded_pool_anchor/src/instructions/deposit.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/deposit_note.rs	100644	36fee8eb6f3c4330bde45b49f5e8b4f42a341ebe46a6b577cbba17b845e0e0a4	f899b55a5b6db7f4da832b333917f44ee2a393a3	programs/shielded_pool_anchor/src/instructions/deposit_note.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/init_note_tree.rs	100644	0bec97ed493831f5dc2d6062e168d3b8d1c4345580d4937ee7e186c14f66fc37	8e7bdce077eb21dff680a7bdf32710304117aeb7	programs/shielded_pool_anchor/src/instructions/init_note_tree.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/initialize.rs	100644	c7ae231bcf3e50e6c8a8b42982d61c7b5ff2914a3da081cefbe05a0b1f076c59	a6e0f38788387012cde13cb47d02ac516089e8b9	programs/shielded_pool_anchor/src/instructions/initialize.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/initialize_config.rs	100644	10d4b97c3526416543444e795ac408516050f59702611919a725d2bb26cfeb6e	b6a0b519ddfcf962bb15f7e9806c1920f20f62f1	programs/shielded_pool_anchor/src/instructions/initialize_config.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/initialize_pool.rs	100644	9a089ea69966f4cac2002667097c6daa498d145bb8f5a60751ba7b5f5c083eb7	04b0ceceb935605dee58b49268fb351f1dfcd798	programs/shielded_pool_anchor/src/instructions/initialize_pool.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/migrate_config.rs	100644	5a67e72ed5546a237e70f1334522721de3e3da09e54becf0f581747addc8a31d	6de103939b2618b3042bd94042ea0847aae33659	programs/shielded_pool_anchor/src/instructions/migrate_config.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/migrate_note_tree.rs	100644	8c672a4bb22e33172cb3d99459f61dabb8d900c060d60c3f33f5f4424a942309	3fa87d362d8b03a9effbbd82d6af28ce19198a04	programs/shielded_pool_anchor/src/instructions/migrate_note_tree.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/migrate_pool.rs	100644	2110ddff6d7887adac842b076cedbb7a45ab5ba5028026562901c59daa9f2998	a6d8ded1328a2c57d3f7560a05a9415644db15df	programs/shielded_pool_anchor/src/instructions/migrate_pool.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/mod.rs	100644	fdc3e5682b8b1578e09a8f01abafd129fc96e252e3f6d61f6f06797c6522edee	8bfab5a9e5ffddd946a65d8f5bcb984ef5a43484	programs/shielded_pool_anchor/src/instructions/mod.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/private_claim.rs	100644	d3e137af19a79d2da4277a7fb77175f405104c408a75dec15936d6e517dae2cc	738c599a6e0478b6ae3c626b8804fe57fdc55442	programs/shielded_pool_anchor/src/instructions/private_claim.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/psr1_domain_registry.rs	100644	a55cc06a6c328eacb9881c7d609067f50f4ef825798668dae529c87259e79de7	46831fd08666045c2dbb9b961e4b596dcbded666	programs/shielded_pool_anchor/src/instructions/psr1_domain_registry.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/psr1_init_shard.rs	100644	1281d15b5f8a624bc49d7e3660c99c14e8e7295165518f848d061e6307f5fadb	51ee76383f054ed9075b8c24d8418255703ea3a2	programs/shielded_pool_anchor/src/instructions/psr1_init_shard.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/psr1_transition.rs	100644	d0d891eac95bbe9e56370411b75557a1565d9803a1b09b6170fa9f65bbfb8236	7b53bfaf09a2300ca437bc653cd93a1cceb24a44	programs/shielded_pool_anchor/src/instructions/psr1_transition.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/remove_allowed_root.rs	100644	dbde9d90c9b07d43ab2fd40ede8e6c1f0c36021fc00ed589336e9781300f6a46	e51eedd7b0178d7548e9a697246813adc9edde67	programs/shielded_pool_anchor/src/instructions/remove_allowed_root.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/set_root_submitter_authority.rs	100644	80650a5d14fbdbed95c922c3776631616be6c5ad630c2ee7add4fe82ad4877fa	50a4deb59821a61deb3e3abbd9c85830e8c76fee	programs/shielded_pool_anchor/src/instructions/set_root_submitter_authority.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/update_verifier_config.rs	100644	fa38f10e68439c7a8f938ff4eef02d48d124d4204a6a52964c8923ed6cfa5d95	6d3c478bb5816a77685f0e196afd7adb8b259f94	programs/shielded_pool_anchor/src/instructions/update_verifier_config.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/withdraw.rs	100644	5140cc534db11d7f6e16dbc5c0ed0d54f3cd124b346f1ba7d5052ef3c3127c23	b613a0bc4b2ad8fb772c5cb11c8ea8fe2a591019	programs/shielded_pool_anchor/src/instructions/withdraw.rs
+DESTINATION	programs/shielded_pool_anchor/src/instructions/withdraw_zk.rs	100644	a969d605f276f07e8cfea4569b836bd99546eb429cc0af10cdfad58eae743874	5df9eca9d7f81eefd7a699d5cbc859ee5410544f	programs/shielded_pool_anchor/src/instructions/withdraw_zk.rs
+DESTINATION	programs/shielded_pool_anchor/src/lib.rs	100644	3d88b9ac9d330edee876f6aaec8634024b145a69b1bbeace3d9e6588623de556	8a9dfa51cd76ccd710f45456452167a5f3fb4f49	programs/shielded_pool_anchor/src/lib.rs
+DESTINATION	programs/shielded_pool_anchor/src/migration.rs	100644	a8ba16f204c16e510986fca84fbd211d7aaf956672e9934a23ddcb3315f723e7	3d18d3ea21ea21ce0929857a0cf9517d28069381	programs/shielded_pool_anchor/src/migration.rs
+DESTINATION	programs/shielded_pool_anchor/src/note_tree.rs	100644	2b16f2b7a8a8652a100ca4f7da7cf0b937c2db2dccaf8c9b7ef5ed0a21a460eb	2c3639b3ad32354d74e81c9847a97bf06257e995	programs/shielded_pool_anchor/src/note_tree.rs
+DESTINATION	programs/shielded_pool_anchor/src/psr1_bind.rs	100644	b2d497a21730723661a5b6be7d411f401748f99ed2274b21066336a32c84c35d	e5ae3386dceb31bd0bdc1d0af8b234a581f89174	programs/shielded_pool_anchor/src/psr1_bind.rs
+DESTINATION	programs/shielded_pool_anchor/src/psr1_domain_state.rs	100644	b434885f47a91ae758fddabfc1a63cedd04a927fb094a885677c866fcd07d3db	f609166e2819e3eb5e13b7b00d1f6a63db66f70e	programs/shielded_pool_anchor/src/psr1_domain_state.rs
+DESTINATION	programs/shielded_pool_anchor/src/psr1_fr.rs	100644	7db0cea27f3ce559e61d63bfb4d83300bd8bf2a040cbf1fa0b117f93771488ce	b44b0b896dce2f1e238c39f6cad28e7fee669b65	programs/shielded_pool_anchor/src/psr1_fr.rs
+DESTINATION	programs/shielded_pool_anchor/src/psr1_frontier.rs	100644	2b8757907c053221709613ebd7f21fae86cb84b922bd3aad3b0cdedeadb33f52	75978b4170ce2230c5a94b193ac80cc0a3e53fd3	programs/shielded_pool_anchor/src/psr1_frontier.rs
+DESTINATION	programs/shielded_pool_anchor/src/psr1_hfold.rs	100644	3ca732a3f6732f0e56605c9eaaf5e269afee1f9c4e9b9e72105c2f14b23d5ef2	56ff1dd26a5455d3bc2dd92ad3bdce1b236438e6	programs/shielded_pool_anchor/src/psr1_hfold.rs
+DESTINATION	programs/shielded_pool_anchor/src/psr1_identity.rs	100644	943955325dc5c4951f799861343ef98e3f0346f112300e3fb26aa7e3283996aa	66b97750382d06bd4f18a024a09622efaef042c9	programs/shielded_pool_anchor/src/psr1_identity.rs
+DESTINATION	programs/shielded_pool_anchor/src/psr1_leaf.rs	100644	77d3f1622169b65b261af9974c9476dc2072d2d888ca3ab9d7623dd69e423d76	ed567ed8bc6a0370bb3c034fa2181f9d05a0eed1	programs/shielded_pool_anchor/src/psr1_leaf.rs
+DESTINATION	programs/shielded_pool_anchor/src/psr1_schedule.rs	100644	09f5b655faba8b2d9f7c8c7ea06c118da59570f57c0875f1ba8e538af19ea8bb	2f92fa098ef4543618c9b982de0bbf676d32b0b2	programs/shielded_pool_anchor/src/psr1_schedule.rs
+DESTINATION	programs/shielded_pool_anchor/src/psr1_state.rs	100644	66ff7887afd02d5fe3e2b80cea2589882a69131a24b98ba30e0a6ebed11e744e	75d55c08562bbf731a269a9b63f99e4fd42663ba	programs/shielded_pool_anchor/src/psr1_state.rs
+DESTINATION	programs/shielded_pool_anchor/src/psr1_validity.rs	100644	e9508be2b384819bcea529109cef6969296557292d67dd12b38ff735df048151	40138720b128d06302dc322a1b85c2bdd14eb319	programs/shielded_pool_anchor/src/psr1_validity.rs
+DESTINATION	programs/shielded_pool_anchor/src/state.rs	100644	b6706fe322d9be8618c99749fe53f593bd374730bf237d09407dc2efdb70372e	d7d0b1cee82ae6c13b73c3f7e15cda8e78cbb6eb	programs/shielded_pool_anchor/src/state.rs
+DESTINATION	programs/shielded_pool_anchor/src/zk_hash.rs	100644	5017fc727c1158947a3a2752fa50a5c3d1c62da22812507ffda9ef69d3a0f088	749a1e0541f52c474a025a631b020b32204f4398	programs/shielded_pool_anchor/src/zk_hash.rs
+DESTINATION	programs/shielded_pool_anchor/src/zk_verifier.rs	100644	1dea8d7c21c92b308f7be391e8dcb56b8b2f1985abb230d17b75874f74dd23ef	8216741b13d1e8706acedc4516553cb3b6c52b54	programs/shielded_pool_anchor/src/zk_verifier.rs
+DESTINATION	programs/shielded_pool_anchor/src/zk_vk_deposit_note_bind_v1.rs	100644	0fbb6579d49f18903dd8028359345ffa739abc0c5d26533f2dfc0dcd66e7b16c	ce7cf26a81e9b8b3fb3cb6546293406673308898	programs/shielded_pool_anchor/src/zk_vk_deposit_note_bind_v1.rs
+DESTINATION	programs/shielded_pool_anchor/src/zk_vk_private_claim_v1.rs	100644	ed0d403db49e61640687af166b8b6e02d956c13358a5c825d641fff923405563	ad2d495afe70ba2076e986897b16e682d79d2df9	programs/shielded_pool_anchor/src/zk_vk_private_claim_v1.rs
+DESTINATION	programs/shielded_pool_anchor/src/zk_vk_psr1_lite_v1.rs	100644	8363ff3e8121ed72519d4f9f11c6a5ddfdca1946e381fc2c8251ea920d74b982	099ab9c866715353e202d1e309df30e9c89829e7	programs/shielded_pool_anchor/src/zk_vk_psr1_lite_v1.rs
+DESTINATION	programs/shielded_pool_anchor/src/zk_vk_withdraw_sol_v1.rs	100644	e156142d217b11e9beca4b2c31ed5afdb695c2fd7b23b034fb9ebeb92be79b49	c3e2de874f236e7dfd9c61f9652c9ac0f8a92e39	programs/shielded_pool_anchor/src/zk_vk_withdraw_sol_v1.rs
+DESTINATION	programs/shielded_pool_anchor/tests/litesvm_custody_floor.rs	100644	7a08a1b9baf2dc91cf6a6628b6f1e12e438096a4cd6d78f769a0fda682cb50d6	0fba57851a19cded5da7a54f3b5e06a24bbff14b	programs/shielded_pool_anchor/tests/litesvm_custody_floor.rs
+DESTINATION	programs/shielded_pool_anchor/tests/litesvm_deposit_note_bind.rs	100644	6f90fbebbd19ee6d532785d6054ae4150592d438573945433c2000bd4f831c57	304a73f9b20f933c411111d95d407a88db2ba0c5	programs/shielded_pool_anchor/tests/litesvm_deposit_note_bind.rs
+DESTINATION	programs/shielded_pool_anchor/tests/litesvm_note_tree_canonical.rs	100644	23f2f7afbedeab9ad0a30ce4878ddcd657ca94784fa3d1fda75a87f722e19332	58c834933b00452a117bfc6a8a0d0e2b483ba0f9	programs/shielded_pool_anchor/tests/litesvm_note_tree_canonical.rs
+DESTINATION	programs/shielded_pool_anchor/tests/litesvm_private_claim_real_proof.rs	100644	2e5cac8e93b0c0a8bea302c5498ddae944829d1b076bfacb56828bc2acdefb56	3f48021ac2e53c12eb64b1ed58b3ad730ad0711a	programs/shielded_pool_anchor/tests/litesvm_private_claim_real_proof.rs
+DESTINATION	programs/shielded_pool_anchor/tests/litesvm_private_claim_scaffold.rs	100644	ed3988298821d3c35ad105b92899ce03f844968c11d1df15c6ee9668e4ca6e21	710ca013eecce37f71bdf1518677e3517433cc2f	programs/shielded_pool_anchor/tests/litesvm_private_claim_scaffold.rs
+DESTINATION	programs/shielded_pool_anchor/tests/litesvm_psr1_client_flow.rs	100644	a2041a6982b960b8ace44f59b2e86d8a3884500d7d53d2fb57109df4f946df34	1b3cdb13cc549b159e49033b4d2bb05ed0a49f08	programs/shielded_pool_anchor/tests/litesvm_psr1_client_flow.rs
+DESTINATION	programs/shielded_pool_anchor/tests/litesvm_psr1_transition.rs	100644	01850f4855476036dfe27c2f6e5d0809d67190b37c29c4e7bc909d8fedcfe153	7d21f4c4c3d8ac6c1d2ae8ac512f22c2e532728f	programs/shielded_pool_anchor/tests/litesvm_psr1_transition.rs
+DESTINATION	programs/shielded_pool_anchor/tests/litesvm_real_proof.rs	100644	f69bd17a5b44ed0829d077f4fb3b238e6386f23c3c8855b6ffe88255a1d9bb58	689c3902ebee7961ce98eee2a596834902ab2bc3	programs/shielded_pool_anchor/tests/litesvm_real_proof.rs
+DESTINATION	rust-toolchain.toml	100644	72659cbb160b72a6a69202329be51728d0dd1d2acd3e234928cb369786b0a760	cb684c012375408adedaca62213299cfe861f723	rust-toolchain.toml
+DESTINATION	scripts/bootstrap_alpha_wallets.sh	100755	6436ee55a8f07ba03c589196fe882fc2d467d27694e0a643e87e8dee1ef09d19	d0c1c08d689370396baaaf23b5e9a9aa1bf21135	scripts/bootstrap_alpha_wallets.sh
+DESTINATION	scripts/deploy_devnet.sh	100755	97c93ff85b8df3e575dafff809807a829247159dfb922bcba99baba565ff59b7	7fd813cfa2a9ecb417081e2b090eabb7dc6c20e3	scripts/deploy_devnet.sh
+DESTINATION	scripts/generate_rust_vk.ts	100644	f48bcb4f76a5dcedf56d23034e2d6ab72c552c2feca32de9eb285d4754b77d75	017cfa1dfa43b9f84e5d68b8420cba2367c35849	scripts/generate_rust_vk.ts
+DESTINATION	scripts/generate_rust_vk_deposit_note_bind_v1.ts	100644	5105cdb1011a7b9fafe9701389b229a9d24b6ddacf5d6ddc89e896a9fd84ad93	33aae96a26b042773a4878d11de87fa0a9990839	scripts/generate_rust_vk_deposit_note_bind_v1.ts
+DESTINATION	scripts/generate_rust_vk_private_claim_v1.ts	100644	6950e0a29b8b7cc302ec1b704230fcc45f6c2c822c95347c55535288b6d73d18	c21889af6a6e38208401acaee2038d15eb42465e	scripts/generate_rust_vk_private_claim_v1.ts
+DESTINATION	scripts/generate_rust_vk_psr1_lite_v1.ts	100644	24ab2ea8f365d327a0ed6f42d5216150d11f8c2aad7b8c3bd41a1a3086fdf502	4c4b1ae3598e59f740b5967e81108180109fc869	scripts/generate_rust_vk_psr1_lite_v1.ts
+DESTINATION	scripts/ops/analyze_allowed_roots_hygiene.ts	100644	c9a3d7ef337710c738bbad36526c8f72ed0889119116b3b6d95d35b542cee7e3	72f8006c0b145f3b4f8af6e0c79c58fe9ce2bc36	scripts/ops/analyze_allowed_roots_hygiene.ts
+DESTINATION	scripts/ops/analyze_snapshot_hygiene.ts	100644	4d36ccd3058b41033dd3e0772cab5e8f27dc4ce80b5b466f49f4f578687c0af1	90cd1e2dad4f6f2801178e5f14dfa308b3fe3795	scripts/ops/analyze_snapshot_hygiene.ts
+DESTINATION	scripts/ops/check_deploy_artifact_not_mock.sh	100644	9ce461e85388a1178b4c70ad89facdc63ccc346cbf15dcb78b231b163c30a86b	60b29265d11f7fcac724874ba0e0c65c9d40542d	scripts/ops/check_deploy_artifact_not_mock.sh
+DESTINATION	scripts/ops/check_hard_freeze_diff.sh	100644	08c8bdea67ab53f0152a615e1dcbaf0fa76d5e8dbf5d8f29314305934760e4b1	9ec04c9ccdbbf529898cc4431000080c7125ac0e	scripts/ops/check_hard_freeze_diff.sh
+DESTINATION	scripts/ops/check_public_hygiene.sh	100755	c6b24be82f243a4c5881f91116d2b38c0ce31fbf6771c97beb245c42ebd5ee8a	0bc6f84f0d64f5486f6a7724686b3e2b829232a0	scripts/ops/check_public_hygiene.sh
+DESTINATION	scripts/ops/check_security_test_inventory.sh	100755	085f90cc741c9665d553d571bbd68a683c6170b4b1e14064654ce59fe121db88	cab60ae0fd94412f9b09c05405666a8803ffa646	scripts/ops/check_security_test_inventory.sh
+DESTINATION	scripts/ops/cirrus_devnet_alpha_profile.ts	100644	fe4492f0852e88210c8c3f3d0350be5a550a08bfb2a81ae62da695e1ff4268b9	7ba8e2448dfbe7039da1b7e3aefc52f9c00370fb	scripts/ops/cirrus_devnet_alpha_profile.ts
+DESTINATION	scripts/ops/deposit_note_devnet.ts	100644	930b9b88b08975df1581534f1fca6a3f91cf045436814175195b1524261ea552	bc4e0f2cb3548dcfad334295bc5fc3495dffa8c0	scripts/ops/deposit_note_devnet.ts
+DESTINATION	scripts/ops/devnet_alpha_plan.ts	100644	1193ffbc76f9a163db21b9420595e4f3d863a18ea39c060c959d3af2c562323a	39587a7c251f8957b9ed8d9186448980d156cd9b	scripts/ops/devnet_alpha_plan.ts
+DESTINATION	scripts/ops/devnet_doctor.ts	100755	8fc29b6efae8e769a416cd9f7a9f53a75f253b85970609d2002d5d6ed26fcf96	d26d0ee3b4ff86224c9339de5c53c55721058bac	scripts/ops/devnet_doctor.ts
+DESTINATION	scripts/ops/generate_note_secret.ts	100644	b6e928f0aba90c76c42af091e9d51a3c80ba0a3cc50d8e56606b892c442aab74	fa7f8f2a11bc4b40028431cfca90980f9e06ddd1	scripts/ops/generate_note_secret.ts
+DESTINATION	scripts/ops/init_devnet.ts	100644	ddba5922ba87ea16a2c72b7f307bf865c35975b1a0705c4c0453ed05ef42c17b	aa78d9f63cd5ce2b113afb31381664514ef58376	scripts/ops/init_devnet.ts
+DESTINATION	scripts/ops/init_note_tree_devnet.ts	100644	357608e43520ad419214a5c8bd344203711301f436b255ad611114827cf4d054	ae44d0f2563c333c3728809c0cf7590f1cdd0002	scripts/ops/init_note_tree_devnet.ts
+DESTINATION	scripts/ops/inspect_allowed_roots_devnet.ts	100644	cc2715c29e2884778b5fb1138bcc2725c62e32db14d581b6978dd7ea85510d49	be9391045a502ac2970468cf9e413083b59425cb	scripts/ops/inspect_allowed_roots_devnet.ts
+DESTINATION	scripts/ops/inspect_nullifier_state_devnet.ts	100644	73ce0fac9f0bb84d57a4bf2411e9f214e25813233120e788a9199af9a6153bf5	6960879fa563535da8e609840f6e69f1a0934809	scripts/ops/inspect_nullifier_state_devnet.ts
+DESTINATION	scripts/ops/migrate_devnet.ts	100644	d835742245dc2838a0f937425e30a184d3bde56a8605e6a7458d1df6273a5058	4338cc6695550b30d9f475900d28e65fc6ad1da6	scripts/ops/migrate_devnet.ts
+DESTINATION	scripts/ops/private_claim_v1_devnet.ts	100644	29747a754743df91753749552aa1f6aa05acf054e5f994519cef7f5ce60f37d4	1369e2f70819f45ab4c120b6b93ae4d594ecbbcb	scripts/ops/private_claim_v1_devnet.ts
+DESTINATION	scripts/ops/private_claim_v1_promotion_preflight.ts	100644	a18187a92b59aaa346458de2ab1c3dc55215e91be8d3b6dce134d16655bdd6d1	965d4a48e3ddb5d53587b593d2c2d79addb57522	scripts/ops/private_claim_v1_promotion_preflight.ts
+DESTINATION	scripts/ops/private_claim_v1_stage5c_rehearsal.ts	100644	0eace431e6f3ba98b58e8c5195d6a05a98dd829e28c03f368fe849ca12fa3971	4929b891bc15ed5c2057576e7e8c0e43b2cc2682	scripts/ops/private_claim_v1_stage5c_rehearsal.ts
+DESTINATION	scripts/ops/psr1_lite_v1_devnet_transfer.ts	100644	a6399fa25c8c190cc79dd510864943472ba7387d8ae566eebf27b176031e25e2	c9166f905e84a9622c976f20a3059b2ad446b162	scripts/ops/psr1_lite_v1_devnet_transfer.ts
+DESTINATION	scripts/ops/psr1_lite_v1_submission.ts	100644	813e8953cda8d17c965f4a58af334a2a43630bf46015d3ccfe556ade640e4573	bc85b44626faea5c299b2189ceed588dcd3c10a5	scripts/ops/psr1_lite_v1_submission.ts
+DESTINATION	scripts/ops/remove_allowed_root_devnet.ts	100644	7fd32395b9cdc27c6907cc902b42d76a4bb76e98925d4df6ee6370736eedae02	4eb9dae51ad1277e5ae2c8fb78dfe89db039d1bf	scripts/ops/remove_allowed_root_devnet.ts
+DESTINATION	scripts/ops/set_root_submitter_devnet.ts	100644	7ba0b41c7b7e0913a0fe388661fd6abef5e33a4a3454f2424e53e97322be7c01	8d49d83d0be2d7c5fd1a7256bc8e877a06db473c	scripts/ops/set_root_submitter_devnet.ts
+DESTINATION	scripts/ops/shared_pool_deposit_plan.ts	100644	b2759629c22c275a6404edc3f0415979c927682aada68120ff20e68c960ed323	b33255cc4e2b6ef411d42fb4a11a5ff8ff03a796	scripts/ops/shared_pool_deposit_plan.ts
+DESTINATION	scripts/ops/shared_pool_privacy_diagnostics.ts	100644	99a799a8f65470f9a1cba22b0b0c435f9bf319d67da6363cc051f16e001d9c4c	db47db614f6870518e818432a22113355234cf08	scripts/ops/shared_pool_privacy_diagnostics.ts
+DESTINATION	scripts/ops/shared_pool_status_devnet.ts	100644	1a26f860286cc3f5a9540d242abe24a199084269d9800b6575e0d7e4bfa3a66a	225ac304ead82b2a2996540d3a716ce04884b0da	scripts/ops/shared_pool_status_devnet.ts
+DESTINATION	scripts/ops/shared_pool_tester_deposit.ts	100644	d723cbdbb4a4ca022f4e59925deec79b4103d00e7fb1648b1302a3360b568445	5da4a87f6010d9beb6070e7ba8430b371bbaac06	scripts/ops/shared_pool_tester_deposit.ts
+DESTINATION	scripts/ops/shared_pool_tester_withdraw_simulate.ts	100644	edff1f15f04cce71ebe39528dba6f44193d74dc3cd799ca2e98e42fb0b7fc43c	093914e1b2e5327624e5f0eec8b2ce381f18765a	scripts/ops/shared_pool_tester_withdraw_simulate.ts
+DESTINATION	scripts/ops/submit_root_devnet.ts	100644	d92b97c60a051d7582c5879bd7bba2065dc805321279c2fbaa34d44a7cd2cc35	adf0cbf18fd988e79fb08346d593809f4f0f1ea7	scripts/ops/submit_root_devnet.ts
+DESTINATION	scripts/ops/verify_withdraw_zk_send_devnet.ts	100644	91220674a19b30955eb47aee4bf1815d36b1408f147c13587761b6afe12dfc0a	3442ac191aa9c2e409f21f8e64d9f0d93b5cc653	scripts/ops/verify_withdraw_zk_send_devnet.ts
+DESTINATION	scripts/ops/verify_zk_artifacts.ts	100644	f06ca823c971fa5fac90bf20c0ae416b76c81a99f4cde17b2d20e0c609e5d0f3	c13e6f304cfee3cf71d1dc910c0c4411abb494ea	scripts/ops/verify_zk_artifacts.ts
+DESTINATION	scripts/ops/withdraw_zk_devnet.ts	100644	28557088d5144a7eb990c4f46482967a1c783706ab4d14a7576625333b28a552	977ac023e81e2a64992cc028a2176c9cd99a893a	scripts/ops/withdraw_zk_devnet.ts
+DESTINATION	scripts/private_alpha_admin.ts	100644	71445746bd33fd059d73833355f256d2fa7552aad95acd1d11ee13167b9e1ec9	2b59c8abedb9b74843f73779d8eeef46d35fc705	scripts/private_alpha_admin.ts
+DESTINATION	scripts/private_alpha_demo.ts	100644	b05c0c59fafc9561ed9ed914e6135c1bf872fd59e9b89d4f307103d2ee1c850c	3a7a393dc93fc66503476f11249f8d7ed308d5db	scripts/private_alpha_demo.ts
+DESTINATION	scripts/psr1_artifact_preflight.ts	100644	9fb1e6e2f7b160acfa636e3986139578c53864157bba2fd956ecc5062c447dd2	581182e4fde1c75b9d051189a6d6b974fe0d8ac8	scripts/psr1_artifact_preflight.ts
+DESTINATION	scripts/run_all_tests.sh	100755	b5ed06cd36f725b1168bdb40a2f6ba16a66f7c708b60fa3b6f684b46ad1aa48e	2317a1b2633d4a8149688ea1348a7b70d482e9c1	scripts/run_all_tests.sh
+DESTINATION	scripts/zk_indexer_fixture.ts	100644	60f816fc0db6d6a06d5044dbbdc29882da9d0a7d1db616b55033cf4188d48510	e49570b3df47c802751aef58c18bf8beb0c5d416	scripts/zk_indexer_fixture.ts
+DESTINATION	scripts/zk_indexer_rpc_fetch.ts	100644	f5dfc8f189c4f8a46c343e220d5d1cee1f236b2cfa498668b3a17438d65dcc7e	c45e412f1aa72fa9735be5f4f442f427b72b3467	scripts/zk_indexer_rpc_fetch.ts
+DESTINATION	scripts/zk_prover_export_witness.ts	100644	440208d78b1658a6ab2d79b59c5ba50e27a590bd2b09c24382849f87d47721c9	f1201827f75e598b07b4a4386ec3c4ac0c5857ce	scripts/zk_prover_export_witness.ts
+DESTINATION	scripts/zk_witness_dry_run.ts	100644	effc5191096a27dbbdae90b18ad728f975f99c8a9f3d67c0fbcdf5eb03906070	3048b8572b57231d9e6e7ea3b901b7747ef83320	scripts/zk_witness_dry_run.ts
+DESTINATION	tests/admin_hardening.ts	100644	29d568b43c0163a19ea5a581aa688cbefaed815dd8412c52fbb008a66cf12c37	2a502820b3e1ec28c81be29a18bfdc788d61b9ad	tests/admin_hardening.ts
+DESTINATION	tests/attestation_threshold.ts	100644	ee51a2c9c283526367118c6d7f1b8ecd23ae0653e870e8596da8347a31398d9c	66a268904e05796814d5c6b47b76358306e90a41	tests/attestation_threshold.ts
+DESTINATION	tests/deposit.ts	100644	329f630498d515d558ff40fe469ccd67c4b76c67a15673da9fe5634713435def	0fb958cefc90bd36dc89d67afd16ec6632116eb5	tests/deposit.ts
+DESTINATION	tests/deposit_note.ts	100644	06666d7dbdfca9dfa80eb6caf67d9ee32267882271526a55b489a22d4f03d6d3	e18e151fc327428f696442e52f354d8d1394e4fd	tests/deposit_note.ts
+DESTINATION	tests/fixtures/parity_vectors.json	100644	d1095507e60a1a236c0c0a4932e612178319f01fe51210c4a2165cedd8f0ed36	3930738e714b490c4c10882afe05223af7051fbb	tests/fixtures/parity_vectors.json
+DESTINATION	tests/fixtures/psr1/b15_recover_r1/RPC_recover-r1_20261117T145240385Z.jsonl	100644	6500cd392c28bdd3f4a1b1b9008ac07be96dd839d406f3964eeebad2dcafffcc	02a4d1478f80886d4a5608ebac7df7dbd8a646b7	tests/fixtures/psr1/b15_recover_r1/RPC_recover-r1_20261117T145240385Z.jsonl
+DESTINATION	tests/fixtures/psr1/b15_recover_r1/record.json	100644	e363107bc522d9df136c1d31e7b6131cadb6ac17a26a3263ed47f53820986ea5	1aca5b6f3f26fe14114a471b7001421563d76fc0	tests/fixtures/psr1/b15_recover_r1/record.json
+DESTINATION	tests/fixtures/psr1/v1/delivery.json	100644	39ce14bfccac016fe453acf9b0664f2cfd08257780d95572abb4c013e5120462	43b1a976a960d242d266fcb40842b8efb02edd60	tests/fixtures/psr1/v1/delivery.json
+DESTINATION	tests/fixtures/psr1/v1/hfold_profile.json	100644	2e71095cc2df614252fa4d54b0bc79e0d402ac205b659eacb5ecc9e0b819afe2	ffbda61b71f45bf9a0186767039d487664491c69	tests/fixtures/psr1/v1/hfold_profile.json
+DESTINATION	tests/fixtures/psr1/v1/hfold_vectors.json	100644	f99bbd730754af340fde2c16baaea6b72f15cad6a65409665546263fecad44a2	78c2a5fd2ff55b5e9294252a2ce8484fcdcf19fb	tests/fixtures/psr1/v1/hfold_vectors.json
+DESTINATION	tests/fixtures/psr1/v1/relation_bind.json	100644	5945aa34adb927815d746926cafc661f46e9252709e54e23752942eaad2d1ad6	bd184ec0b5e12b94ea3876456ae441a8a57403ee	tests/fixtures/psr1/v1/relation_bind.json
+DESTINATION	tests/fixtures/psr1/v1/relation_v1.json	100644	bab4b5406617e50dd3cda6828b10227805d88c5c9a8a02cca00acc107ee777d4	9d7cf7d204825c89302b04b0463d09b3b5388b61	tests/fixtures/psr1/v1/relation_v1.json
+DESTINATION	tests/fixtures/psr1/v1/tree.json	100644	16a8b9c7873ee7ded9da74ee4ff954c27aabf856d75224bdda435a7accae9e06	1a1747dea36e1ce8f3f7590ed6d8cb78199ea91a	tests/fixtures/psr1/v1/tree.json
+DESTINATION	tests/fixtures/zk/deposit_note_bind_v1/README.md	100644	643de67487a80299cef959147241b83cafa3e8be38cbde4222868b84dd267dc4	b1942974f4593bf41e278bbf7deb3280c75c609f	tests/fixtures/zk/deposit_note_bind_v1/README.md
+DESTINATION	tests/fixtures/zk/deposit_note_bind_v1/artifact_manifest.json	100644	91e015f0e7e6cc9125d7df7c50255c9743eee0e7cadbd78d4c0cc6a50773b2c1	4e1bf4500d75626784411cde882fe94c4aeffc4e	tests/fixtures/zk/deposit_note_bind_v1/artifact_manifest.json
+DESTINATION	tests/fixtures/zk/private_claim_v1/README.md	100644	d67397747c08ab6df4f18ee6883dfe77d4f9808621e8ca2a3c04469fa7da2832	24161ed21d8e0e2f9f9d16e0ee43ae3fb46f7733	tests/fixtures/zk/private_claim_v1/README.md
+DESTINATION	tests/fixtures/zk/private_claim_v1/artifact_manifest.json	100644	d519ea8aa99e35866f0117cde61c95eae8c10329483a31149d3ec94ef22c80f3	afdef424c42ae8b1181d748022a5b9c6e3178c61	tests/fixtures/zk/private_claim_v1/artifact_manifest.json
+DESTINATION	tests/fixtures/zk/psr1_lite_v1/artifact_manifest.json	100644	fde638784728413fdcfbbd6ae6f144e4ff8facb188e0870203806c638e845cd2	59920a44b9b10ff1967189ba75ad5e89ccf7cdea	tests/fixtures/zk/psr1_lite_v1/artifact_manifest.json
+DESTINATION	tests/fixtures/zk/withdraw_sol_v1/README.md	100644	f4d1fc32d48995211accd91142d90ed5367833352f1ebe027f154e2b65f22c16	16edd0249bae8f361d52782360c38445de339c46	tests/fixtures/zk/withdraw_sol_v1/README.md
+DESTINATION	tests/fixtures/zk/withdraw_sol_v1/artifact_manifest.json	100644	8827cc88e3c606bdbf4e58b7386e0c2fc694550904d43aaab39002997c2f45e4	98a08d975d6cd2bc6907f9bac9e0aabfdda9bfde	tests/fixtures/zk/withdraw_sol_v1/artifact_manifest.json
+DESTINATION	tests/fixtures/zk/withdraw_sol_v1/public_test_vector.json	100644	86c773bacd39b6940f4252b172ca7a4664a8296b833fa5a30f964c3654e52ee6	d26a1c698d372e1be913bfb8533d11438f83a94b	tests/fixtures/zk/withdraw_sol_v1/public_test_vector.json
+DESTINATION	tests/fixtures/zk/withdraw_sol_v1/synthetic_public_json_shape.json	100644	f93dc4b64e05e6b0746c70362074ee0faecb8c9b85e1107aff5548d15d0cba21	7f5d9a09929ec88f770e5b70dc7bb0661b01b579	tests/fixtures/zk/withdraw_sol_v1/synthetic_public_json_shape.json
+DESTINATION	tests/fixtures/zk/withdraw_sol_v1/synthetic_snarkjs_proof_shape.json	100644	522be14ccf9ecb871db5aa67ba62b691671f5467c72fbdaf5eb9e328e2167694	ab95b06fae1338550aaec91925e46d3d551b3251	tests/fixtures/zk/withdraw_sol_v1/synthetic_snarkjs_proof_shape.json
+DESTINATION	tests/fixtures/zk/withdraw_sol_v1/synthetic_verification_key_shape.json	100644	e1c9f3fd327c7a60c119f62e3407480324bf0c1b79ebe254263c6961b09dadc4	79a5f937bcece0844b00b7d00d9f40417f7423b2	tests/fixtures/zk/withdraw_sol_v1/synthetic_verification_key_shape.json
+DESTINATION	tests/init_note_tree.ts	100644	09d42cf9ab81ebbb6e01454099ca5d4a5d5bdc05b8b4674a6d8529ff760714ad	ef27fb05fe8691142632d6841cd48e93423b9bf9	tests/init_note_tree.ts
+DESTINATION	tests/migration.ts	100644	f1d9dd16e59cc5848cbeac8deeefa7d25e7b55a6340166a5593d0c8bb610fb52	48321430267c97c6f621d296ce83f5f9eb5d4493	tests/migration.ts
+DESTINATION	tests/npm_devnet_alpha_pack_smoke.ts	100644	abbc6f66d526d4e9727d8e1c7d5551ae0a79ae558c07dc8e4fcc84b81dc21026	d444f35e45a4a61d2406bd10d46546cd97bb7bc5	tests/npm_devnet_alpha_pack_smoke.ts
+DESTINATION	tests/npm_devnet_alpha_package.ts	100644	64f22758de5f070166b7541fb8e7a87d8374d7dc86dd57e6fb509d17c1c2f5a2	ec5ea290d86a269aad7bab6db8caaf6069aa1cdb	tests/npm_devnet_alpha_package.ts
+DESTINATION	tests/ops_analyze_allowed_roots_hygiene.ts	100644	dc7ade5d2eea0e4515d4c273810b5e728738567ffde6d1513a1d010f2d0434af	d840ffaee44d970bcd7567bdb9246fdaaaa25c7c	tests/ops_analyze_allowed_roots_hygiene.ts
+DESTINATION	tests/ops_analyze_snapshot_hygiene.ts	100644	cb487b3b3cad24b51e692aafe34f39959cbc3bb56c377f1e125c43c4dcbf3b53	f2fcc94ee1273bfbaffecd4eeb1032f5edf9826b	tests/ops_analyze_snapshot_hygiene.ts
+DESTINATION	tests/ops_deposit_note_devnet.ts	100644	3d2ed0aa2adb3575379a6b269c590a6a2a4674f7ed407b31aae4beb1f79d5129	032a788ee863e40297927b1e66d6f14f9222899f	tests/ops_deposit_note_devnet.ts
+DESTINATION	tests/ops_devnet_alpha_plan.ts	100644	e32d595d1f081a7d7c0e30239f7c89cfa538efade5fee22924e9dbc6780ae3e7	41e8bc0fae0fb3e0fbd80b6f78cd0897796c8aa7	tests/ops_devnet_alpha_plan.ts
+DESTINATION	tests/ops_devnet_doctor_allowed_roots.ts	100644	7e337be71e5b663931e495c22246ff398bdd05680573a08bbea58cefa09fbc02	ecebff3efc57d58c7dbeefbc06a5408c7666f03a	tests/ops_devnet_doctor_allowed_roots.ts
+DESTINATION	tests/ops_devnet_doctor_note_tree.ts	100644	364a39b941783327cb8e0cdea5cf6c196d615f98bbbb74811db7f1658852364e	893c8fe50e145db64807aa23f84a106232d64cbd	tests/ops_devnet_doctor_note_tree.ts
+DESTINATION	tests/ops_generate_note_secret.ts	100644	358b6a1aa668d8221b892e48dd881bdb848388ab01f9dfcab21ceab8c7731057	824e44caac5ad9dc44f985905af59002165617fb	tests/ops_generate_note_secret.ts
+DESTINATION	tests/ops_init_note_tree_devnet.ts	100644	dca3a245b1fcfad529a7d6fc0760042c1a37bbd9548e42d65275cc06009548df	41b5e065e800a3f64d773743ed7c2ff91720a0bd	tests/ops_init_note_tree_devnet.ts
+DESTINATION	tests/ops_inspect_allowed_roots_devnet.ts	100644	3b80c5111611817a682a5ea060941bb0eef68bdbfdf10ff09eec481a09da4adf	d386c1f347bde800f0edaf5d7353a9fd42b83c42	tests/ops_inspect_allowed_roots_devnet.ts
+DESTINATION	tests/ops_inspect_nullifier_state_devnet.ts	100644	09e7748bcce056b6478d7d85f5b69bef9caa153a4e173a4313e997b2f7342721	15a46eeb072b4f934c49bed08f33aa75f1ed1a89	tests/ops_inspect_nullifier_state_devnet.ts
+DESTINATION	tests/ops_private_claim_v1_devnet.ts	100644	e0a9124bcf32f96717dd362e7b876d790f4b174428cde3ce7b3b369c13d97707	14fd29af194a571fd7440b754619198736710e0e	tests/ops_private_claim_v1_devnet.ts
+DESTINATION	tests/ops_private_claim_v1_promotion_preflight.ts	100644	8f327a9187045afe9b8a5776a220b2eed6b2a02f3e5fd5abc846f24186589257	50b81f76416ebe4499f32c020a79943f78e346ea	tests/ops_private_claim_v1_promotion_preflight.ts
+DESTINATION	tests/ops_psr1_lite_v1_devnet_transfer.ts	100644	41063491d2d5f2525881a1c00be3a051ed8e202e7d162d11712c27a5befe308f	af4a531e0a9b5d4032b6c66144e0c8d60ce1ea95	tests/ops_psr1_lite_v1_devnet_transfer.ts
+DESTINATION	tests/ops_remove_allowed_root_devnet.ts	100644	513eaf40771a761097b06a9a9b5498928ed22e153ac91c15463dccd80ae8a8a1	30b4283725e59e5996ee1a79993803f17ac6e7a2	tests/ops_remove_allowed_root_devnet.ts
+DESTINATION	tests/ops_set_root_submitter_devnet.ts	100644	7be1ef9d7ccb676d322ec833ef156e7bed74ad10981fd2bf60c2ddd7dbf93478	c47ce80c919cf9ac9b2f269ff1e2a2fc7099b612	tests/ops_set_root_submitter_devnet.ts
+DESTINATION	tests/ops_shared_pool_deposit_plan.ts	100644	a5f3e51d8fe8c72c8f9157744c4ce07afb7cb35e845b270619bd72bbbaae1dc3	56afff53c20bdc110c149238c8c0b2b7088579df	tests/ops_shared_pool_deposit_plan.ts
+DESTINATION	tests/ops_shared_pool_privacy_diagnostics.ts	100644	bbc122b1f901b13b208d26eacecdc613b6a6e5c6792cc188dda58ccff743b3bd	26ca371f4f40094109ca7ed569b99aecacbd6abf	tests/ops_shared_pool_privacy_diagnostics.ts
+DESTINATION	tests/ops_shared_pool_status_devnet.ts	100644	f4131be5caf5ece8c0ff80d1177f1e83330af9a87f4aeb63c3859b8f58ad7d28	6e8750d75f98f818a92384b87532562326ce1025	tests/ops_shared_pool_status_devnet.ts
+DESTINATION	tests/ops_shared_pool_tester_deposit.ts	100644	f06047a730931377327e00b909301ca821f7e2d64f396770e151b431da656058	a200343e25a5c99d716fe86158665f55f40fd181	tests/ops_shared_pool_tester_deposit.ts
+DESTINATION	tests/ops_shared_pool_tester_withdraw_simulate.ts	100644	11eedd9a9a1714d1376245ceaf64e9a16cc985e2817f9731d2af760cdc452d3a	78b5c49a8a7ae4e265e510fdf7fd7abf05e24605	tests/ops_shared_pool_tester_withdraw_simulate.ts
+DESTINATION	tests/ops_submit_root_devnet.ts	100644	0e9e3d1168add02e6193a68538607ae36fdb31cc04bfe66edc3876fce800bf0a	50d094c3b7cea03795d09f450bc8ebbce43c0dce	tests/ops_submit_root_devnet.ts
+DESTINATION	tests/ops_verify_withdraw_zk_send_devnet.ts	100644	0ee75ecd9a984f3d1827c783223bf800b48ac987b092219d562aed6746612a97	2aa3ccdcc18720795d9d9b8306ca14890e56d00c	tests/ops_verify_withdraw_zk_send_devnet.ts
+DESTINATION	tests/ops_verify_zk_artifacts.ts	100644	da866f46c7f904e85d6fbea0b22b10aaee2e55f672bede8c602d6dd6c5554ca7	006234c831cfcd5fb2e207648dfc17cdbcd12128	tests/ops_verify_zk_artifacts.ts
+DESTINATION	tests/ops_withdraw_zk_devnet.ts	100644	d92437594cabe9e5358d42223150be672060e64fc776ba3a3c611a60d4c4477c	d52f63f046d5eed07079d8672965b90a9a145ef9	tests/ops_withdraw_zk_devnet.ts
+DESTINATION	tests/parity_canonical.ts	100644	6ff3d5a6493bfc6c36a8d345d5e893f0238ae5a960ec1ec0b2870110c2fd1007	c5d15da6d21f7fd8da6af32dd911c0bf1ec85468	tests/parity_canonical.ts
+DESTINATION	tests/psr1_artifact_identity.ts	100644	3cec9237b19b77b725387faa252caee2d39edb6a0d593995e56d854bf5487474	6aadbd08704478529f4cd73c787c9a942c0df755	tests/psr1_artifact_identity.ts
+DESTINATION	tests/psr1_atom_encoding_gates.ts	100644	a1b8377d80900df299f549b6a24679195fe3ad2609ec66cf677d50a3535f7d78	82ea927c4a9599ba6777c4fd4c2188d9a1fc8361	tests/psr1_atom_encoding_gates.ts
+DESTINATION	tests/psr1_circuit_extraction.ts	100644	2875395f661e21350b9f39e4f5145fe9b8b1c2533eed605e5e5f9bba5eb4469d	de2ef718d81dfb68262d1399a15d416fcf5b88ca	tests/psr1_circuit_extraction.ts
+DESTINATION	tests/psr1_clause_validity.ts	100644	760d723a08450a37895228710fb24f31ac5c35449b1776bbb05697523ac678d3	f6b776fb708c29c3cb1dbcec361a950313947665	tests/psr1_clause_validity.ts
+DESTINATION	tests/psr1_client_conformance.ts	100644	d06b001c847bab63bdf52ebbdf2c9bd9e64d18fde113c2ce82924dbb154cea13	242d46b5a630c975c4ec554054885a66019bc1d2	tests/psr1_client_conformance.ts
+DESTINATION	tests/psr1_client_flow.ts	100644	1a1e8469104f4124fcf9410f6c51969714c237b466198e62470114939cb5dea3	0bcd5c24d0f42f10e01414ded6a2469e73803b39	tests/psr1_client_flow.ts
+DESTINATION	tests/psr1_consumed_successor_stages.ts	100644	5d974a6d4a3e5bd90891294bb8d1c71ba90bdc816a93ba52c0815fbdc3996de4	2ab8cbf437d43c4e469d3b0815f72d7495b0fff1	tests/psr1_consumed_successor_stages.ts
+DESTINATION	tests/psr1_contract_rust_parity.ts	100644	819eb1fdaa955d6f59890f957c7e549e1f3055ab1643787684679bd04becf730	bb1ef0453a39d87e67bdbe350b2e01ba96ae1633	tests/psr1_contract_rust_parity.ts
+DESTINATION	tests/psr1_delivery.ts	100644	872f32a7ca64f683da5b0eb32ca94561cfc52ed9eb42ad1481f23c04cfb36956	b24d02fb7b9f8bda79ac8f6f1b8324bf54e8e430	tests/psr1_delivery.ts
+DESTINATION	tests/psr1_hfold_profile.ts	100644	580f860afef27c27aca4f4fea944610e06a27e5dadda8085eb49395a5097b94f	11e151bd9f59833df777065cfb4a1d07fc682021	tests/psr1_hfold_profile.ts
+DESTINATION	tests/psr1_hfold_rust_parity.ts	100644	eb339a39796149106874a0c1b407e9c62c64810488741c682828c3da5df0ed65	a3c2fbe60ef2355ef19731eb8519f858744cba6f	tests/psr1_hfold_rust_parity.ts
+DESTINATION	tests/psr1_identity_registry.ts	100644	e2ed8641721f9d6354a649497bfd4cd8b03fec9b7a493287229cc9c965b61c37	5d085a02b503384a51541b82940db9bb8e723e67	tests/psr1_identity_registry.ts
+DESTINATION	tests/psr1_leaf_commitment.ts	100644	e679af24fe79f41a811b9a17892ecf5c48493e9a73cb892d8a9fe5bd38b7ecdf	7c4de565d8f24201871e2660d357db04d7cfc367	tests/psr1_leaf_commitment.ts
+DESTINATION	tests/psr1_lite_v1_e2e.ts	100644	557d7a5d3dc4e2ed21c8307b94fcc0f975dce076e332ef947631d8ce86af1489	592ad2c86c48b5bbcaa6275bfda74de34bbb73f5	tests/psr1_lite_v1_e2e.ts
+DESTINATION	tests/psr1_nem_gate.ts	100644	cf1c81aaecf006edc9bbaaeae64bd3fdd363cf9d1a59254e3fc5e6ded9db385f	c1daf67586c5639c4f73467c629889433d2736d9	tests/psr1_nem_gate.ts
+DESTINATION	tests/psr1_nullifier_identity.ts	100644	14e8806145094a3934731ba4fd59aaa65e45127a3015d6cfe9c5befaca3ada6f	bc00ee0f71649d0d689a780ca3160121bb71f271	tests/psr1_nullifier_identity.ts
+DESTINATION	tests/psr1_production_hfold.ts	100644	410af122f30e1c092500fa354d9e4ba84cad396799d475853c15d6b7ad20f277	f1ce648685c7614218def0795052af7167a69dd1	tests/psr1_production_hfold.ts
+DESTINATION	tests/psr1_production_leaf.ts	100644	a1ca2272d0e5adbaad3f62bf3f0762f1d540cd746063dadfd0c695c128891cb2	a9c18f7b6669c3c60025e10c7c74709a76018466	tests/psr1_production_leaf.ts
+DESTINATION	tests/psr1_production_output_class.ts	100644	9d993be7fd94d68a403563d10adbd5704d4e36bcb840e799a06ccc95be6b6b25	7b5b1dff965e03603fd34432963067d485672172	tests/psr1_production_output_class.ts
+DESTINATION	tests/psr1_production_schedule.ts	100644	e213b1b4d83d1a189ce5adc759f5c192168cec19f93bf36cdfe1e99cda056095	1a591eb78b08bd5ebb2277bb804036f5474574ae	tests/psr1_production_schedule.ts
+DESTINATION	tests/psr1_production_validity.ts	100644	f687bc06c46d67cf7ec18ea144f61c9f1901c83fd363febd3360321d58211f42	ab9a07a9fe88679d93b9a116b80310c9441ed98a	tests/psr1_production_validity.ts
+DESTINATION	tests/psr1_reference_isolation.ts	100644	74d881002b6669b5eb0a883e4b2ec2cced515a69f3b6a803999fa499fe5483d5	20ffe80a34f7918f2ed3384c10079d13b34dfded	tests/psr1_reference_isolation.ts
+DESTINATION	tests/psr1_relation_bind.ts	100644	abd623792348fb9c6bd75ea75469cae0f23f32ac0f333c04097ca19eea054c19	20f622440b6157dfd026223de96c1d3221852e33	tests/psr1_relation_bind.ts
+DESTINATION	tests/psr1_relation_bind_rust_parity.ts	100644	fc6ce55fe7e290d4ff86be3998a79ea7610f81681eb66ac8d085fc5eaaa8632c	e1132e42264c59de2e34e4733fe9368708764c77	tests/psr1_relation_bind_rust_parity.ts
+DESTINATION	tests/psr1_relation_v1.ts	100644	064788b50292c452c80d1ba91e0b119e441209a309a64299d380903f99691696	a5466197798bc80c7efb656fd234123f82d7558c	tests/psr1_relation_v1.ts
+DESTINATION	tests/psr1_relation_v1_parity.ts	100644	15f2996b3578cc19cca155d9dd30cc931f8e2f97662f211c32751694da9213aa	32e5928e94978622e62b27f4ecd018534ce8a95e	tests/psr1_relation_v1_parity.ts
+DESTINATION	tests/psr1_retry_hybrid.ts	100644	dfb5bf47262b240f1768dfcc87027ca4b392ed175e6c2038d5622e2c9c964c69	08a0c0bfa140499829030640eeb6e5ab546682d7	tests/psr1_retry_hybrid.ts
+DESTINATION	tests/psr1_rng.ts	100644	a1f9f87aeaf0a4b331583ca1e22b4b9163ffa296f484daf3241dfd93eb72aae4	efb46131574fec6b36d3c63c67c01ecf9e448daf	tests/psr1_rng.ts
+DESTINATION	tests/psr1_successor_normalization.ts	100644	b003f8b87d74d98ea3d458d72e5144505bc2cc567fb6498fdab250929a920811	7cbb5f2ecba22012d795c6e217755a38a2a91ce4	tests/psr1_successor_normalization.ts
+DESTINATION	tests/psr1_terminal_value_output_class.ts	100644	f9890ebd90cc023185143cf40f374d6fe8cff7140ddce6e051c8180ce6b5d7d8	f436ff7adce213a52b683418b04b191e864dbcd7	tests/psr1_terminal_value_output_class.ts
+DESTINATION	tests/psr1_tree.ts	100644	c861c2106d246fc2e0f431796bb84f3820de96e149494663c1570dcaa72bd81c	2448b22528685fd3b91d91ff176af5fbe8432a4b	tests/psr1_tree.ts
+DESTINATION	tests/psr1_tree_rust_parity.ts	100644	44dba2ff0b5a81085ec71dc0712f021c76dae24c5e7e9aaed8d516b5d03e477e	63fb6a74684318fd9e90bac15d3706a67f0b8d96	tests/psr1_tree_rust_parity.ts
+DESTINATION	tests/psr1_witness_builder.ts	100644	5c5c09eb72ddc1529606c493fc1cdd27cd289ac19893815ace10929e24b767cd	8d7f6a8b726c73d1da91e7a54db106dffd74bc0b	tests/psr1_witness_builder.ts
+DESTINATION	tests/reference/psr1_v1/README.md	100644	85c9440ef6acf20f60680e8d3e6bbabf17f462401de2684f25bdf962022d496a	6ed5747217f0314c5d3c88da00fa9e9eea6266f8	tests/reference/psr1_v1/README.md
+DESTINATION	tests/reference/psr1_v1/atom_encoding_gates.ts	100644	80e21313da09abfc83ee99df962cc9009b11f9715bf40585bc0043d5b3baa607	9df404f9760940c1d54bf392481da11e973e2aba	tests/reference/psr1_v1/atom_encoding_gates.ts
+DESTINATION	tests/reference/psr1_v1/bind.ts	100644	cb8b7989796cb587b410413b7f697872442b31a935a00b1d324ffaa8d78c902d	7f42f5229d766bf1f637ac5cfd0d45f308cb9c36	tests/reference/psr1_v1/bind.ts
+DESTINATION	tests/reference/psr1_v1/clause_validity.ts	100644	d91aafadf3f0c8900f63a8376a3e443290266eaa406a43ff7fc7ed00f4544436	b929d4b3d73ab54967be0a60932c269c69ecd413	tests/reference/psr1_v1/clause_validity.ts
+DESTINATION	tests/reference/psr1_v1/consumed_successor_stages.ts	100644	3b5ff8ce7fe0e1171c64fa927d4ecf136c24615f1dac5a293a8c67e59edd5e3e	4cdb9d4bc141a9a798cbb6e76e8cb0013b1ec4cb	tests/reference/psr1_v1/consumed_successor_stages.ts
+DESTINATION	tests/reference/psr1_v1/delivery.ts	100644	94ed12fd7d3c02f5d5fbb27abd2cead4dbdfa55ecb97dcfccadf8bfd860871b8	0edeb2fe4cedc8d0205ae93a50c363beb02e41e0	tests/reference/psr1_v1/delivery.ts
+DESTINATION	tests/reference/psr1_v1/hfold.ts	100644	3b8a74938577e1d763e9f6dafa9e1cd5b9f311bdd22916db63c65a7d4dd5a2d0	c3c53656621a57e21b622d3b71d3b81100bd96e7	tests/reference/psr1_v1/hfold.ts
+DESTINATION	tests/reference/psr1_v1/hfold_params.ts	100644	88005af6d9e092734313bfce3b2318a2c6c95f9ddfc4fc0db4eb026f9102e5b7	8fb6d0577beadf8fc8f64fc7e9988dfdf17fd517	tests/reference/psr1_v1/hfold_params.ts
+DESTINATION	tests/reference/psr1_v1/leaf_commitment.ts	100644	e6f32216b5ca383a414beef05e33e1c9dcf76c6a22329931a181134bf564cadd	fe4b384efc83136c1b34b8aa0bf3605936075c42	tests/reference/psr1_v1/leaf_commitment.ts
+DESTINATION	tests/reference/psr1_v1/nullifier_identity.ts	100644	826b66d3a0a9b9ca98fae7638cca93efad383ae301999dadd2e0cb097ad1a7bd	daf969822623849d15ae41995e49277dfc1d65ac	tests/reference/psr1_v1/nullifier_identity.ts
+DESTINATION	tests/reference/psr1_v1/relation.ts	100644	38ae743a837dbcd090071c6020fecbee2516c6c1105c04fdf57dcf8ff5247537	06eef5d8918758afcfee24c9f8b6b44af5880312	tests/reference/psr1_v1/relation.ts
+DESTINATION	tests/reference/psr1_v1/successor_normalization.ts	100644	9f90b157b689b3adb58555d1d404bb1d7bd5dce829c35d0987300692293683a5	a3529aec6e057a40e82400bc2239d09bd621129b	tests/reference/psr1_v1/successor_normalization.ts
+DESTINATION	tests/reference/psr1_v1/terminal_value_output_class.ts	100644	88f02164270a556d7ec2a0915f44f1f88f7c771734510d552216ea6b5154a23e	7b24fbb4e6060b1dd78fea395bf9551d1aed6ff5	tests/reference/psr1_v1/terminal_value_output_class.ts
+DESTINATION	tests/reference/psr1_v1/tree.ts	100644	cea2715c22fdc14d89ae731a9f59843534936b8e949c90632c86fdd98eb89949	e901961aed7221c7b65dfd1495ddf3d82767db70	tests/reference/psr1_v1/tree.ts
+DESTINATION	tests/reference/psr1_v1/vector_emitter.ts	100644	ab578a16a58c600f63c0817e2f0bb558e71b4c1c3f3d0501e09752e292c96673	ad8d457a8dc53dcd0c7bb354083e52815add9d98	tests/reference/psr1_v1/vector_emitter.ts
+DESTINATION	tests/withdraw.ts	100644	5795f19ac8572a271b6594103a659719e7c6ea0f32f741ae53e23354ef48bfd4	1700a4163aa8c49d91f8c2805a57d9b033df5caa	tests/withdraw.ts
+DESTINATION	tests/withdraw_zk.ts	100644	965261ca9368c348a143274aebd81dbe4debc40d524e1aa6c52224de0d183034	a22791b066c0cb153c4065f6363ad8930f787aa1	tests/withdraw_zk.ts
+DESTINATION	tests/zk_claim_intent_parity.ts	100644	2fadbc4a7503dd5d4b2152e5575abff9f6129631e6cd6a78fd9643faeeef8d81	dc52684415fef350c8d14ec6c97724dd276209ce	tests/zk_claim_intent_parity.ts
+DESTINATION	tests/zk_deposit_note_bind_artifacts.ts	100644	a5c7b69539a99a178a0423605d9c69a8c10ca2aa486b5f6a5210d7fcc52b28d2	489c6fb790db3aa86cad2d41b7a6edcf1d9afd64	tests/zk_deposit_note_bind_artifacts.ts
+DESTINATION	tests/zk_deposit_note_bind_input.ts	100644	ed70f918f9662817063de9a3e0e08bdb6e823709fc59ee74e4cfe179b4d6e52f	b7fe149de46e2905e651932d5b649b6022964831	tests/zk_deposit_note_bind_input.ts
+DESTINATION	tests/zk_deposit_note_bind_instruction.ts	100644	8b0c72e82e7acfe4e9b91ec441908026022b891172bda512dc8580952287c614	191664c00cc192757c9948aab6a16d8bfb454834	tests/zk_deposit_note_bind_instruction.ts
+DESTINATION	tests/zk_deposit_note_bind_parity.ts	100644	2b8a0af06b6ab0ef552c6300f87a97d9d610d836ab49e01f4b230f853b9a1f06	6eca0183d05f255e1193ba4f91a9344b00278105	tests/zk_deposit_note_bind_parity.ts
+DESTINATION	tests/zk_domain_tag_registry.ts	100644	1f6415c947a37175a10b2b6c42c041e38af78d22dace14c06df8d8d31e19b05e	5dd485333829df6393c143d8b776b42d43ed7617	tests/zk_domain_tag_registry.ts
+DESTINATION	tests/zk_indexer_anchor_event_parser_adapter.ts	100644	879618a685b0ba6b0781a2afe7a92a4a27ade3b66fe72b4fa86723ef8c6b743e	cf06fdcf11895aacde017e99c340affa34c9e2b2	tests/zk_indexer_anchor_event_parser_adapter.ts
+DESTINATION	tests/zk_indexer_e2e.ts	100644	59d0604264ca3fa6057cfd26922116244adb713a201ed904bef149688b7b2ab5	8b41b46eb44370aa1599ba05daa6b6c9b94aebbf	tests/zk_indexer_e2e.ts
+DESTINATION	tests/zk_indexer_event_decoder.ts	100644	e3179f679ee03cd5822c60e435014fed72348d3b741d6e2983d979729e06a916	4f2573d5ac322331cff79094e5eec2655ddaaf46	tests/zk_indexer_event_decoder.ts
+DESTINATION	tests/zk_indexer_events.ts	100644	867a7583b9448a258fe649daf4ea0c6eed81275e6ec74caf3457523b14ede500	6fda66656ada5c65b531ee06cea1f6634a6a3f97	tests/zk_indexer_events.ts
+DESTINATION	tests/zk_indexer_fixture.ts	100644	c1a90e248a3107c4a00d5d33f9aba4872f9809913b38668a31d288003b24b6db	27b2a9a5d59269cd9b821634c647f3123edba214	tests/zk_indexer_fixture.ts
+DESTINATION	tests/zk_indexer_log_parser.ts	100644	5c07cd6034714eaca20be3b5c0d064083b38fec08f15fc8fe7123a56af698065	490299d30710bf69094ea5c9714142ac95af48f3	tests/zk_indexer_log_parser.ts
+DESTINATION	tests/zk_indexer_persistence.ts	100644	2e51c270f842de4876587e11aa4f937bf7565f4beaa9165f1e276085aa79158c	9d1564023339c65f70343cab07b144196a66f872	tests/zk_indexer_persistence.ts
+DESTINATION	tests/zk_indexer_rpc_adapter.ts	100644	8d2a00324733dc7d6109e260b0a4f24310ac260851c0737e000b43bbdecd4a9e	4286d95be4f6db3cb14d5e4d695154d579aabbd1	tests/zk_indexer_rpc_adapter.ts
+DESTINATION	tests/zk_indexer_rpc_fetch.ts	100644	6e7544ec6cfacb74d58cf5df37cca0036db4d4a138118d4dee138af669343d31	c5142edaf4dbe7f55ef41b69b63e49bdf62c2239	tests/zk_indexer_rpc_fetch.ts
+DESTINATION	tests/zk_indexer_tree.ts	100644	fd45f5691f41f53572ceff5bc4f16e7a96cb830d5d6e49e5430a97e64b868116	505db720b67772d521b7849d3671e2d1da51b8f0	tests/zk_indexer_tree.ts
+DESTINATION	tests/zk_private_claim_handler_shape.ts	100644	89d88155161d2e254528eed30485ce91ba6a3c998f06940767f4ff2bea3dbd5c	d5334416b56cea25e8376efd993729782be4e7b4	tests/zk_private_claim_handler_shape.ts
+DESTINATION	tests/zk_private_claim_input.ts	100644	f112d388ea465adb108bdb30ef32d9e992b473b737c29195a8bb1e7801188df1	415f240f53dd9909e89f030b94ca1e758c9b7dc6	tests/zk_private_claim_input.ts
+DESTINATION	tests/zk_private_claim_interface.ts	100644	038034c34950d4541ffeb2399142ca5dfc1f83a6a61fe7f60ed5d43589817dbf	8161439097aa449c84dffc2dac8e6ba632d73a48	tests/zk_private_claim_interface.ts
+DESTINATION	tests/zk_private_claim_vk_generator.ts	100644	fac293e8076b3efbdb08b1c1329e21a744ca607eeec58d1e8c7c7a0d142f893b	d86ff5b143f75f1c708e941a8ef26f7c0e666271	tests/zk_private_claim_vk_generator.ts
+DESTINATION	tests/zk_private_claim_vk_readiness.ts	100644	1fa8be31ff46640ce101c21d4bfee6c6dd83d36aa6801e0e941eb4c4b8de0d57	39681724fbe7d6b9e897f1fac0586ff486e0b2df	tests/zk_private_claim_vk_readiness.ts
+DESTINATION	tests/zk_proof_encoder_shape.ts	100644	d42a6570ffdd57a752626397aeec82b196b82a2d35207829aa850b1bc40f8a98	e4bc50414d54622ba8c471728c02fad1dea22243	tests/zk_proof_encoder_shape.ts
+DESTINATION	tests/zk_prover_witness.ts	100644	a2d6d9a1ae63396f79922cda758595fa1e33ce21321522dc6e80ba82db7f7f21	c3aa1cdc54c412cd19d9e71c79cad677de82c9fa	tests/zk_prover_witness.ts
+DESTINATION	tests/zk_public_inputs_shape.ts	100644	846a93a1d059863f0b312d531ac022abc20c4b92f0af0ae65f0d053cea12ebaf	a2868e136236e54af1c0727d4508a828b6f65865	tests/zk_public_inputs_shape.ts
+DESTINATION	tests/zk_real_fixture_shape.ts	100644	c1a58daaf04e31dff3be7396537cfe1fa3d690ca139ba0122d0eceb30c56a993	c00bd64606dfd862c907e5ef306f4a240da21c10	tests/zk_real_fixture_shape.ts
+DESTINATION	tests/zk_tx_hash_parity.ts	100644	ae3d978afa6fb9479d8e251953eade482f354088ae948296c26c9140d8d2eff7	597e655717d2eea907961fca374f9ba2d26c82d5	tests/zk_tx_hash_parity.ts
+DESTINATION	tests/zk_vk_parser_shape.ts	100644	180544f1f2590fc85be0a8e1d77a963c721be3c49ac8228c06eb7e5c322a47bc	84b6909c16994458b76c1e3c95483931c8bc6a57	tests/zk_vk_parser_shape.ts
+DESTINATION	tests/zk_withdraw_artifacts.ts	100644	58baa484c6e845e5d014dfc715623a5e2cedd565afb43614d40379640da83fc2	ddddf75d6f74c65fddb70227cc8ec92c17b14e82	tests/zk_withdraw_artifacts.ts
+DESTINATION	tests/zk_withdraw_instruction.ts	100644	e2fdab5b3ae488f19e909e6d8d8be76966acbfa47a068bdb001caf5261d02071	6adecec842cd04b9825d733e52f51d3a97301ecf	tests/zk_withdraw_instruction.ts
+DESTINATION	tsconfig.json	100644	b27f72c37a6570243c1876dea029010fa6913d308940fb3622b9b50e8d3e8c08	56efc6ac392f8cc401c0e327a55b6c7cc53c6521	tsconfig.json

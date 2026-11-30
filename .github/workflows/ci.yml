@@ -1,0 +1,289 @@
+name: CI
+
+# Runs on every push to main and on every pull request.
+#
+# Two required jobs:
+#
+#   ci                  Host job. Node/TypeScript deterministic suites, the
+#                       validator-free Rust <-> TypeScript canonical hash parity
+#                       gate, host-target cargo tests, and hygiene. Requires no
+#                       devnet credentials, Anchor CLI, or Solana CLI.
+#
+#   solana-integration  Solana-target job. Builds the real SBF artifact with a
+#                       pinned toolchain and executes the LiteSVM security
+#                       targets against that exact binary. Provisions no Node.
+#
+# Validator-backed suites (anchor run test_all) remain manual-only: they need a
+# local validator or live cluster credentials.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  ci:
+    name: Lint · type-check · ZK indexer · parity gate · Rust tests · hygiene
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # ── Hard-freeze guard ────────────────────────────────────────────────────
+      # Runs before expensive steps. Compares BASE...HEAD (merge-base form) so
+      # the check is accurate for both PRs and direct pushes to main.
+      #
+      # Override policy (intentional on-chain milestone commits only):
+      #   pull_request — add the 'freeze-ok' label to the PR.
+      #   push         — include '[freeze-ok]' in the head commit message.
+      # Override does not skip lint, type-check, or tests.
+      - name: Hard-freeze diff guard
+        env:
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PUSH_BEFORE_SHA: ${{ github.event.before }}
+          PR_LABELS_JSON: ${{ toJson(github.event.pull_request.labels.*.name) }}
+          HEAD_COMMIT_MSG: ${{ github.event.head_commit.message }}
+        run: |
+          # Determine whether the freeze override is enabled for this run.
+          ALLOW_HARD_FREEZE_DIFF=false
+          OVERRIDE_REASON=""
+
+          if [[ "$GITHUB_EVENT_NAME" == "pull_request" ]]; then
+            if echo "$PR_LABELS_JSON" | grep -q '"freeze-ok"'; then
+              ALLOW_HARD_FREEZE_DIFF=true
+              OVERRIDE_REASON="PR has 'freeze-ok' label"
+            fi
+          elif [[ "$GITHUB_EVENT_NAME" == "push" ]]; then
+            if printf '%s' "$HEAD_COMMIT_MSG" | grep -qF '[freeze-ok]'; then
+              ALLOW_HARD_FREEZE_DIFF=true
+              OVERRIDE_REASON="commit message contains '[freeze-ok]'"
+            fi
+          fi
+
+          if [[ "$ALLOW_HARD_FREEZE_DIFF" == "true" ]]; then
+            echo "Hard-freeze override: ENABLED — ${OVERRIDE_REASON}"
+          else
+            echo "Hard-freeze override: DISABLED"
+          fi
+
+          BASE="${PR_BASE_SHA:-${PUSH_BEFORE_SHA:-}}"
+          if [[ -n "$BASE" ]]; then
+            ALLOW_HARD_FREEZE_DIFF="$ALLOW_HARD_FREEZE_DIFF" \
+              bash scripts/ops/check_hard_freeze_diff.sh "$BASE"
+          else
+            ALLOW_HARD_FREEZE_DIFF="$ALLOW_HARD_FREEZE_DIFF" \
+              bash scripts/ops/check_hard_freeze_diff.sh
+          fi
+
+      # ── Node / TypeScript ────────────────────────────────────────────────────
+      - name: Set up Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install npm dependencies
+        run: npm ci
+
+      - name: Prettier check
+        run: npm run lint
+
+      - name: TypeScript type check
+        run: npx tsc --noEmit
+
+      # Two-way TypeScript security-suite inventory. Runs BEFORE the suite so a
+      # registration defect fails fast instead of after a full mocha run.
+      # Inventory only - it executes no test.
+      - name: Security test inventory (TypeScript)
+        run: bash scripts/ops/check_security_test_inventory.sh typescript
+
+      - name: ZK indexer and ops tests
+        run: npm run test:zk-indexer
+
+      - name: Canonical hash parity gate
+        run: npx mocha -r ts-node/register --extensions ts -t 60000 tests/parity_canonical.ts
+
+      # ── Rust ─────────────────────────────────────────────────────────────────
+      # rust-toolchain.toml pins the Rust version and components.
+      - name: Set up Rust
+        run: rustup show
+
+      - name: Rust dependency cache
+        uses: Swatinem/rust-cache@v2
+
+      - name: Rust unit tests
+        run: cargo test
+
+      # ── Hygiene ──────────────────────────────────────────────────────────────
+      - name: Public hygiene check
+        run: bash scripts/ops/check_public_hygiene.sh
+
+      - name: Shell script syntax check
+        run: |
+          bash -n scripts/ops/check_deploy_artifact_not_mock.sh
+          bash -n scripts/ops/check_security_test_inventory.sh
+          bash -n scripts/deploy_devnet.sh
+          bash -n scripts/run_all_tests.sh
+
+      - name: Whitespace check
+        run: git diff --check
+
+  # ════════════════════════════════════════════════════════════════════════════
+  # Solana-target security integration.
+  #
+  # Establishes the provenance chain the host job cannot provide:
+  #
+  #   clean stale artifact -> pinned toolchain -> real anchor/SBF build
+  #   -> non-mock binary guard -> SHA-256 receipt
+  #   -> LiteSVM execution against THAT exact binary
+  #
+  # No cached or pre-existing .so can satisfy this gate: the artifact is deleted
+  # before the build, the build must recreate it, and the inventory gate refuses
+  # to run when it is absent.
+  #
+  # This job provisions NO Node. Its path is `anchor build` plus `cargo test`,
+  # neither of which invokes node/npx/npm, and the inventory checker's `rust`
+  # mode is likewise Node-free. Node 20 stays in the host `ci` job above.
+  # ════════════════════════════════════════════════════════════════════════════
+  solana-integration:
+    name: SBF build · non-mock guard · LiteSVM security targets
+    runs-on: ubuntu-latest
+
+    env:
+      # Pinned toolchain. Literal versions only - no floating "latest".
+      RUST_VERSION: "1.89.0"
+      ANCHOR_VERSION: "1.0.1"
+      SOLANA_VERSION: "3.1.13"
+      SO_PATH: "target/deploy/shielded_pool_anchor.so"
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # ── Pinned toolchain ─────────────────────────────────────────────────────
+      # rust-toolchain.toml pins channel 1.89.0; `rustup show` materialises it.
+      - name: Set up Rust (pinned by rust-toolchain.toml)
+        run: rustup show
+
+      - name: Install Agave / Solana CLI (pinned)
+        run: |
+          sh -c "$(curl -sSfL https://release.anza.xyz/v${SOLANA_VERSION}/install)"
+          echo "$HOME/.local/share/solana/install/active_release/bin" >> "$GITHUB_PATH"
+
+      - name: Install Anchor CLI (pinned)
+        run: |
+          cargo install --git https://github.com/coral-xyz/anchor \
+            --tag "v${ANCHOR_VERSION}" avm --locked --force
+          avm install "${ANCHOR_VERSION}"
+          avm use "${ANCHOR_VERSION}"
+          echo "$HOME/.avm/bin" >> "$GITHUB_PATH"
+
+      # All three assertions are mandatory and fail the job on mismatch.
+      - name: Assert pinned toolchain versions
+        run: |
+          set -euo pipefail
+
+          # Exact-equality version assertion.
+          #
+          # Each tool prints `<tool-name> <MAJOR.MINOR.PATCH> [extra...]`. The
+          # version token is parsed from its own field and compared with whole-
+          # token equality. Substring containment is deliberately NOT used: it
+          # accepts 11.89.0 for 1.89.0, 1.0.10 for 1.0.1, and 13.1.13 for
+          # 3.1.13, none of which is the pinned toolchain.
+          #
+          # Fails closed when: the command fails, the output does not have the
+          # expected `<tool> <version>` shape, the version field is missing or is
+          # not a bare MAJOR.MINOR.PATCH, or the parsed token differs from the pin.
+          assert_version() {
+            local label="$1" want_tool="$2" want_version="$3"; shift 3
+            local raw="" line tool version rc=0
+
+            raw="$("$@" 2>&1)" || rc=$?
+            if [[ "$rc" -ne 0 ]]; then
+              echo "::error::${label}: version command failed (exit ${rc}): $* -> ${raw}"
+              exit 1
+            fi
+
+            line="$(printf '%s\n' "$raw" | head -1)"
+            tool="$(printf '%s\n' "$line" | awk '{print $1}')"
+            version="$(printf '%s\n' "$line" | awk '{print $2}')"
+
+            if [[ "$tool" != "$want_tool" ]]; then
+              echo "::error::${label}: unrecognised version output; expected first field '${want_tool}', got '${line}'"
+              exit 1
+            fi
+            if [[ ! "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+              echo "::error::${label}: no bare MAJOR.MINOR.PATCH version token in '${line}'"
+              exit 1
+            fi
+            if [[ "$version" != "$want_version" ]]; then
+              echo "::error::${label}: version mismatch; parsed '${version}', required exactly '${want_version}'"
+              exit 1
+            fi
+
+            echo "  ok  ${label}: ${tool} ${version}"
+          }
+
+          assert_version "rustc"  "rustc"      "$RUST_VERSION"   rustc  --version
+          assert_version "anchor" "anchor-cli" "$ANCHOR_VERSION" anchor --version
+          assert_version "solana" "solana-cli" "$SOLANA_VERSION" solana --version
+
+      # Dependency cache only. `cache-targets: false` keeps target/ - and so
+      # target/deploy - out of the cache entirely, which is the actual stale
+      # artifact vector. The distinct prefix-key also keeps this job's cache
+      # separate from the host job's.
+      - name: Rust dependency cache (no target/ caching)
+        uses: Swatinem/rust-cache@v2
+        with:
+          prefix-key: "solana-integration"
+          cache-targets: "false"
+
+      # ── Real binary provenance ───────────────────────────────────────────────
+      - name: Remove stale SBF artifact
+        run: rm -f "$SO_PATH"
+
+      # `--ignore-keys` skips only Anchor's deploy-keypair vs `declare_id!`
+      # comparison. `target/` is gitignored and this job caches no `target/`, so a
+      # clean runner has no `target/deploy/shielded_pool_anchor-keypair.json` and
+      # Anchor generates a throwaway one whose pubkey cannot match the canonical
+      # `declare_id!`. That check concerns deployment identity, which this
+      # build-only job never performs. It does NOT change the program ID compiled
+      # into the artifact - that comes from `declare_id!` in the source, which is
+      # unchanged. Still no `--features`, so the build remains non-mock.
+      - name: Anchor build (no feature flags)
+        run: anchor build --ignore-keys
+
+      - name: Assert SBF artifact exists
+        run: |
+          if [[ ! -f "$SO_PATH" ]]; then
+            echo "::error::$SO_PATH was not produced by 'anchor build'"
+            exit 1
+          fi
+
+      - name: Non-mock artifact guard
+        run: bash scripts/ops/check_deploy_artifact_not_mock.sh "$SO_PATH"
+
+      - name: SBF artifact SHA-256 receipt
+        run: sha256sum "$SO_PATH"
+
+      # Executes the LiteSVM security targets against the artifact built above,
+      # in this same job. Two-way: a required target missing from disk, a new
+      # target missing from the inventory, count drift, or a target that did not
+      # execute all fail the job.
+      - name: Security test inventory (Rust / LiteSVM)
+        run: bash scripts/ops/check_security_test_inventory.sh rust
