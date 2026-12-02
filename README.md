@@ -9,17 +9,19 @@
 > - The deployed program is upgradeable. Its operator keeps the upgrade, config-admin and lookup-table authorities.
 
 This repository is a source snapshot of the Cirrus shielded-pool program workspace, published for the PSR-1 Lite V1
-private-state transition. It contains source and non-proving verification only. It does not contain proving keys or
-other proving artifacts, and proofs cannot be generated from this publication alone (see section 6).
+private-state transition, with one follow-on change: a visitor demo CLI (W5). It contains source, non-proving
+verification and that CLI. It does not contain proving keys or other proving artifacts. Proofs cannot be generated
+from the repository alone: W5 needs four external proving assets, which are not published yet, and no public visitor
+run has been performed (see section 6).
 
 ## 1. Status
 
 | Item | Value |
 |---|---|
-| What this is | a reference snapshot for inspection, building and non-proving tests |
+| What this is | a reference snapshot for inspection, building and non-proving tests, plus a visitor demo CLI (W5) that is not yet available |
 | Demonstration | one supervised run on public devnet, 2026-11-20 to 2026-11-21, recorded in [`docs/status/psr1/PSR1_LITE_V1_DEVNET_PROMOTION_RESULT.md`](docs/status/psr1/PSR1_LITE_V1_DEVNET_PROMOTION_RESULT.md) |
 | Claims and limits | [`docs/publication/STATUS_AND_CLAIMS.md`](docs/publication/STATUS_AND_CLAIMS.md) |
-| Not established | an audit of any kind, production or mainnet readiness, setup soundness beyond one contributor, anonymity or unlinkability, economics or throughput, cross-host build reproduction, public availability of proving artifacts, rights clearance |
+| Not established | an audit of any kind, production or mainnet readiness, setup soundness beyond one contributor, anonymity or unlinkability, economics or throughput, cross-host build reproduction, public availability of proving artifacts, a public visitor run, rights clearance |
 
 ## 2. What PSR-1 does
 
@@ -100,20 +102,23 @@ Only the workflows below are supported by this publication. Commands, toolchain 
 
 | ID | Workflow | Notes |
 |---|---|---|
-| W1 | `npm ci`, `npm run lint`, `npx tsc --noEmit`, `npm run test:zk-indexer`, the canonical parity gate, `cargo test` | non-proving; needs the npm registry and crates.io |
+| W1 | `npm ci`, `npm run lint`, `npx tsc --noEmit`, `npm run test:zk-indexer`, the canonical parity gate, `cargo test` | non-proving; needs the npm registry and crates.io; `test:zk-indexer` also runs the offline visitor-demo suite |
 | W2 | `anchor build --ignore-keys`, then the LiteSVM security targets | non-proving; Solana and Anchor toolchain |
 | — | `npm run test:psr1-b15-dep-pub` | the offline B15 tool suite; non-proving, no network |
 | W3 | the `--cfg psr1_b15_devnet` release build, compared with `04f716e5…` | a reproduction candidate; see the host qualification |
 | W4 | read-only verification of the live deployment with the B15 tool's `verify` command | only when the reader's W3 output equals `04f716e5…`; public devnet RPC reads only; no keys |
+| W5 | the visitor demo: D1 deposit, recovery, S2 spend and second recovery on devnet with the reader's own fresh keys | **not yet available**: its four proving assets are not published and no public visitor run has been performed; Linux or WSL2 with `flock(1)`; see [`docs/publication/VISITOR_DEMO.md`](docs/publication/VISITOR_DEMO.md) |
 
 **Not available from this publication:**
 
-- generating proofs for the accepted verification key: there is no public route to the accepted proving key;
+- generating proofs for the accepted verification key: the accepted proving key and the other three W5 proving assets
+  are not published yet (W5 names them and checks them against the tracked manifest);
 - `npm run test:psr1-client-flow`: it fails its artifact check, it is not skipped;
 - `scripts/run_all_tests.sh --psr1-e2e` (the local-validator rehearsal);
-- setup verification.
+- setup verification: the setup files remain withheld and are not W5 assets.
 
-**Unsupported in every case:** sending transactions to `6qcz2tDjTpUXD3s8Q5eMVB5iBp4c9mJZ1Z32QTYK3PvA`. The commands in
+**Sending transactions to `6qcz2tDjTpUXD3s8Q5eMVB5iBp4c9mJZ1Z32QTYK3PvA`** is supported only through the W5 visitor
+CLI, with the reader's own freshly generated keys, once its assets are published. The commands in
 [`docs/PSR1_LITE_V1_DEVNET_PROMOTION_PLAN.md`](docs/PSR1_LITE_V1_DEVNET_PROMOTION_PLAN.md) that take `<keys>/<role>`
 or `<state>/<role>` are owner operations against owner-held custody material. They are not reader workflows.
 
@@ -126,7 +131,7 @@ or `<state>/<role>` are owner operations against owner-held custody material. Th
 | `circuits/` | circuit sources: `PSR1_RELATION_V1.circom` and the earlier Cirrus circuits |
 | `lib/psr1/` | the PSR-1 client library |
 | `lib/zk_indexer/`, `lib/zk_prover/`, `lib/zk_hygiene/`, `lib/crypto.ts` | shared indexer, prover and helper modules |
-| `scripts/` | build, preflight and operator scripts, including the B15 tool `scripts/ops/psr1_lite_v1_devnet_transfer.ts` |
+| `scripts/` | build, preflight and operator scripts, including the B15 tool `scripts/ops/psr1_lite_v1_devnet_transfer.ts` and the W5 visitor CLI `scripts/ops/psr1_lite_v1_visitor_demo.ts` |
 | `tests/` | TypeScript suites, fixtures and the PSR-1 reference model |
 | `idl/` | the tracked IDL (default-build address) |
 | `packages/devnet-alpha/` | the earlier devnet-alpha package scaffold |
@@ -156,7 +161,8 @@ Those determinations are pending. This publication is not described as rights-cl
 
 ## 11. Provenance
 
-This snapshot is a single fresh-history commit derived from a private source tree. The source identities, the exact
-documented differences, the inherited documentation defects and a recomputation procedure are in
-[`docs/publication/PROVENANCE.md`](docs/publication/PROVENANCE.md). The file manifest is
+The initial snapshot is a single fresh-history commit derived from a private source tree. The source identities, the
+exact documented differences, the inherited documentation defects and a recomputation procedure are in
+[`docs/publication/PROVENANCE.md`](docs/publication/PROVENANCE.md). Its section 10 lists the follow-on visitor-demo
+change, which modifies `package.json` and the publication documents and adds three files. The file manifest is
 [`docs/publication/PUBLICATION_MANIFEST.tsv`](docs/publication/PUBLICATION_MANIFEST.tsv).

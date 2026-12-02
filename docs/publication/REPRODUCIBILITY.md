@@ -1,9 +1,12 @@
 # PSR-1 Lite V1 publication — reproducibility
 
-This publication is **source and non-proving only**. It supports building the program, running the non-proving
-verification, attempting a reproduction of the demonstrated release binary, and a read-only check of the live
-devnet deployment. It does not support proof generation, the proving local flows or setup verification, and it
-distributes no proving artifact or program binary.
+This publication's supported workflows W1 to W4 are **source and non-proving only**. They cover building the
+program, running the non-proving verification, attempting a reproduction of the demonstrated release binary, and a
+read-only check of the live devnet deployment. The repository distributes no proving artifact or program binary.
+
+The W5 visitor demo (section 7) is the one proving workflow. It needs four external proving assets, which are **not
+published yet**, and it has not been run publicly. Until both conditions change, the repository supports neither proof
+generation nor the proving local flows. Setup verification is not supported in any case.
 
 ## 1. Toolchain
 
@@ -28,7 +31,7 @@ npm ci
 npm run lint
 npx tsc --noEmit
 bash scripts/ops/check_security_test_inventory.sh typescript
-npm run test:zk-indexer
+npm run test:zk-indexer          # ends by running the offline visitor-demo suite
 npx mocha -r ts-node/register --extensions ts -t 60000 tests/parity_canonical.ts
 cargo test
 bash scripts/ops/check_public_hygiene.sh
@@ -116,17 +119,34 @@ T verify --phase post-transfer --record ../record.json \
 An optional `--evidence <dir>` must also be outside the repository. A verdict reflects the chain state read at that
 time; the deployment is upgradeable and may change.
 
-Sending transactions to `6qcz2tDjTpUXD3s8Q5eMVB5iBp4c9mJZ1Z32QTYK3PvA` is unsupported. The tool's signing commands are
-bound to owner-held custody roles.
+The B15 tool's own signing commands are bound to owner-held custody roles. A reader sends transactions to
+`6qcz2tDjTpUXD3s8Q5eMVB5iBp4c9mJZ1Z32QTYK3PvA` only through the W5 visitor CLI (section 7).
 
-## 7. Not available from this publication
+## 7. W5 — visitor demo (not yet available)
+
+[`VISITOR_DEMO.md`](VISITOR_DEMO.md) describes a CLI round trip on devnet with the reader's own fresh keys: D1 deposit,
+recovery, S2 spend and a second recovery. It needs four proving assets, which are **not published yet**; the setup
+files remain withheld and are not among them. The CLI installs the assets only at the digests the tracked artifact
+manifest records. It requires Linux or WSL2 with util-linux `flock(1)`.
+
+The CLI's offline suite needs no network and no artifacts. It is part of `npm run test:zk-indexer`, the command CI
+runs, and can be run on its own:
+
+```sh
+npm run test:psr1-visitor-demo
+```
+
+A successful public visitor run is a separate, still pending validation. A local-validator rehearsal does not
+substitute for it.
+
+## 8. Not available from this publication
 
 | Capability | Why |
 |---|---|
-| Proof generation for the accepted verification key | The accepted proving key is not distributed and has no public route. Its exact bytes cannot be regenerated from public inputs, because the contribution entropy was discarded. A new setup would produce a key incompatible with the verifying key embedded in the deployed program |
+| Proof generation for the accepted verification key | The accepted proving key is not published yet (W5 lists it with the other proving assets). Its exact bytes cannot be regenerated from public inputs, because the contribution entropy was discarded. A new setup would produce a key incompatible with the verifying key embedded in the deployed program |
 | `npm run test:psr1-client-flow` | It needs the proving artifacts; it fails its artifact check (it is not skipped) |
 | `scripts/run_all_tests.sh --psr1-e2e` | the local-validator rehearsal needs the proving artifacts |
-| Setup verification | it needs the setup transcript files, which are not distributed |
+| Setup verification | it needs the setup transcript files, which are not distributed and are not W5 assets |
 
-The identities of the withheld proving artifacts are listed in [`PROVENANCE.md`](PROVENANCE.md) for reference only.
-This publication contains no placement instructions for them.
+The identities of the proving artifacts are listed in [`PROVENANCE.md`](PROVENANCE.md) and, with their installed
+locations, in [`VISITOR_DEMO.md`](VISITOR_DEMO.md).

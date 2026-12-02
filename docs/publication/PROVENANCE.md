@@ -1,7 +1,8 @@
 # PSR-1 Lite V1 publication — provenance
 
-This document records where this publication comes from and exactly how it differs from its private source. It
-never reproduces replaced, deleted or omitted original text. Private commits and restricted records named here are
+This document records where this publication comes from and exactly how it differs from its private source.
+Sections 1 to 9 describe the initial snapshot; section 10 describes the follow-on visitor-demo change. It never
+reproduces replaced, deleted or omitted original text. Private commits and restricted records named here are
 recorded provenance. They are not objects available in this repository's history, and none of them is an audit.
 
 ## 1. Source identities
@@ -20,15 +21,24 @@ recorded provenance. They are not objects available in this repository's history
 | Tracked IDL | `d36f1e61992230f9eda5ee33e85f51d276b50e2dda005fbeb34aa0af5fdb7b7c` | `idl/shielded_pool_anchor.json` (default-build address) |
 | Normative encoding manifest | `6b5abe566dee59cddf4c8cd9a33164962cd088e2f59ae6d96121c954d9633ddf`, 108,794 bytes | unpublished normative reference; the pin cannot be checked as a complete document |
 
-Withheld proving and setup artifacts (identities for reference only; not distributed, no public route):
+The tracked PSR-1 artifact manifest `tests/fixtures/zk/psr1_lite_v1/artifact_manifest.json` (SHA-256
+`fde638784728413fdcfbbd6ae6f144e4ff8facb188e0870203806c638e845cd2`) records the digests of the artifacts below. None
+of them is in this repository.
+
+Proving assets of the accepted keying. They are the four W5 assets, planned as external downloads (section 10) and
+**not published yet**:
 
 | Artifact | Bytes | SHA-256 |
 |---|---:|---|
-| PSR-1 artifact manifest | — | `fde638784728413fdcfbbd6ae6f144e4ff8facb188e0870203806c638e845cd2` |
 | Final zkey | 38,238,206 | `7a00019ad39fe2c026b5dec557dfd6193de44b63ae978f8a5d5e865d283a1f3a` |
 | Verification-key JSON | 2,922 | `334969957f6a6d19578c0ee0619fa70d88aad6ad2f560737b224035150fdc31e` |
 | Witness WASM | 6,171,307 | `500e7881ce99c41912b4a6a7cc37dadc599ddaa528b85397dff3158300d89bd6` |
 | R1CS | 21,675,340 | `fc20609551957ce38f8109494ff364b4e86c34170f7e07afa2a66be12a376dd5` |
+
+Withheld setup material (identity for reference only; not distributed, no public route, not a W5 asset):
+
+| Artifact | Bytes | SHA-256 |
+|---|---:|---|
 | Prepared powers-of-tau (DEV-ONLY) | 75,498,912 | `2e19976a097b760afa6da87f249d58eecc33de9d70b08d3f338f267cd2cff5b7` |
 
 Restricted records (not public), by role:
@@ -58,7 +68,8 @@ The B14 governing records are identified in the B14 rehearsal result's own recor
 | **Total** | **387** |
 
 Six new publication documents are added (`README.md`, `THIRD_PARTY_NOTICES.md` and four files in `docs/publication/`),
-so the publication tracks 375 files. The excluded entries are the original root `README.md` content, whose path the
+so the initial snapshot tracks 375 files. The follow-on change (section 10) adds three files, so the repository now
+tracks 378. The excluded entries are the original root `README.md` content, whose path the
 new `README.md` occupies, and 17 internal or legacy documents. Their paths and blob ids are listed in the manifest;
 their contents are not published.
 
@@ -248,7 +259,7 @@ SHA-256 `813e8953cda8d17c965f4a58af334a2a43630bf46015d3ccfe556ade640e4573` and `
 
 ## 7. Source derivation and the deployed binary
 
-The published source derives from source tree `9eb38382…` and differs from it only in the spans and the D02
+The initial snapshot's source derives from source tree `9eb38382…` and differs from it only in the spans and the D02
 derivation documented above: comments, documentation text, five test titles, fixture metadata values and the six
 emitter strings that produce them, and the four dependent test pins with the one comment that describes the fourth.
 Behaviour, protocol values, program ids, B03 values, circuits, verifying keys and cryptographic expectations are
@@ -318,8 +329,45 @@ print("deployed", tree_id(dep))
 ```
 
 In a clone of this repository, `git ls-tree -r HEAD` (or `git hash-object <path>`) checks that every published file
-equals its `DESTINATION` row, and every unchanged file's blob equals its `SOURCE` row.
+equals its `DESTINATION` row, and every `UNCHANGED` file's blob equals its `SOURCE` row. `package.json` is the one
+`MODIFIED` source entry (section 10): its `SOURCE` row keeps the original blob, and its `DESTINATION` row records the
+current file.
 
 Recomputation authenticates the listing's tree identities and every published unchanged blob. It does not reveal the
 contents of excluded or original files, prove a private commit's author or parents, prove that a binary was built from
 a tree, or make restricted records accessible.
+
+## 10. Follow-on change: the W5 visitor demo
+
+After the initial snapshot, one follow-on change adds the W5 visitor demo
+([`VISITOR_DEMO.md`](VISITOR_DEMO.md)). It is limited to these nine paths:
+
+| Path | Change |
+|---|---|
+| `scripts/ops/psr1_lite_v1_visitor_demo.ts` | added: the visitor CLI |
+| `tests/ops_psr1_lite_v1_visitor_demo.ts` | added: its offline regression suite |
+| `docs/publication/VISITOR_DEMO.md` | added: the visitor guide |
+| `package.json` | modified: adds `test:psr1-visitor-demo` and `psr1:demo`, and appends `&& npm run test:psr1-visitor-demo` to `test:zk-indexer`, so CI runs the suite; its 85 suite files are unchanged |
+| `README.md`, `docs/publication/REPRODUCIBILITY.md`, `docs/publication/STATUS_AND_CLAIMS.md`, this document | modified: describe W5 and this change |
+| `docs/publication/PUBLICATION_MANIFEST.tsv` | regenerated last |
+
+It changes no program, circuit, library under `lib/`, B15 tool, submission module, fixture or verification key.
+The CLI delegates every decision of its deposit, recovery, spend, replay check and status to the unchanged B15 tool.
+Its release acquisition, funding, artifact installation, locking, recovery bounds, progress record and guidance are
+its own.
+
+What the change does not include:
+
+- **The four proving assets** listed in section 1 are external to the repository and **not published yet**. The CLI
+  admits them only at the digests the tracked artifact manifest records.
+- **The setup files** remain withheld.
+- **A public visitor run** is still pending validation. Neither the earlier supervised B15 run nor a local rehearsal
+  substitutes for it.
+
+Manifest conventions after this change:
+
+- The 387 `SOURCE` rows still describe source tree `9eb38382…`, so the recomputation in section 9 is unaffected.
+- The only change among them is the `package.json` row. Its disposition is now `MODIFIED`, and its `original_sha256`
+  column carries the original file's SHA-256.
+- `DESTINATION` rows list all 377 tracked files except the manifest. Their source column is the source path, or `NEW`
+  for the six initial publication documents, or `FOLLOW-ON` for the three files this change adds.
