@@ -9,19 +9,24 @@
 > - The deployed program is upgradeable. Its operator keeps the upgrade, config-admin and lookup-table authorities.
 
 This repository is a source snapshot of the Cirrus shielded-pool program workspace, published for the PSR-1 Lite V1
-private-state transition, with one follow-on change: a visitor demo CLI (W5). It contains source, non-proving
-verification and that CLI. It does not contain proving keys or other proving artifacts. Proofs cannot be generated
-from the repository alone: W5 needs four external proving assets, which are not published yet, and no public visitor
-run has been performed (see section 6).
+private-state transition, with two follow-on changes: a visitor demo CLI (W5), and the documentation of its
+public-devnet result. It contains source, non-proving verification and that CLI. It does not contain proving keys or
+other proving artifacts. Proofs cannot be generated from the repository alone: W5 downloads four proving assets from
+the GitHub prerelease
+[`psr1-devnet-alpha-assets-v1`](https://github.com/cirrusprotocol/psr1/releases/tag/psr1-devnet-alpha-assets-v1)
+(see section 6). One public-devnet visitor run, performed by the project owner, is recorded in
+[`docs/publication/VISITOR_DEMO_RESULT.md`](docs/publication/VISITOR_DEMO_RESULT.md).
 
 ## 1. Status
 
 | Item | Value |
 |---|---|
-| What this is | a reference snapshot for inspection, building and non-proving tests, plus a visitor demo CLI (W5) that is not yet available |
+| What this is | a reference snapshot for inspection, building and non-proving tests, plus a visitor demo CLI (W5) for an experimental devnet round trip with the reader's own fresh keys |
 | Demonstration | one supervised run on public devnet, 2026-11-20 to 2026-11-21, recorded in [`docs/status/psr1/PSR1_LITE_V1_DEVNET_PROMOTION_RESULT.md`](docs/status/psr1/PSR1_LITE_V1_DEVNET_PROMOTION_RESULT.md) |
+| Visitor run | one owner-run W5 run on public devnet from commit `b001e88f…`, 2026-12-04 to 2026-12-05, on the development machine, recorded in [`docs/publication/VISITOR_DEMO_RESULT.md`](docs/publication/VISITOR_DEMO_RESULT.md); not an independent outsider trial |
+| Proving assets | the four W5 assets, on the GitHub prerelease [`psr1-devnet-alpha-assets-v1`](https://github.com/cirrusprotocol/psr1/releases/tag/psr1-devnet-alpha-assets-v1) (experimental, devnet only); the setup files remain withheld |
 | Claims and limits | [`docs/publication/STATUS_AND_CLAIMS.md`](docs/publication/STATUS_AND_CLAIMS.md) |
-| Not established | an audit of any kind, production or mainnet readiness, setup soundness beyond one contributor, anonymity or unlinkability, economics or throughput, cross-host build reproduction, public availability of proving artifacts, a public visitor run, rights clearance |
+| Not established | an audit of any kind, production or mainnet readiness, setup soundness beyond one contributor, setup verification, anonymity or unlinkability, economics, throughput or performance, cross-host build reproduction, a visitor run by an independent outsider or on a clean machine, customer adoption, rights clearance |
 
 ## 2. What PSR-1 does
 
@@ -82,13 +87,19 @@ Four inherited links in retained documents point to paths that do not exist; the
 | Address lookup table | `85Vz8dqrkGevNwztESLPWgRKQ3tNS8tH4JcTVfeVHVcN` |
 | Operator (upgrade, config-admin and ALT authority, retained) | `2RgrWzD4r1vrkg8GvpcubjXEjhj76Y948JbpFD7dG4tv` |
 
-Transactions:
+Transactions of the supervised B15 run:
 
 - Program deploy: [`2TnwycMP…evaS`](https://explorer.solana.com/tx/2TnwycMPkLXR69xZZuDnm664f1U8tNWyt3fawFJWipJcQqhtBdwK6cgGuDjj2jZRuXK3e3ExdejPpFUxmCRRevaS?cluster=devnet)
 - D1 deposit: [`4LJ8UiUR…ZU6Z`](https://explorer.solana.com/tx/4LJ8UiUR37tVmRJFy1RGtawQiFdXKTCGjzuSicZbtFSCyVy2T7QQV16DMWcp74K6wRJMpyfXLugeqLykDDyZZU6Z?cluster=devnet)
 - S2 spend: [`ZSvtuscr…fvy9`](https://explorer.solana.com/tx/ZSvtuscr5WHREVgsbZ4ZAq9K85AqiYUS8u9GTmFetvoeHPraMhC27U2BJFAypzqQ3B6V8jBK6QqVGuhzErifvy9?cluster=devnet)
 
 The configuration and provisioning transactions are listed in the result document.
+
+Transactions of the W5 visitor run (2026-12-05), recorded in
+[`docs/publication/VISITOR_DEMO_RESULT.md`](docs/publication/VISITOR_DEMO_RESULT.md):
+
+- D1 deposit: [`21miVyoQ…77Qx`](https://explorer.solana.com/tx/21miVyoQgDUsQsC6MYcAADwZmnrcXnVkPRERN3hyicMWzmnt9hFBFiUfayqoE9PuLRte9TCEfV95B7yKtPit77Qx?cluster=devnet)
+- S2 spend: [`4B5YWjh8…7qBp`](https://explorer.solana.com/tx/4B5YWjh8MrwSkXdJVTwDeVdce9N3mDPSogoejgpAkJUDacZaRAijmA3vuCKEkxW2b8CkVajRwB6XxEyCfnqB7qBp?cluster=devnet)
 
 The default (non-cfg) build of the same source selects the program id `E593efjkVU3Z6pJQtSLf7jECFeGBVy2UQZwET4nqLhyq`
 (B03 `19e7b5de0b33b1915e94d20a59e823d1a5728d6ee99405931777154e516d7d9f`). The tracked IDL,
@@ -107,18 +118,18 @@ Only the workflows below are supported by this publication. Commands, toolchain 
 | — | `npm run test:psr1-b15-dep-pub` | the offline B15 tool suite; non-proving, no network |
 | W3 | the `--cfg psr1_b15_devnet` release build, compared with `04f716e5…` | a reproduction candidate; see the host qualification |
 | W4 | read-only verification of the live deployment with the B15 tool's `verify` command | only when the reader's W3 output equals `04f716e5…`; public devnet RPC reads only; no keys |
-| W5 | the visitor demo: D1 deposit, recovery, S2 spend and second recovery on devnet with the reader's own fresh keys | **not yet available**: its four proving assets are not published and no public visitor run has been performed; Linux or WSL2 with `flock(1)`; see [`docs/publication/VISITOR_DEMO.md`](docs/publication/VISITOR_DEMO.md) |
+| W5 | the visitor demo: D1 deposit, recovery, S2 spend and second recovery on devnet with the reader's own fresh keys | experimental, devnet only; downloads the four proving assets of the prerelease `psr1-devnet-alpha-assets-v1` and checks them against the tracked manifest; one owner-run public result in [`docs/publication/VISITOR_DEMO_RESULT.md`](docs/publication/VISITOR_DEMO_RESULT.md); Linux or WSL2 with `flock(1)`; see [`docs/publication/VISITOR_DEMO.md`](docs/publication/VISITOR_DEMO.md) |
 
 **Not available from this publication:**
 
-- generating proofs for the accepted verification key: the accepted proving key and the other three W5 proving assets
-  are not published yet (W5 names them and checks them against the tracked manifest);
-- `npm run test:psr1-client-flow`: it fails its artifact check, it is not skipped;
+- generating proofs outside the W5 CLI: the accepted proving key is published only as a W5 asset, for that CLI;
+- `npm run test:psr1-client-flow`: it needs the proving artifacts installed; without them it fails its artifact
+  check (it is not skipped). It is not a supported reader workflow;
 - `scripts/run_all_tests.sh --psr1-e2e` (the local-validator rehearsal);
 - setup verification: the setup files remain withheld and are not W5 assets.
 
 **Sending transactions to `6qcz2tDjTpUXD3s8Q5eMVB5iBp4c9mJZ1Z32QTYK3PvA`** is supported only through the W5 visitor
-CLI, with the reader's own freshly generated keys, once its assets are published. The commands in
+CLI, with the reader's own freshly generated keys. The commands in
 [`docs/PSR1_LITE_V1_DEVNET_PROMOTION_PLAN.md`](docs/PSR1_LITE_V1_DEVNET_PROMOTION_PLAN.md) that take `<keys>/<role>`
 or `<state>/<role>` are owner operations against owner-held custody material. They are not reader workflows.
 
@@ -137,12 +148,14 @@ or `<state>/<role>` are owner operations against owner-held custody material. Th
 | `packages/devnet-alpha/` | the earlier devnet-alpha package scaffold |
 | `docs/` | relation, runbook, security and historical documentation |
 | `docs/status/psr1/` | the B14 local rehearsal result and the B15 devnet result (derived public copies) |
-| `docs/publication/` | publication documents: claims, reproducibility, provenance and the file manifest |
+| `docs/publication/` | publication documents: claims, reproducibility, provenance, the visitor guide and its result, and the file manifest |
 
 ## 8. Continuing obligations
 
-- The 5,000,000-lamport change note from the S2 spend remains live. It is under the owner's obligations; it is not
-  accessible to readers.
+- The 5,000,000-lamport change note from the B15 S2 spend remains live. It is under the owner's obligations; it is
+  not accessible to readers.
+- The W5 visitor run's own 5,000,000-lamport change note also remains live, under that run's visitor credentials. The
+  shared registration's liability after that run, 10,000,000 lamports, counts both change notes.
 - The deployment may change: the program is upgradeable and the operator keeps its authorities.
 - Surplus returns (E-12) are not authorized.
 
@@ -163,6 +176,7 @@ Those determinations are pending. This publication is not described as rights-cl
 
 The initial snapshot is a single fresh-history commit derived from a private source tree. The source identities, the
 exact documented differences, the inherited documentation defects and a recomputation procedure are in
-[`docs/publication/PROVENANCE.md`](docs/publication/PROVENANCE.md). Its section 10 lists the follow-on visitor-demo
-change, which modifies `package.json` and the publication documents and adds three files. The file manifest is
+[`docs/publication/PROVENANCE.md`](docs/publication/PROVENANCE.md). Its sections 10 and 11 list the two follow-on
+changes. The visitor-demo change modifies `package.json` and the publication documents and adds three files. The
+result-documentation change is documentation only and adds one file. The file manifest is
 [`docs/publication/PUBLICATION_MANIFEST.tsv`](docs/publication/PUBLICATION_MANIFEST.tsv).

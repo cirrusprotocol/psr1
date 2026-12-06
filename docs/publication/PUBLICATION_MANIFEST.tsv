@@ -1,13 +1,13 @@
 # PSR-1 Lite V1 publication manifest (tab-separated).
-# This manifest lists every tracked publication file except itself. PROVENANCE.md section 10 describes the
-# follow-on visitor-demo change it reflects.
+# This manifest lists every tracked publication file except itself. PROVENANCE.md sections 10 and 11 describe the
+# two follow-on changes it reflects.
 # SOURCE rows: one per entry of source tree 9eb383823317108e3b30015aa5b4e154b6ebb01f (387 rows), in Git tree order.
 #   columns: SOURCE, mode, blob, path, disposition (UNCHANGED | DERIVED | EXCLUDED | MODIFIED), destination (path or -),
 #   original_sha256 (DERIVED and MODIFIED rows: SHA-256 of the original file; otherwise -)
 #   MODIFIED: an unchanged snapshot file later changed by the follow-on visitor-demo change (package.json only).
-# DESTINATION rows: one per tracked publication file except this manifest (377 rows), in path order.
+# DESTINATION rows: one per tracked publication file except this manifest (378 rows), in path order.
 #   columns: DESTINATION, path, mode, sha256, blob, source (source path; NEW for an initial publication document;
-#   FOLLOW-ON for a file added by the visitor-demo change)
+#   FOLLOW-ON for a file added by a follow-on change)
 SOURCE	100644	e48157190dbde4f99664ca4007a4e66e343b369f	.github/workflows/ci.yml	UNCHANGED	.github/workflows/ci.yml	-
 SOURCE	100644	2e8489de78dd97aa071e58353199cd762fa9cd9d	.gitignore	UNCHANGED	.gitignore	-
 SOURCE	100644	414258343f682e52142eeb3fe08b13c753c10e31	.prettierignore	UNCHANGED	.prettierignore	-
@@ -402,7 +402,7 @@ DESTINATION	Anchor.toml	100644	ab0efb035990efda4e4ecf779620cd8b54aad8a261a65e136
 DESTINATION	Cargo.lock	100644	cc1828831aeb7592cd3a15ec8244eb28aeff23053e4139f4bcebdce11684c71a	f2727246a9530ae8548c853ba96923379a5882e1	Cargo.lock
 DESTINATION	Cargo.toml	100644	1884bf224025dbd9ce2c510d43916cad96724efcc4c471edaec1c95f3a32e2de	3c4ba877f4c611a6182c4026c9906dbe6269d3b5	Cargo.toml
 DESTINATION	LICENSE	100644	7f0809c42944dfcf3c3a65793b793601a8c62f1dad4ae29d4773b6643da1db43	b0eb11cb6c12d5a871668973f5981a69bbdc0ffe	LICENSE
-DESTINATION	README.md	100644	d6a41fac1e688b9c883cd483cfa8a33dc0efe94da234342afbac9796283bf9f4	3fb1ff186c8736ce58fe9e1aa09bbb59c6fb5023	NEW
+DESTINATION	README.md	100644	4709976d9c523dfd34b8cd671dc4ea38cc324834d54e595d4c5a2fc0e3266c73	7334c1471be399c1afbe31f68967c93786061630	NEW
 DESTINATION	THIRD_PARTY_NOTICES.md	100644	154094216a965afec133bbd43a162a1a242488a9393dd03f4082e724104e0426	8ba0e8f8cd78f88d5f5aa92b0e6283e31cff5e70	NEW
 DESTINATION	circuits/DEPOSIT_NOTE_BIND_V1.circom	100644	469d1649311eaf0eb70c4e1626078aa9d25e91976000eaf4a86ce28aea039c36	4e2885031ded40e8828b33e44876c9932d06fff5	circuits/DEPOSIT_NOTE_BIND_V1.circom
 DESTINATION	circuits/PRIVATE_CLAIM_V1.circom	100644	9aad97d6ad12e049ec70fb91956c381f67a5a58de0e4593e276ede9fc35aae1c	0467b24a66504dad58ddb86870abd85dcf671840	circuits/PRIVATE_CLAIM_V1.circom
@@ -454,10 +454,11 @@ DESTINATION	docs/adapters/PRIVATE_CLAIM_V1.md	100644	d477ff4bda990baae37abf3e702
 DESTINATION	docs/adapters/README.md	100644	3f506f9f4b725b92f1893c82faa1d2bf89928f6d14163ca314bcd2324bc1a682	419e9f69e3247368a0a900c3116086f3c1c74533	docs/adapters/README.md
 DESTINATION	docs/adapters/WITHDRAW_SOL_V1.md	100644	841a62f9d47b50bcea0c4d988efc70215f716cfcfd7c32dc0ccc11720f0610b2	0d20328cbbc401171b001b78ef4df7b186e9296f	docs/adapters/WITHDRAW_SOL_V1.md
 DESTINATION	docs/indexer_finality_policy.md	100644	30e453ed004900863d483f2cad79d304f6a222f40ac0ba8f016ad330f3deec5d	073eb078683a457e4c36139b89ac120ca8af20a5	docs/indexer_finality_policy.md
-DESTINATION	docs/publication/PROVENANCE.md	100644	f0e294810db07a3524598032b63eca9bf23492a619541a2c257c2412e2e4a042	0e79d493eb5bd1528cc470293d9d87a0c6532747	NEW
-DESTINATION	docs/publication/REPRODUCIBILITY.md	100644	baa1603199f088c5d097265c84f214976d1b1f9d5fadf6d9de56807af9beebc0	c6096e2c781093159bc912491ac55c08259bc1da	NEW
-DESTINATION	docs/publication/STATUS_AND_CLAIMS.md	100644	312cf470be5914d68f6911b86bbf1734522e6b8952d80a272454703f5948dd29	d288a0ff79230da9a4291b200946efe1f47dc718	NEW
-DESTINATION	docs/publication/VISITOR_DEMO.md	100644	e82781f2b295e6bd07ace3568881e7f5b6be5a26bbfa403e558e87bcc82e085c	1f9c5acfc9eec016d9ca0afda4287bc9d75da574	FOLLOW-ON
+DESTINATION	docs/publication/PROVENANCE.md	100644	dcfea2c5edf45aeae7073a0778f27f790d61be9862690297a259dfd930587a67	41f23dfcb11aaa7fb5fc12a7c3d1425da920c516	NEW
+DESTINATION	docs/publication/REPRODUCIBILITY.md	100644	48411c4fb7738251896f3a1897a13cadda8d45d6c96ac6100f5bf1aefb5ff90f	a4647e0a30c0995e26ef7dff9e8a4e6b77bd6063	NEW
+DESTINATION	docs/publication/STATUS_AND_CLAIMS.md	100644	b1a1cac548f6f3a9a5a0a4f7740b0f1d533a632c5c16586a0203f4dbe533248a	ecbde301123ea4e9cd228fdc59c1e8946cb1b47d	NEW
+DESTINATION	docs/publication/VISITOR_DEMO.md	100644	f5116cc75782ba9bee31e83b1e60d40526376d3bc37777ac580328b0710bbb85	fc7688aae29add30649e5a78f993c055dabea27e	FOLLOW-ON
+DESTINATION	docs/publication/VISITOR_DEMO_RESULT.md	100644	39178d67d36ea31fb6d62b9205640e32e67bf8804d11781f236acce97e47a47e	711efb74a7e047812e350adab8034609997766db	FOLLOW-ON
 DESTINATION	docs/releases/RELEASE_SNAPSHOT_v1_6_3.md	100644	5d47ea440f79357be0d4655162d48c7636cde8bc2de941c8a64a6ea0a4d96479	239cd2cef39e25bad213359b773baab9b7d2592a	docs/releases/RELEASE_SNAPSHOT_v1_6_3.md
 DESTINATION	docs/status/README.md	100644	f0bca4bb6b4799bd929d371478bdc7281e2d66bdd9f50fdf79ecbe99e540fec3	0c5ff9a7b5130651fd9113c9fc5682479f22a013	docs/status/README.md
 DESTINATION	docs/status/devnet-alpha/WITHDRAW_ZK_E2E_REHEARSAL_2026-06-11.md	100644	85c195038dd0227eaab44eba63460e6239b63950ff794492af6a138e80d38058	7ce1515a596474e7a0e4acaf9e9c3867dad321bc	docs/status/devnet-alpha/WITHDRAW_ZK_E2E_REHEARSAL_2026-06-11.md

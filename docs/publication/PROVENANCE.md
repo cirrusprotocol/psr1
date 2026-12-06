@@ -1,9 +1,10 @@
 # PSR-1 Lite V1 publication — provenance
 
 This document records where this publication comes from and exactly how it differs from its private source.
-Sections 1 to 9 describe the initial snapshot; section 10 describes the follow-on visitor-demo change. It never
-reproduces replaced, deleted or omitted original text. Private commits and restricted records named here are
-recorded provenance. They are not objects available in this repository's history, and none of them is an audit.
+Sections 1 to 9 describe the initial snapshot; sections 10 and 11 describe two follow-on changes, the visitor demo and
+the documentation of its public-devnet result. It never reproduces replaced, deleted or omitted original text.
+Private commits and restricted records named here are recorded provenance. They are not objects available in this
+repository's history, and none of them is an audit.
 
 ## 1. Source identities
 
@@ -25,8 +26,8 @@ The tracked PSR-1 artifact manifest `tests/fixtures/zk/psr1_lite_v1/artifact_man
 `fde638784728413fdcfbbd6ae6f144e4ff8facb188e0870203806c638e845cd2`) records the digests of the artifacts below. None
 of them is in this repository.
 
-Proving assets of the accepted keying. They are the four W5 assets, planned as external downloads (section 10) and
-**not published yet**:
+Proving assets of the accepted keying. They are the four W5 assets. They are not tracked in this repository; they are
+published as the four assets of the GitHub prerelease `psr1-devnet-alpha-assets-v1` (section 11):
 
 | Artifact | Bytes | SHA-256 |
 |---|---:|---|
@@ -68,10 +69,10 @@ The B14 governing records are identified in the B14 rehearsal result's own recor
 | **Total** | **387** |
 
 Six new publication documents are added (`README.md`, `THIRD_PARTY_NOTICES.md` and four files in `docs/publication/`),
-so the initial snapshot tracks 375 files. The follow-on change (section 10) adds three files, so the repository now
-tracks 378. The excluded entries are the original root `README.md` content, whose path the
-new `README.md` occupies, and 17 internal or legacy documents. Their paths and blob ids are listed in the manifest;
-their contents are not published.
+so the initial snapshot tracks 375 files. The first follow-on change (section 10) adds three files (378); the second
+(section 11) adds one, so the repository now tracks 379. The excluded entries are the original root `README.md`
+content, whose path the new `README.md` occupies, and 17 internal or legacy documents. Their paths and blob ids are
+listed in the manifest; their contents are not published.
 
 ## 3. Derived files
 
@@ -358,16 +359,49 @@ its own.
 
 What the change does not include:
 
-- **The four proving assets** listed in section 1 are external to the repository and **not published yet**. The CLI
-  admits them only at the digests the tracked artifact manifest records.
+- **The four proving assets** listed in section 1 are external to the repository. They were not yet published when
+  this change was made; they were published later as release assets (section 11). The CLI admits them only at the
+  digests the tracked artifact manifest records.
 - **The setup files** remain withheld.
-- **A public visitor run** is still pending validation. Neither the earlier supervised B15 run nor a local rehearsal
-  substitutes for it.
+- **A public visitor run** was still pending when this change was made. Neither the earlier supervised B15 run nor a
+  local rehearsal substituted for it. The later run is recorded as described in section 11.
 
 Manifest conventions after this change:
 
 - The 387 `SOURCE` rows still describe source tree `9eb38382…`, so the recomputation in section 9 is unaffected.
 - The only change among them is the `package.json` row. Its disposition is now `MODIFIED`, and its `original_sha256`
   column carries the original file's SHA-256.
-- `DESTINATION` rows list all 377 tracked files except the manifest. Their source column is the source path, or `NEW`
-  for the six initial publication documents, or `FOLLOW-ON` for the three files this change adds.
+- `DESTINATION` rows listed all 377 files then tracked, except the manifest. Their source column is the source path,
+  or `NEW` for the six initial publication documents, or `FOLLOW-ON` for the three files this change adds. Section 11
+  gives the current count.
+
+## 11. Follow-on change: the visitor-demo result documentation
+
+After the four W5 assets were published and the W5 workflow was run on public devnet, a second follow-on change
+records both. It is documentation only and is limited to these seven paths:
+
+| Path | Change |
+|---|---|
+| `docs/publication/VISITOR_DEMO_RESULT.md` | added: the result of the public-devnet visitor run |
+| `README.md`, `docs/publication/VISITOR_DEMO.md`, `docs/publication/REPRODUCIBILITY.md`, `docs/publication/STATUS_AND_CLAIMS.md`, this document | modified: the assets' publication, the reader's command path and the result |
+| `docs/publication/PUBLICATION_MANIFEST.tsv` | regenerated last |
+
+It changes no executable code, test, fixture, dependency, workflow, circuit, program source, proving asset, `LICENSE`
+or `THIRD_PARTY_NOTICES.md`.
+
+**Executed source.** The run used commit `b001e88f53e86405e09026a6d0b46b4ed61926cc` (tree
+`ac8d56ef22f6d00ab5043894812b8ffaf92568c6`), the target of tag `psr1-devnet-alpha-assets-v1`. This change is a later
+documentation revision; it was not itself executed, and the result document keeps `b001e88f…` as the demonstrated
+source.
+
+**Published assets.** The GitHub prerelease
+[`psr1-devnet-alpha-assets-v1`](https://github.com/cirrusprotocol/psr1/releases/tag/psr1-devnet-alpha-assets-v1)
+carries exactly the four assets in section 1, at the sizes and SHA-256 digests listed there, under the asset names
+`PSR1_RELATION_V1_final.zkey`, `PSR1_RELATION_V1.wasm`, `PSR1_RELATION_V1_verification_key.json` and
+`PSR1_RELATION_V1.r1cs`. The setup material in section 1 remains withheld.
+
+Manifest conventions after this change:
+
+- The 387 `SOURCE` rows are byte-identical to those after section 10, so the recomputation in section 9 is unaffected.
+- `DESTINATION` rows list all 378 tracked files except the manifest. The result document's source column is
+  `FOLLOW-ON`, as for the three files section 10 adds.
