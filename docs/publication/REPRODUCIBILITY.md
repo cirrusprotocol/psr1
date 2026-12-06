@@ -2,11 +2,12 @@
 
 This publication's supported workflows W1 to W4 are **source and non-proving only**. They cover building the
 program, running the non-proving verification, attempting a reproduction of the demonstrated release binary, and a
-read-only check of the live devnet deployment. The repository distributes no proving artifact or program binary.
+read-only check of the live devnet deployment. The repository itself distributes no proving artifact or program
+binary.
 
-The W5 visitor demo (section 7) is the one proving workflow. It needs four external proving assets, which are **not
-published yet**, and it has not been run publicly. Until both conditions change, the repository supports neither proof
-generation nor the proving local flows. Setup verification is not supported in any case.
+The W5 visitor demo (section 7) is the one proving workflow. Its four proving assets are published as assets of the
+GitHub prerelease `psr1-devnet-alpha-assets-v1`, and one owner-run public-devnet run of it is recorded. Proof
+generation is supported only through the W5 CLI. The proving local flows and setup verification are not supported.
 
 ## 1. Toolchain
 
@@ -122,12 +123,14 @@ time; the deployment is upgradeable and may change.
 The B15 tool's own signing commands are bound to owner-held custody roles. A reader sends transactions to
 `6qcz2tDjTpUXD3s8Q5eMVB5iBp4c9mJZ1Z32QTYK3PvA` only through the W5 visitor CLI (section 7).
 
-## 7. W5 — visitor demo (not yet available)
+## 7. W5 — visitor demo (experimental, devnet only)
 
 [`VISITOR_DEMO.md`](VISITOR_DEMO.md) describes a CLI round trip on devnet with the reader's own fresh keys: D1 deposit,
-recovery, S2 spend and a second recovery. It needs four proving assets, which are **not published yet**; the setup
-files remain withheld and are not among them. The CLI installs the assets only at the digests the tracked artifact
-manifest records. It requires Linux or WSL2 with util-linux `flock(1)`.
+recovery, S2 spend, a second recovery and an optional unsigned replay check. Its section 3 is the complete command
+path: the pinned checkout of tag `psr1-devnet-alpha-assets-v1` (commit `b001e88f…`), the four asset downloads from
+that prerelease and their checksum verification, installation, a fresh `init`, release acquisition, funding,
+status, and the round trip. The setup files remain withheld and are not among the assets. The CLI installs the assets
+only at the digests the tracked artifact manifest records. It requires Linux or WSL2 with util-linux `flock(1)`.
 
 The CLI's offline suite needs no network and no artifacts. It is part of `npm run test:zk-indexer`, the command CI
 runs, and can be run on its own:
@@ -136,15 +139,17 @@ runs, and can be run on its own:
 npm run test:psr1-visitor-demo
 ```
 
-A successful public visitor run is a separate, still pending validation. A local-validator rehearsal does not
-substitute for it.
+One public-devnet run of W5, performed by the project owner from commit `b001e88f…` on 2026-12-04 and 2026-12-05, is
+recorded in [`VISITOR_DEMO_RESULT.md`](VISITOR_DEMO_RESULT.md). It ran on the existing development machine, where three
+of the four assets were already installed. It is not an independent outsider trial or a pristine-machine installation.
+A local-validator rehearsal does not substitute for a public run.
 
 ## 8. Not available from this publication
 
 | Capability | Why |
 |---|---|
-| Proof generation for the accepted verification key | The accepted proving key is not published yet (W5 lists it with the other proving assets). Its exact bytes cannot be regenerated from public inputs, because the contribution entropy was discarded. A new setup would produce a key incompatible with the verifying key embedded in the deployed program |
-| `npm run test:psr1-client-flow` | It needs the proving artifacts; it fails its artifact check (it is not skipped) |
+| Proof generation outside W5 | The accepted proving key is published only as a W5 asset, for the visitor CLI. Its exact bytes cannot be regenerated from public inputs, because the contribution entropy was discarded. A new setup would produce a key incompatible with the verifying key embedded in the deployed program |
+| `npm run test:psr1-client-flow` | It needs the proving artifacts installed; without them it fails its artifact check (it is not skipped). It is not a supported reader workflow |
 | `scripts/run_all_tests.sh --psr1-e2e` | the local-validator rehearsal needs the proving artifacts |
 | Setup verification | it needs the setup transcript files, which are not distributed and are not W5 assets |
 
